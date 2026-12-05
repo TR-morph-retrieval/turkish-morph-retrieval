@@ -25,9 +25,10 @@ OWNER_RANGES = [
     ("murat", 1501, 1750),
     ("burak", 1751, 2000),
     ("arda", 2001, 2820),
-    # Forward handoff: Burak owns all remaining production after the accepted
-    # historical prefix, including the range previously reserved for Murat.
-    ("burak", 2821, 5000),
+    ("burak", 2821, 3620),
+    # Forward handoff: Murat takes over remaining production after Burak's
+    # completed 2821-3620 shards.
+    ("murat", 3621, 5000),
 ]
 
 MILESTONES = (1750, 2000, 2250, 2500, 2750, 3000, 3250, 3500, 3750, 4000, 4250, 4500, 4750, 5000)
