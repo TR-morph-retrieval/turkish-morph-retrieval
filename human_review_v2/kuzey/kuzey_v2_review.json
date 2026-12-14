@@ -1,0 +1,909 @@
+{
+  "reviewer": "kuzey",
+  "source_sha256": "be1eeb2817f4da0c2710510afe4b2ec3ea7e8254035f3cf9c8d6515257ad6ffa",
+  "review_kind": "labelled_curation",
+  "reviews": [
+    {
+      "family_id": "family_raw_00600_177036e752",
+      "source_position": 901,
+      "decision": "approve",
+      "notes": "Gold c08 (mudiye, -yA) sorgudaki 'sahibine' ile aynı yönelme işlevini taşıyor. Tek çekince hard_03 (c01): 'ortak hesabın mudilerine eşit paylarla' farkı tekil/çoğul alıcıya dayanıyor; 'mevduat sahibi' genel anlamda okunursa yakınlaşıyor, ama sorgu tekil olduğu için negatif olarak kabul edilebilir."
+    },
+    {
+      "family_id": "family_raw_00603_016c97f401",
+      "source_position": 902,
+      "decision": "approve",
+      "notes": "Gold c05 doğru. hard_01 (c09) 'yeni stajyer dolabı' belirtisiz tamlama olarak dilbilgisel; 'belli bir stajyerin kendi dolabı' yerine 'stajyerlere ayrılan dolap türü' anlamı veriyor, yani GEN karşıtlığı doğru kurulmuş. Katı minimal çift olduğu için yerel düzeltme yapılamaz. Kulağa yapay gelip gelmediğine Kuzey baksın."
+    },
+    {
+      "family_id": "family_raw_00604_28d4686dd8",
+      "source_position": 903,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00605_bbb3aabe2f",
+      "source_position": 904,
+      "decision": "needs_fix",
+      "notes": "hard_04 (c03) 'kardeşim ... itiraz edecekti, ama sonunda o da vazgeçti' cümlesindeki 'o da', konuşanın da vazgeçtiğini ima ediyor ve sorgudaki 'itiraz edecektim ama vazgeçtim' önermesini dolaylı olarak sızdırıyor. 'o da' çıkarıldı, böylece negatif yalnız kardeşi anlatıyor. Kritik kelime değişmedi."
+    },
+    {
+      "family_id": "family_raw_00608_e874aee7b9",
+      "source_position": 905,
+      "decision": "approve",
+      "notes": "positive_01 (c06) 'şemsiyelerini' teoride rehberin kendi şemsiyeleri (ÇOĞ+3TEK) diye de okunabilir. Ama nesne çoğul ve hemen önünde 'turistler müzeye girmeden önce' yan cümlesi var; bu yüzden baskın okuma turistlerin şemsiyeleri (krş. 'Anne, çocuklar okula gitmeden önce çantalarını hazırladı'). c02 'şemsiyesini' ise açıkça rehberin şemsiyesi, yani strict çift amaçlandığı gibi çalışıyor. Yerel bir düzeltme çifti bozacağı için dokunulmadı; Kuzey rehber okumasını baskın bulursa reddetmeli."
+    },
+    {
+      "family_id": "family_raw_00611_323bc1ad92",
+      "source_position": 906,
+      "decision": "approve",
+      "notes": "hard_03 (c11) 'uygulamamalı' doğal bir gereklilik cümlesi, judge'ın unnatural işareti yerinde değil. hard_06 (c01), hard_08 (c07) ve hard_07 (c08) sorguyla aynı bağlamda geçiyor ama 'imza gelene kadar aşı yapmadı' önermesini bildirmiyor; tek doğru c05."
+    },
+    {
+      "family_id": "family_raw_00613_670d16f977",
+      "source_position": 907,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00614_4939732387",
+      "source_position": 908,
+      "decision": "approve",
+      "notes": "Sorun yok. Sistemsel not: 'size ait' kibar tekil okunursa hard_01 (c07) 'şemsiyen' aynı kişiye yalnız hitap düzeyinde farklı biçimde gönderme yapar. POSS.2PL özelliğinin tasarlanan sizin↔senin karşıtlığı bu."
+    },
+    {
+      "family_id": "family_raw_00617_0787f780c2",
+      "source_position": 909,
+      "decision": "approve",
+      "notes": "Küçük not: hard_02 (c05) 'uyaracak olan kaptandı' ve hard_01 (c06) 'uyarılan kaptan oldu' biraz işaretli ama dilbilgisel. c05 uyarının yapıldığını söylemiyor, yalnız niyet/görev bildiriyor; c06'daki yapan↔maruz kalan ters çevirmesi hedefle örtüşüyor."
+    },
+    {
+      "family_id": "family_raw_00618_ecbf507a02",
+      "source_position": 910,
+      "decision": "needs_fix",
+      "notes": "hard_02 (c01) 'iptal etmek isteyen alıcılara ... geri gönderildi': iptal edebilen her müşteri iptal etmek isteyenlerin içinde olduğu için cümle sorguyu mantıksal olarak kapsıyor, yani ikinci doğru aday. 'gönderildi' → 'gönderilemedi' ile iade o gün yapılamamış oluyor ve sorguyla açıkça çelişiyor; kritik sözcük 'isteyen' aynen kalıyor."
+    },
+    {
+      "family_id": "family_raw_00621_cba385d182",
+      "source_position": 911,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00623_04f27950cc",
+      "source_position": 912,
+      "decision": "approve",
+      "notes": "hard_01 (c09) 'kucaklaştı' aynı olayı ettirgen olmadan veriyor; bu tasarlanan strict karşıtlık, sorun değil. c03 'kucaklandı' edilgen (başkası sarıldı), c11 'okulun iki öğrencisi' tek okul; hepsi açıkça farklı."
+    },
+    {
+      "family_id": "family_raw_00624_09f69f46ed",
+      "source_position": 913,
+      "decision": "needs_fix",
+      "notes": "hard_01 (c10)'da 'kan şekeri sonucunu poliklinikten aldığını' ölçümün poliklinikte yapıldığını güçlü biçimde ima ediyor. Düzeltmeyle cümle 'ölçümü için poliklinikten randevu aldığını' oluyor: ABL korunuyor, ölçüm henüz yapılmamış. Aynı ima hard_03 (c06)'da da var (poliklinikteki doktor sonucu telefonla bildiriyor). 'doktora telefonla bildirdiğini' ile sonucu Nermin Hanım kendisi bildiriyor, yani ölçüm başka yerde yapılmış."
+    },
+    {
+      "family_id": "family_raw_00626_e4dc7f783a",
+      "source_position": 914,
+      "decision": "approve",
+      "notes": "Gold c05 (edilgen 'el konuldu') sorguyu tam karşılıyor. Yargıcın işaretlediği hard_01 (c02) 'kutulardan birinin üstüne elini koydu' doğal Türkçe; kalıbın düz anlamlı kullanımı olarak geçerli bir negatif."
+    },
+    {
+      "family_id": "family_raw_00630_974a9a3c8d",
+      "source_position": 915,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00631_22cd21fb10",
+      "source_position": 916,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00632_5a00b912cf",
+      "source_position": 917,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00634_dd8dda285b",
+      "source_position": 918,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00637_6883f6eeed",
+      "source_position": 919,
+      "decision": "approve",
+      "notes": "Not: hard_03 (c11) 'yükleyememiş'te asıl ayırıcı 'raporumu' (1. tekil iyelik); katılmadı/katılamadı karşıtlığı benchmark gereği zaten negatif sayılıyor. hard_02 (c10) 'yüklemeyecekmiş' raporun yüklenmediğini ima ediyor, hard_01 (c02) aynı olguyu doğrudan tanıklıkla veriyor. İkisi de tasarım gereği (zaman / kanıtsallık) negatif sayıldı, Kuzey teyit etsin."
+    },
+    {
+      "family_id": "family_raw_00638_39889cb764",
+      "source_position": 920,
+      "decision": "approve",
+      "notes": "Gold c07 'müdahale etmekteyken' eşzamanlılığı koruyor. Dikkat: hard_03 (c06) 'müdahale edince' süreğen bir eylemle kullanıldığı için çöküşün müdahale sırasında olmasını tam dışlamıyor. -ince/-ken karşıtlığı tasarım gereği olduğu için onayladım; Kuzey sınırda bulursa c06'nın 'müdahale bittikten sonra' anlamına çekilmesi gerekir."
+    },
+    {
+      "family_id": "family_raw_00639_8f8f5de687",
+      "source_position": 921,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00641_a73e5da152",
+      "source_position": 922,
+      "decision": "approve",
+      "notes": "Gold c04 'kapalıydı' ile sorguyu karşılıyor (morfoloji yargıcının 'not_confirmed' notu 'kaynaklanmıyordu'ya bakmasından geliyor, kritik sözcük doğru). hard_03 (c06) 'kapalı olmalı' tahmin kipi, sorgudaki kesin bildirimle geçerli bir karşıtlık; hard_01 (c09) biraz hantal ama dilbilgisel ve koşullu."
+    },
+    {
+      "family_id": "family_raw_00645_0e94a27016",
+      "source_position": 923,
+      "decision": "approve",
+      "notes": "Minimal çift c11 'pansiyonu' / hard_01 (c03) 'pansiyonları' yalnız kritik sözcükte ayrılıyor. Küçük çekince: hard_02 (c02) 'pansiyondaki arkadaşlarını arayıp' alıcıyı pansiyon yerine arkadaşlar yapıyor; yumuşak ama geçerli bir negatif."
+    },
+    {
+      "family_id": "family_raw_00646_0d894f56f3",
+      "source_position": 924,
+      "decision": "approve",
+      "notes": "Gold c03 ve minimal negatif c01 'satıcıdan' doğru. hard_03 (c09) 'aktartan' (ettirgen) ince bir negatif: pazaryeri parayı başkasına aktarttırıyor, yani doğrudan göndermiyor. Gündelik okumada 'gönderdi'ye yakın düşebilir, ama fail farkı açık olduğu için kabul edilebilir."
+    },
+    {
+      "family_id": "family_raw_00648_51cb91f9ed",
+      "source_position": 925,
+      "decision": "needs_fix",
+      "notes": "hard_02 (c11) 'turnuvadan önceki son hafta ... hazırlanacak' gelecek zaman, oysa aynı belgedeki 'Turnuva ... düzenlendi' geçmiş zaman; belge kendi içinde çelişiyor. 'hazırlanacaktı' ile zaman tutarlı oluyor; cümle gerçekleşmemiş bir planı anlatıyor ve olumsuz aday olarak kalıyor."
+    },
+    {
+      "family_id": "family_raw_00650_a136fc11cc",
+      "source_position": 926,
+      "decision": "approve",
+      "notes": "Gold c08 'selamlaştırdıktan' RECP.CAUS'u taşıyor ve sorguyu karşılıyor. hard_01 (c01) komşuların muhtarın yanında kendiliğinden selamlaştığını söylüyor, muhtarın onları selamlaştırdığını değil; bu tasarlanan RECP↔RECP.CAUS farkı. c09'da çayın reddedilmesi, sorgudaki 'çay ısmarlamış' ile çelişiyor."
+    },
+    {
+      "family_id": "family_raw_00652_dfbb2d8f4c",
+      "source_position": 927,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00653_3a51fd56cd",
+      "source_position": 928,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00657_8e9647ff2e",
+      "source_position": 929,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00659_b41d516990",
+      "source_position": 930,
+      "decision": "needs_fix",
+      "notes": "hard_02 (c02) 'bekletilmeyecek kişi ... oldu' 'bekletilmemesine karar verilen kişi Hatice'ydi' diye okunuyor, 'bekletilecek' yapıldı. hard_03 (c05) 'sırada beklememiş' sorguyu fiilen gerektiriyor (beklemediyse bekletilmemiştir), 'beklemiş' yapıldı. hard_06 (c08) 'sıraya bile alınmamış' yaşlıya öncelik okumasında 'sıraya girmeden işlem gördü' anlamına gelebiliyor; 'alınmadan geri çevrilmiş' ile reddedilme anlamı netleşiyor."
+    },
+    {
+      "family_id": "family_raw_00660_048749c583",
+      "source_position": 931,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00662_5a66e3e6b8",
+      "source_position": 932,
+      "decision": "approve",
+      "notes": "Küçük not: hard_03 (c03) 'müşterinin ofisinden' sorgudaki sahipsiz 'ofisten'den farklı bir yer olarak okunuyor. Kabul edilebilir."
+    },
+    {
+      "family_id": "family_raw_00664_c9161d8341",
+      "source_position": 933,
+      "decision": "needs_fix",
+      "notes": "hard_03 (c10) 'şüpheli, sevkiyat rafının arkasına gizletti' nesnesiz ve ettirilen kişisiz olduğu için kırık okunuyor; düzeltme 'kolileri' nesnesini ekleyip cümleyi doğallaştırıyor. hard_01 (c07) 'gizledi' de nesnesiz, ama strict çift olduğu için dokunulmadı. Türkçede nesne düşürmek dilbilgisel; doğallığını Kuzey onaylamalı."
+    },
+    {
+      "family_id": "family_raw_00667_17c124394c",
+      "source_position": 934,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00669_27292f18ed",
+      "source_position": 935,
+      "decision": "approve",
+      "notes": "Strict-minimal çift (c01/c05: değiştirdiğini/değiştireceğini) temiz, iki cümle yalnız kritik kelimede ayrılıyor. hard_08 (c08) 'öğrenmeyen ... geri çekti' ve hard_03 (c02) 'değiştirmediğini öğrenen ... geri çekti' pragmatik olarak tuhaf ama dilbilgisel. c09 doğal, judge'ın unnatural işareti yerinde değil."
+    },
+    {
+      "family_id": "family_raw_00670_23114f4c85",
+      "source_position": 936,
+      "decision": "approve",
+      "notes": "Küçük not: hard_03 (c03) 'araba taksitleri' bir taşıt kredisi de olabilir. Varsayılan okumada sorgudaki 'kalan kredi borcu'ndan farklı bir borç olduğu için onaylandı."
+    },
+    {
+      "family_id": "family_raw_00672_0c3ba5f84b",
+      "source_position": 937,
+      "decision": "approve",
+      "notes": "Gold c08 'geçmezse' koşulu ve dönem başı sözünü koruyor. hard_01 (c02) 'geçmediği için ... gönderdi' gerçekleşmiş sonucu anlatıyor, söz ya da koşul yok; karşıtlık temiz."
+    },
+    {
+      "family_id": "family_raw_00675_1d593877ec",
+      "source_position": 938,
+      "decision": "approve",
+      "notes": "Gold c01 doğru. Küçük not: gold'daki 'Salı toplantıları ne zaman yapılırsa yapılsın' ifadesi, bağlamdaki sabit saatle (salı 10:00) hafifçe çelişiyor. Kuzey isterse 'Hangi salı toplantısı olursa olsun' biçimine çevirebilir; zorunlu değil."
+    },
+    {
+      "family_id": "family_raw_00676_e4f05cf7c4",
+      "source_position": 939,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00678_858e6924bb",
+      "source_position": 940,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00680_687022dd32",
+      "source_position": 941,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00683_6775fc22ef",
+      "source_position": 942,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00684_23a3a7e20e",
+      "source_position": 943,
+      "decision": "approve",
+      "notes": "Gold (c09) 'tansiyonlarını' iyelikten sonra gelen -nı allomorfunu kullanıyor; surface_forms listesinde yok ama geçerli bir belirtme allomorfu, hata değil."
+    },
+    {
+      "family_id": "family_raw_00686_9d2d369e97",
+      "source_position": 944,
+      "decision": "approve",
+      "notes": "Küçük not: hard_07 (c11) 'işletme seferleri bir türlü durduramadı' pragmatik olarak tuhaf ve gerçek bir rol ters çevirmesi değil, ama 'biz teleferiğe binmiştik' dediği için sorguyu karşılamadığı açık. Düzeltme gerekmiyor."
+    },
+    {
+      "family_id": "family_raw_00688_60fa22f7fe",
+      "source_position": 945,
+      "decision": "needs_fix",
+      "notes": "hard_03 (c10) 'iki avukatla paylaştığımız ortak odamıza' diyor. Bu oda da iki avukatın birlikte kullandığı oda olduğu için sorgunun önermesini karşılıyor. Düzeltme 'iki avukatın değil, bizim ortak odamıza' ile 1PL ve 3PL sahip arasındaki karşıtlığı açık hale getiriyor. Örtüşme kapısı korunuyor."
+    },
+    {
+      "family_id": "family_raw_00689_fb4defef6a",
+      "source_position": 946,
+      "decision": "approve",
+      "notes": "hard_02 (c02) 'Halkbank ... mevduat faizini de yükseltti mi?' evet/hayır sorusu: özneyi değil olayı soruyor, 'de' ile ikinci eyleme odaklanıyor. Önvarsayım farkı gerçek ve Q.PART.SCOPE'un ölçtüğü şey bu, ama hakem c02'yi de doğru saydı. Kuzey odak farkını yeterli bulmazsa bu özellik genel olarak sorunludur; yerel bir düzeltme yok. c05/c08 ağır ama dilbilgisel."
+    },
+    {
+      "family_id": "family_raw_00692_f5013b386b",
+      "source_position": 947,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00694_8027f51b65",
+      "source_position": 948,
+      "decision": "needs_fix",
+      "notes": "hard_03 (c02) 'itirazınızı ... yeniden görüşeceksiniz', failsiz edilgen 'yeniden görüşülecek' ile pratikte aynı bilgiyi veriyor ve doğal da değil. Fiil 'yeniden düzenleyeceksiniz' yapılıyor. hard_08 (c06)'da sahipsiz 'itiraz' muhalefetin kendi itirazı gibi okunabiliyor; 'vatandaş itirazı' ile itirazın başkasına ait olduğu netleşiyor. Not: hard_01 (c09) 'itirazın' gruba 2SG hitap ettiği için pragmatik olarak tuhaf ama minimal çift gereği bırakıldı."
+    },
+    {
+      "family_id": "family_raw_00696_38e7d031c9",
+      "source_position": 949,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00700_7d1f5406ea",
+      "source_position": 950,
+      "decision": "needs_fix",
+      "notes": "hard_07 (c04) 'Ayşe kredi kartından tamamen vazgeçti' cümlesi 'tamamen' ile birlikte genel okumada 'kredi kartı kullanmayı tümden bıraktı' anlamına geliyor, yani sorguyu da karşılıyor. 'en çok kullandığı kredi kartından' eklemesi tek bir kartı kastettiğini netleştiriyor; tekil iyelik+ayrılma (kartından) korunuyor."
+    },
+    {
+      "family_id": "family_raw_00702_abaaef939d",
+      "source_position": 951,
+      "decision": "needs_fix",
+      "notes": "hard_01 (c04) 'durakta unutulmuş ilaç poşetinin eczaneden alındığını' kayıp eşya bağlamında 'poşet eczaneden teslim alındı' diye okunabiliyor. Bu okuma poşetin önce eczaneye bırakıldığını gerektirdiği için c04 ikinci doğru cevaba yaklaşıyor. 'satın alındığını' yapınca yalnız 'eczaneden satın alınmış' okuması kalıyor; ABL kritik sözcüğü korunuyor."
+    },
+    {
+      "family_id": "family_raw_00703_7802cc2152",
+      "source_position": 952,
+      "decision": "approve",
+      "notes": "hard_07 (c04): görevlinin, yardıma gelen müdüre kitapları dizdirmesi pragmatik olarak biraz tuhaf. Yine de dilbilgisel ve rol ters çevirme negatifi olarak geçerli."
+    },
+    {
+      "family_id": "family_raw_00704_beace24c90",
+      "source_position": 953,
+      "decision": "approve",
+      "notes": "Sorun yok. Küçük not: hard_02 (c08) 'kanundan önceki eski harç' ifadesinde hangi kanunun kastedildiği belirsiz, ama yürürlükteki yasal harç olmadığı açık; negatif geçerli."
+    },
+    {
+      "family_id": "family_raw_00707_fd4f908072",
+      "source_position": 954,
+      "decision": "needs_fix",
+      "notes": "hard_02 (c07) 'ekibi İzmir ofisinde tuttu, başka bir yere taşımadı', sorgudaki 'İzmir bürosundan ayrılmadı, oraya yerleştirildi' ile fiilen aynı şeyi söylüyor; ikinci doğru aday. Düzeltmede ekip bir süre İzmir'de tutulup sonra başka yere taşınıyor, LOC 'ofisinde' korunuyor. Sorgu ile gold'daki 'ayrılmadı/çekmedi + oraya taşıdı' kurgusu biraz tuhaf ama birbiriyle tutarlı."
+    },
+    {
+      "family_id": "family_raw_00708_9801b36f93",
+      "source_position": 955,
+      "decision": "approve",
+      "notes": "Gold c09 'kapsamındaydı' doğru. hard_01 (c08) 'kapsamındaymış' tasarım gereği aktarım/kanıtsallık karşıtlığı. Ancak miratif ('meğer') okumada aynı olguyu bildirdiği düşünülebilir; karar Kuzey'de. c03 (teslimde garanti kapsamındaydı) zayıf ama geçerli bir zaman tuzağı."
+    },
+    {
+      "family_id": "family_raw_00711_ee20c0c5ca",
+      "source_position": 956,
+      "decision": "approve",
+      "notes": "Gold c10 doğru. Hakemin doğal bulmadığı hard_03 (c09) 'ablamın yazdırdığı dilekçe' aslında doğal Türkçe ('arzuhalciye yazdırmak'). Dilekçeyi yazan kişiyi değiştirdiği için geçerli bir negatif. hard_07 (c07) 'sandı' yanlış inanç ima ettiği için negatif olarak çalışıyor."
+    },
+    {
+      "family_id": "family_raw_00712_8a12f9c8b3",
+      "source_position": 957,
+      "decision": "needs_fix",
+      "notes": "hard_03 (c08) 'imzalayacakmış': sorgu ('Ayşe'den duyduğuma göre') da aday ('Ayşe'nin anlattığına bakılırsa') da duyum çerçevesinde, bu yüzden -AcAkmIş'ın 'imzalayacaktı (söylenene göre)' okuması sorguyu karşılıyor. 'imzalamıştı' (PLUPRF, gerçekleşmiş olay) -DI geçmiş katmanını koruyor ve gerçekleşmemiş niyet ↔ gerçekleşmiş olay karşıtlığını netleştiriyor."
+    },
+    {
+      "family_id": "family_raw_00714_e56e8ad62c",
+      "source_position": 958,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00715_6fd8a5c329",
+      "source_position": 959,
+      "decision": "approve",
+      "notes": "Morph judge'ın belirsizliği yersiz: c10'daki 'sınıfı' ACC (sınıfı geçmek), c07'deki 'sınıfı' POSS.3SG (sınıfı dersliğe geçen). Hedeflenen bağlamsal belirsizlik doğru kurulmuş."
+    },
+    {
+      "family_id": "family_raw_00718_0c1587a26a",
+      "source_position": 960,
+      "decision": "needs_fix",
+      "notes": "hard_03 (c09) 'iki kez aranamadı' doğal değil; 'iki kez arandı ama ulaşılamadı' diye okunursa sorguyu (alıcıyı iki kez aradılar) karşılıyor. 'bir kez bile aranamadı' yapılınca hiç aranmadığı netleşiyor, kritik kelime 'aranamadı' (ABIL.NEG) korunuyor; lexical gate hâlâ geçiyor (gold kadar örtüşen hard 7→6, eşik 4)."
+    },
+    {
+      "family_id": "family_raw_00721_a3e9c4dcad",
+      "source_position": 961,
+      "decision": "approve",
+      "notes": "Küçük not: hard_01 (c05) ile hard_02 (c09) neredeyse aynı (ikisi de 'ödeyeceğimi'), ama ikisi de geçerli negatif. hard_07 (c02) 'ortak kartımızla ödediğimizi' sorgudaki 'kendi kartımla ödediğimi'den açıkça ayrılıyor."
+    },
+    {
+      "family_id": "family_raw_00724_a4f127504c",
+      "source_position": 962,
+      "decision": "needs_fix",
+      "notes": "hard_08 (c04) 'rehberimizin tur otobüsü' rehberin bizimle bindiği otobüs, yani bizim otobüsümüz olarak okunabiliyor; 'arkamızdaki tur otobüsü' ile -mız eki başka sözcükte kalıyor ve otobüs açıkça başka oluyor. hard_03 (c05) 'onların' bağlamdaki kafileyi gösteriyor, yani gold ile aynı otobüs; 'başka bir kafilenin' 3. kişi iyeliği koruyup gönderimi ayırıyor. Not: c10 'tur otobüsüm' şoför ağzından aynı otobüs de olabilir, ama bu POSS.1PL↔1SG karşıtlığının doğasında var."
+    },
+    {
+      "family_id": "family_raw_00725_9df62abdda",
+      "source_position": 963,
+      "decision": "approve",
+      "notes": "hard_02 (c05) 'doktorla köylüler anlattı' ve hard_01 (c06) 'doktora köylüler anlattı' nesnesiz olduğu için biraz eksik duruyor ama dilbilgisel. Minimal çift (doktoru/doktora) doğru."
+    },
+    {
+      "family_id": "family_raw_00726_dcc27d7284",
+      "source_position": 964,
+      "decision": "approve",
+      "notes": "Gold c09 ve minimal negatif c08 ('dönmeden') yalnız kritik sözcükte ayrışıyor. hard_03 (c11) 'dönünceye kadar ... düzenlendi' biraz kırık ('dönene kadar düzenlenmişti' daha doğal) ama anlaşılır ve yanlış olduğu açık; değişiklik şart değil."
+    },
+    {
+      "family_id": "family_raw_00729_e75f151cd0",
+      "source_position": 965,
+      "decision": "needs_fix",
+      "notes": "hard_07 (c07) 'hikâyeniz' nezaket (siz) okumasıyla tek kişinin hikâyesi olabilir ve gold'la eşleşir; 'ortak hikâyeniz' ile ortak/çoğul sahiplik zorunlu hâle getirildi. hard_03 (c01) 'hikâyenden bir bölüm seçilmiş' kısmen 'hikâyen seçildi' sayılabilir; 'hikâyenden esinlenen bir şiir seçilmiş' ile ABL korunup net negatif yapıldı. Minimal çift (c04/c03) değişmedi."
+    },
+    {
+      "family_id": "family_raw_00730_9278323048",
+      "source_position": 966,
+      "decision": "needs_fix",
+      "notes": "hard_03 (c06) 'mühendisler robotları çocuklara çarpıştırttı': sorgudaki 'onların yönlendirmesiyle' 'mühendislerin rehberliğiyle' diye okunursa c06 da sorguyu karşılıyor, çünkü çarpışma yine mühendislerin yönlendirmesiyle oluyor (morfoloji yargıcı da c06'yı belirsiz işaretlemiş). Sorguya 'bizzat' eklemek yönlendirmeyi mühendislerin kendisine bağlıyor; gold c01 etkilenmiyor. Minimal negatif c02 'mühendisler ... çarpıştı' anlamca tuhaf ama katı minimal çiftin kaçınılmaz sonucu."
+    },
+    {
+      "family_id": "family_raw_00732_053345d2d3",
+      "source_position": 967,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00734_1e4be111e8",
+      "source_position": 968,
+      "decision": "reject",
+      "notes": "Varış noktası bir taşıyıcı (lojistik firma) olduğu için yönelme/ayrılma karşıtlığı anlamı ayırmıyor: hard_01 (c06) 'lojistik firmadan yollandı' gündelik dilde 'firma aracılığıyla gönderildi' diye okunuyor ('kargodan yolladım' gibi). hard_03 (c03) 'firmanın aracıyla yollandı' ve hard_02 (c08) 'firmada bekletildi' de ütünün firmaya ulaştığını ima ediyor. Katı minimal çift korunarak yerel düzeltme mümkün değil; taşıyıcı olmayan bir varış noktasıyla (servis, depo, üretici) yeniden üretilmeli."
+    },
+    {
+      "family_id": "family_raw_00737_2e2f4d0847",
+      "source_position": 969,
+      "decision": "approve",
+      "notes": "Gold c06 'taşındığı' sözlükselleşmiş dönüşlü -n taşıyor; taxonomy REFL için '-n' ekini kabul ediyor. hard_01 (c04) 'annesini taşıdığı' başkasına yapma, hard_02 (c08) 'sandık taşındığı' edilgen anlam veriyor; karşıtlık doğru kurulmuş. Morfoloji hakeminin 'not_confirmed' demesinin nedeni sorgunun paraphrase olması. Kuzey taşın-'ın REFL sayılmasını teyit etsin."
+    },
+    {
+      "family_id": "family_raw_00739_06294bb2c5",
+      "source_position": 970,
+      "decision": "approve",
+      "notes": "hard_07 (c09) koşulu tersine çeviriyor ('Hasan Bey yürütecekse kapıcı izne çıkabilecek'): Hasan Bey'in görevi üstleneceği kararlaştırılmamış, izin ona bağlanmış. 'Ancak o zaman' okumasıyla dolaylı olarak aynı sonuç çıkıyor ama önerme farklı, negatif olarak kabul edilebilir."
+    },
+    {
+      "family_id": "family_raw_00740_7419a69369",
+      "source_position": 971,
+      "decision": "needs_fix",
+      "notes": "hard_07 (c10)'da Elif, Deniz'in bilgisayarında oynamak istemiş ama ekran kartı yetmediği için oynayamamış. Sorgunun ana bilgisi (engel isteksizlik değil donanım) aynen karşılanıyor, tek fark bilgisayarın sahibi. Düzeltme oyuncu ile sahibi yer değiştiriyor: 'Deniz, Elif'in eski dizüstü bilgisayarında ... oynayamadı'."
+    },
+    {
+      "family_id": "family_raw_00742_d98ce6e793",
+      "source_position": 972,
+      "decision": "approve",
+      "notes": "Gold c04 'şirketimizden' (-den), sorgudaki 'şirketten' (-ten) ile aynı işlevde farklı allomorf; geçerli. 'Önceki çeyrekte' ile 'geçen çeyrekte' eşdeğer."
+    },
+    {
+      "family_id": "family_raw_00744_47c1ea8fc1",
+      "source_position": 973,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00748_ccce47715a",
+      "source_position": 974,
+      "decision": "approve",
+      "notes": "Yargıç hard_07 (c03) 'dörder dosya vermek istedi' adayını doğru saymış, ama cümle dosyaların verildiğini söylemiyor; geçerli bir kip olumsuzu. Minimal çift c06/c02 yalnız 'dörder/dört' farkıyla temiz."
+    },
+    {
+      "family_id": "family_raw_00750_09e4a428ed",
+      "source_position": 975,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00752_a35e235a38",
+      "source_position": 976,
+      "decision": "needs_fix",
+      "notes": "hard_04 (c09) 'ekibiyle ambalaj tedarikçisiyle' art arda iki -(y)lA kullanıyor; kulağa ağır geliyor ve belirsiz. Gold'daki yapıya uygun olarak 'ekibiyle birlikte' yapıldı. hard_07 (c05) işteş fiilde rol çevirmesi yazışmanın kendisini değiştirmiyor, fark yalnız kaydı kimin geçirdiğinde (Deniz Hanım değil taşıyıcı temsilcisi); yine de geçerli bir negatif."
+    },
+    {
+      "family_id": "family_raw_00753_87d064f218",
+      "source_position": 977,
+      "decision": "needs_fix",
+      "notes": "hard_05 (c04) 'yenileyecek… ayıracak' gelecek zamanı, ortak bağlamdaki 'Noterdeki işlem yarım saat kadar sürdü' ile çelişiyor. İlk yüklemi 'yeniledi' yapmak zaman tuzağını ('ayıracak') koruyor ve metni tutarlı hale getiriyor. c07'deki 'kendilerine' kiracılara gönderimli okunuyor; nezaket çoğulu okuması zayıf, sorun yok."
+    },
+    {
+      "family_id": "family_raw_00754_43dc08b1bf",
+      "source_position": 978,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00757_56729a1326",
+      "source_position": 979,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00758_55930e8c5d",
+      "source_position": 980,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00759_2b55e4ca3e",
+      "source_position": 981,
+      "decision": "needs_fix",
+      "notes": "hard_01 (c02) 'raporun TBMM'de düzenlenen bir toplantıda sunulması' milletvekillerine sunum, yani 'Meclis'e sundu' olarak okunabilir. Düzeltme toplantıyı 'basın toplantısı' yapıyor: rapor Meclis'e değil basına sunulmuş oluyor. Kritik sözcük 'TBMM'de' aynı kalıyor."
+    },
+    {
+      "family_id": "family_raw_00763_0386e18a5f",
+      "source_position": 982,
+      "decision": "needs_fix",
+      "notes": "hard_02 (c04) 'otobanın gişelerini kapattığını': kar haberlerinde gişelerin kapatılması otoyolun trafiğe kapatılması demek, bu yüzden c04 sorguyu karşılıyor sayılabilir. 'dinlenme tesislerini' ile GEN'li 'otobanın' korunuyor ve kapatılan şey açıkça otoyol olmaktan çıkıyor. c08 'komşu ilin otoyolu' pragmatik olarak biraz tuhaf ama farklı bir otoyol, sorun değil."
+    },
+    {
+      "family_id": "family_raw_00765_fc179fc2f7",
+      "source_position": 983,
+      "decision": "approve",
+      "notes": "Küçük not: hard_06 (c03) dar gelen montun kuryeye geri verildiğini söylüyor. Kapıda deneme açıkça yazmıyor ama ima edilebilir; insan kontrolünde bakılabilir."
+    },
+    {
+      "family_id": "family_raw_00766_0341164279",
+      "source_position": 984,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00769_b6dded20e4",
+      "source_position": 985,
+      "decision": "needs_fix",
+      "notes": "positive (c05) 'Selin, geçen hafta Bora'nın birikimini ... aktardığını söyledi' iki türlü okunuyor: Bora aktarmış, ya da Selin Bora'nın birikimini aktarmış ('Bora'nın' = iyelik). İkinci okuma sorguyla çelişiyor. 'Bora'nın geçen hafta birikimini' sıralamasıyla Bora özne olarak sabitlendi; minimal çift bozulmasın diye aynı değişiklik hard_01 (c02)'ye, gold'a kelime sırası avantajı kalmasın diye c01/c06/c07/c10'a da uygulandı. c09 ('aktaracağını') bilerek değişmedi, çünkü 'geçen hafta' orada 'söyledi'ye bağlı."
+    },
+    {
+      "family_id": "family_raw_00770_036805b8f6",
+      "source_position": 986,
+      "decision": "needs_fix",
+      "notes": "hard_03 (c05) 'açık değildir': 2020 raporu bağlamında bugünden bakınca 'açık değildi' ile aynı olguyu veriyor, ikinci doğru cevap gibi okunabilir. 'artık' eklenince koleksiyonun önceden açık olduğu ima ediliyor ve sorguyla çelişiyor. Ayrıca hard_05 (c08) '2021'de dijitalleştirdiği' koleksiyon 2020 faaliyet raporunda geçiyor (kronoloji hatası); '2018'de' ile zaman tuzağı korunuyor."
+    },
+    {
+      "family_id": "family_raw_00773_c51cdd28bd",
+      "source_position": 987,
+      "decision": "approve",
+      "notes": "hard_03 (c05) 'açıklanacakmış' aynı planı duyum kipiyle veriyor. Taksonomide kanıtsallık ayrı bir anlam farkı sayıldığı için negatif olması tasarıma uygun, ama Kuzey 'aynı bilgi, yalnız aktarım' diye okursa ikinci doğru olur. hard_02 (c09) 'açıklanacak' (düz gelecek) de daha zayıf biçimde aynı riski taşıyor; insan kararı gerekli. hard_07 (c11) 'açıklanmalıydı' doğal."
+    },
+    {
+      "family_id": "family_raw_00774_97a0f9ac30",
+      "source_position": 988,
+      "decision": "approve",
+      "notes": "Gold c05 'aleyhine dava açtı' = 'mahkemeye verdi'. 'yıktığı'nın öznesi ileri gönderimle (komşusu) çözülüyor; biraz dolambaçlı ama anlaşılır. Negatifler net."
+    },
+    {
+      "family_id": "family_raw_00775_e6c01cdd5d",
+      "source_position": 989,
+      "decision": "approve",
+      "notes": "Küçük not: hard_02 (c03) 'ödemesini yapınca indirim sona ermiş' ödemeden hemen sonra (indirim alınmış) okuması veriyor, 'yaparken' ise ödeme sırasında demek; karşıtlık ince ama feature_delta ile uyumlu, Kuzey baksın."
+    },
+    {
+      "family_id": "family_raw_00778_ccbe5d958d",
+      "source_position": 990,
+      "decision": "approve",
+      "notes": "Hakemlerin aksine c06 'danışmana sordu' ve c08 'danışmanlığı sordu' dilbilgisel. Tek risk hard_03 (c08): 'psikolojik danışmanlığı sordu' (hizmet) ile 'rehber öğretmeni sordu' (kişi) arasındaki fark ince ama amaçlanan -lIk türetim karşıtlığı. Kuzey kontrol etsin; ilgili sayarsa c08'e 'okul dışı' gibi bir niteleyici eklenebilir."
+    },
+    {
+      "family_id": "family_raw_00780_3dcb66b27f",
+      "source_position": 991,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00784_e2a6ea4e9a",
+      "source_position": 992,
+      "decision": "approve",
+      "notes": "Gold 'dolapta' (-ta), sorgudaki 'dolabın içinde' ile aynı bulunma işlevinde; geçerli bir allomorf negatif olarak kullanılmamış (c06 'dolap da' bağlaç). Gold'daki 'şu an da' bağlaç okumasıyla dilbilgisel."
+    },
+    {
+      "family_id": "family_raw_00785_503c271357",
+      "source_position": 993,
+      "decision": "approve",
+      "notes": "Küçük not: hard_01 (c10) 'üretimi arttı' ile 'daha üretken çalıştı' arasındaki fark (çıktı ↔ verimlilik) amaçlanan türetim karşıtlığı. Gündelik okumada bu ikisi yakın sayılabileceği için en riskli negatif bu; Kuzey'in onayı iyi olur."
+    },
+    {
+      "family_id": "family_raw_00787_484707f4f8",
+      "source_position": 994,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00790_0320bd1dd8",
+      "source_position": 995,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00791_21eb2ceb0d",
+      "source_position": 996,
+      "decision": "approve",
+      "notes": "Öncelik bayrağı c11 yüzünden: c11'deki 'maaşları' PL+POSS.3SG (Nermin Hanım'ın iki ayrı maaşı) ve noun_possessor_number_trap olarak tasarlanmış. Morfoloji hakeminin 'belirsiz' işareti hata değil."
+    },
+    {
+      "family_id": "family_raw_00792_b7927c5543",
+      "source_position": 997,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00794_4db488b58e",
+      "source_position": 998,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00795_56eacd6913",
+      "source_position": 999,
+      "decision": "approve",
+      "notes": "Gold c03 'firmasınca bildirilen' ile minimal negatif c09 'firmasına bildirilen' yalnız kritik sözcükte ayrılıyor, karşıtlık temiz. Çekince: hard_03 (c11) 'kargo firmasıyla birlikte tutanağa bağlanan hasar' ortak tutanak anlatıyor, bildirenin kargo firması olduğunu söylemiyor; sorguya yakın ama ayırt edilebilir."
+    },
+    {
+      "family_id": "family_raw_00799_3967c3e1b9",
+      "source_position": 1000,
+      "decision": "approve",
+      "notes": "Sorun yok. Not: hard_03 (c03) 'ortak kargonuz' ve hard_02 (c07) 'kargomuz' muhatabı da kapsayabilecek çoğul iyelikler; tasarlanan senin↔sizin/bizim karşıtlığı bu ve 'ortak' sözcüğü farkı belirginleştiriyor."
+    },
+    {
+      "family_id": "family_raw_00801_8a11ac0231",
+      "source_position": 1001,
+      "decision": "needs_fix",
+      "notes": "hard_08 (c04) 'komisyonlardaki raportörlük görevlerimden çekilmiştim', sorgudaki 'komisyonların her birindeki görevi bırakmıştım' ifadesini karşılıyor, çünkü sorgu görev türünü belirtmiyor. Önerilen 'üyeliklerimi ise sürdürmüştüm' eki sorunu çözmüyor, sorgunun 'üyesi olduğum' ifadesi de üyeliğin sürdüğüyle uyumlu. 'komisyonlar dışındaki görevlerimden' ile komisyon görevlerinin sürdüğü netleşiyor ve kapsam tuzağı korunuyor."
+    },
+    {
+      "family_id": "family_raw_00802_134d9981a6",
+      "source_position": 1002,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00804_0568ecc276",
+      "source_position": 1003,
+      "decision": "approve",
+      "notes": "Küçük not: hard_04 (c01) yalnız gerekçeyi değiştiriyor (satış yerine ipotek işlemi). Bağlam satışı anlattığı için ince ama geçerli bir negatif."
+    },
+    {
+      "family_id": "family_raw_00806_2766fd4800",
+      "source_position": 1004,
+      "decision": "approve",
+      "notes": "hard_02 (c07) uygulamanın kurumlara ücretsiz lisansla dağıtılacağını söylüyor, ziyaretçiye ücretsiz sunulacağını söylemiyor; negatif olarak geçerli."
+    },
+    {
+      "family_id": "family_raw_00807_f8e075c90c",
+      "source_position": 1005,
+      "decision": "approve",
+      "notes": "Küçük not: hard_03 (c06) 'izleyicilere meslektaşıma ben okuttum' iki yönelme hâli yüzünden hantal ama dilbilgisel ve açık bir negatif. hard_01 (c07) 'bildiriden yalnızca bir bölüm okudum' kısmi okuma (ayrılma hâli ↔ belirtme hâli); 'yalnızca' bütünün okunmadığını gösterdiği için negatif sayılabilir."
+    },
+    {
+      "family_id": "family_raw_00809_1c5ccb84d5",
+      "source_position": 1006,
+      "decision": "needs_fix",
+      "notes": "hard_07 (c05) 'kefil olacaktı ama ev sahibi gelmedi' ile ortak bağlamdaki 'Noter memuru tarafların kimlik bilgilerini inceleyip belgeyi onayladı' çelişiyor: ev sahibi gelmediyse belge onaylanamaz. 'ev sahibi başka bir kefili tercih etti' Selim'in kefil olmadığını koruyor ve iki bağlam cümlesiyle de tutarlı. c06/c11 ile bu bağlam cümlesi arasındaki gerilim hafif, olduğu gibi kalabilir."
+    },
+    {
+      "family_id": "family_raw_00812_da7343dd21",
+      "source_position": 1007,
+      "decision": "needs_fix",
+      "notes": "hard_08 (c10) sorgudaki olayın tamamını ('kulaklıklar dağıtıldıktan sonra başlattı') düz -dı ile ve kaynak belirtmeden veriyor; hemen ardından 'kayıt saatlerinden anlaşıldığı kadarıyla' geldiği için okuyucu metnin tamamını kayıta dayalı sayıp doğru cevap kabul edebilir. Başa 'Salondakilerin bizzat gördüğü üzere' eklemek ana olayın gözleme dayandığını açıkça gösteriyor. Sınırda bir vaka, Kuzey onayı gerekir."
+    },
+    {
+      "family_id": "family_raw_00813_a90d16d5f9",
+      "source_position": 1008,
+      "decision": "needs_fix",
+      "notes": "hard_07 (c02) 'para göndermeyecekti' tek başına yalnızca niyet bildiriyor; sonucu açık kaldığı için 'göndermedi' gibi okunup sorguya uyabiliyor. 'ama son anda havale etti' eklenince paranın gönderildiği netleşiyor; kritik sözcük değişmiyor. 'gönderdi' yerine 'havale etti' seçildi, çünkü reviewer'ın 'gönderdi' ifadesi BM25'te gold'u en üste çıkarıyordu."
+    },
+    {
+      "family_id": "family_raw_00817_91707ea3f5",
+      "source_position": 1009,
+      "decision": "approve",
+      "notes": "hard_01 (c06) 'içtiğinden ... dönmeyecekti' biraz zorlama ama minimal çift gereği kabul edilebilir. Judge'ın c11'i çelişkili saymasına katılmıyorum: 'içmeseydi dönmeyecekti' yan etki senaryosu olarak tutarlı ve geçerli bir negatif. hard_07 (c10) 'içse ... dönmez' genel koşul, geçmişteki olayı bildirmiyor."
+    },
+    {
+      "family_id": "family_raw_00818_c1b9c9b0b8",
+      "source_position": 1010,
+      "decision": "approve",
+      "notes": "Gold c03 'sürerse' doğru. Çekince: minimal negatif hard_01 (c08) 'artış sürdüğünden ... çıkabileceğini' sonucu yine olasılık olarak verdiği için sorguya çok yakın. 'Koşul ↔ gerçekleşmiş neden' karşıtlığı tasarım gereği ama katı minimal çift olduğundan yerel düzeltme yok; Kuzey'in onayına bırakılmalı. c06 'akaryakıt vergilerindeki artış' da 'zam'a yakın ama farklı."
+    },
+    {
+      "family_id": "family_raw_00821_6801a52a33",
+      "source_position": 1011,
+      "decision": "needs_fix",
+      "notes": "hard_02 (c11) 'henüz inceleyecekti' doğal değil. 'tam inceleyecekti' (tam incelemek üzereydi) yapıldı; 'henüz başlamamıştı ↔ hâlâ sürüyordu' karşıtlığı korunuyor. c02 (şimdiki zaman) ve c08 (geçmişte alışkanlık) zaman/görünüş farkına dayanan ince ama geçerli negatifler."
+    },
+    {
+      "family_id": "family_raw_00822_d4d1dd3f7d",
+      "source_position": 1012,
+      "decision": "approve",
+      "notes": "Gold c02 'kitaplıkta' (-ta), sorgudaki 'kütüphanesinde' (-de) ile aynı bulunma işlevinde; geçerli allomorf. hard_01 (c09) 'kitaplıktan alınıp dağıtıldı' yeri belirtmiyor, cevap sayılmaz."
+    },
+    {
+      "family_id": "family_raw_00824_8dd3976fcd",
+      "source_position": 1013,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00827_f7824baca9",
+      "source_position": 1014,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00830_806e3eae8f",
+      "source_position": 1015,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00831_3ea79d4c23",
+      "source_position": 1016,
+      "decision": "needs_fix",
+      "notes": "Yargıcın hard_03 (c03) kararı yanlış: 'binmeseydim ... dönecektim' tura binildiğini ima ediyor, iyi bir olumsuz. hard_02 (c06) 'binmeyeceğim ... döneceğim' gelecek zaman, bağlamdaki 'O hafta deniz dalgalıydı' ile çelişiyor; aile 925'teki düzeltmeyle tutarlı olarak 'binmeyecektim ... dönecektim' yapıldı, gerçekleşmemiş plan olarak olumsuz kalıyor."
+    },
+    {
+      "family_id": "family_raw_00834_9d13c6bb3d",
+      "source_position": 1017,
+      "decision": "approve",
+      "notes": "Küçük not: hard_02 (c09) 'kabul etmemelidir' denetim raporu bağlamında öneri olarak okunuyor ve sorgudan ayrılıyor; yine de resmî dilde kural cümlesine yakın."
+    },
+    {
+      "family_id": "family_raw_00835_88886d29ee",
+      "source_position": 1018,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00837_07eef859de",
+      "source_position": 1019,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00839_79342b46a2",
+      "source_position": 1020,
+      "decision": "approve",
+      "notes": "hard_08 (c04) 'bahçelerinden birer metre taşan çitleri söktü' biraz zorlama ama dilbilgisel ve bahçe kaybı bildirmiyor; düzeltmek şart değil."
+    },
+    {
+      "family_id": "family_raw_00840_0ec4e5ae2b",
+      "source_position": 1021,
+      "decision": "needs_fix",
+      "notes": "hard_02 (c08) 'tartırmıştı' yanlış; 'tartmak' fiilinin ettirgeni 'tarttırmak', düzeltme 'tarttırmıştı'. Ayrıca hard_03 (c11) 'grup valizlerinden ayrı kalmıştı', aynı cümledeki 'eşyalarına ancak otele vardığında kavuşan' ile birleşince yolcunun kendi valizlerinin de grup valizleri arasında olduğunu ima ediyor, yani ikinci doğru sayılabilir. Bunu yerel bir düzeltmeyle temizleyemedim (ör. 'grubun ortak malzeme valizlerinden'), Kuzey karar vermeli. c01/c10 sorgudan yalnız tekil/çoğul farkıyla ayrılıyor; bu tasarım gereği."
+    },
+    {
+      "family_id": "family_raw_00842_fae5f155d0",
+      "source_position": 1022,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00843_8f8b1263d5",
+      "source_position": 1023,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00846_2c906a82ea",
+      "source_position": 1024,
+      "decision": "approve",
+      "notes": "hard_02 (c05) 'annem adına notere gidilip çıkarılan' faili belirtmiyor ve vekil eliyle yapıldığını ima ediyor; sorgudaki 'çıkaran annemdi' vurgusunu karşılamıyor, negatif olarak geçerli."
+    },
+    {
+      "family_id": "family_raw_00849_7bb763a7d5",
+      "source_position": 1025,
+      "decision": "needs_fix",
+      "notes": "hard_03 (c03) 'kendimi bir arkadaşıma süslettim' sorgudaki 'süslendim' ile uyumlu: 'kuaförde süslendim' gibi, süslenmek başkasının elinden de olabilir. 'dolabımı' ile ettirgen korunuyor ve süslenen şey konuşan olmaktan çıkıyor. c01 'süsledim' nesnesiz ve biraz eksik duruyor ama strict çiftin doğası gereği kabul edilebilir."
+    },
+    {
+      "family_id": "family_raw_00850_21caba81b6",
+      "source_position": 1026,
+      "decision": "needs_fix",
+      "notes": "hard_02 (c01) 'tarttırılmadan ... ek desi ücreti yansıttı' gold ile aynı olguları veriyor (judge da aynı anlama geldiğini yazmış). Düzeltme 'tarttırılmasına rağmen' oluyor: koliler tartılmış ama ücret yine yansımış. Reviewer'ın 'kargo aracına yüklenmedi' önerisi örtüşme kapısını bozuyordu (gold kadar örtüşen hard sayısı 4'ten 3'e iniyor, alt sınır 4). hard_07 (c11)'de fail kurum olduğu için ettirgen ekinin yokluğu anlamı değiştirmiyor; 'teslimden sonra şubede tartılmadığından' ile neden farklılaşıyor."
+    },
+    {
+      "family_id": "family_raw_00853_0cce6d2676",
+      "source_position": 1027,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00854_3e7b0f14a6",
+      "source_position": 1028,
+      "decision": "approve",
+      "notes": "Gold c09 ve minimal negatif c01 ('vereceğini') yalnız kritik sözcükte ayrışıyor."
+    },
+    {
+      "family_id": "family_raw_00858_15ce0f82a5",
+      "source_position": 1029,
+      "decision": "needs_fix",
+      "notes": "hard_08 (c09) 'yalnızca asgari tutarı ödediği için değil, gelir belgesini yenilemediği için' Türkçede en doğal okumayla 'yalnız bu yüzden değil, ayrıca şu yüzden' anlamına geliyor; bu okumada sorgudaki neden de geçerli kalıyor. 'yalnızca' yerine 'iki ay üst üste' konunca anlam açıkça 'bu yüzden değil, şu yüzden' oluyor. Not: gold c10 (-mAsI+ydı) NMLZ.CASE.CNTR'yi gevşek gerçekliyor ama tanım belirsiz olduğu için hata sayılmadı."
+    },
+    {
+      "family_id": "family_raw_00859_bf32bfc614",
+      "source_position": 1030,
+      "decision": "approve",
+      "notes": "Not: hard_03 (c10) 'açıkladığında ... imzalamıştı' imzanın açıklamadan önce bittiğini söylüyor. Fark ince ama PLUPRF/PST karşıtlığı tasarım gereği negatif; Kuzey teyit etsin."
+    },
+    {
+      "family_id": "family_raw_00860_782db3f687",
+      "source_position": 1031,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00863_073e0ca082",
+      "source_position": 1032,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00864_125e558fc3",
+      "source_position": 1033,
+      "decision": "needs_fix",
+      "notes": "hard_03 (c01) 'doldurmuş olmalı' çıkarım bildiriyor ama 'büyük ihtimalle doldurmuştu' diye okunup sorguyu karşılıyor sayılabilir (bir judge da öyle saydı). 'ama bu kesin değil' eklenerek belirsizlik açık hâle getirildi. Kritik kelime ve minimal çift (c02/c10) değişmiyor."
+    },
+    {
+      "family_id": "family_raw_00866_eed470557c",
+      "source_position": 1034,
+      "decision": "needs_fix",
+      "notes": "Sorgudaki 'Ateşinin' hem ateş-in-in (2. tekil) hem ateş-i-nin (3. tekil) okunabiliyor ve bağlamsız sorguda 3. tekil okuma daha olası. Bu okumada minimal negatif hard_01 (c03) 'ateşi düştükten sonra' doğru cevap oluyor (semantik yargıç da c03 ve c07'yi işaretlemiş). Sorguya 'Senin' eklemek 2. tekil okumayı zorunlu kılıyor; gold ve negatiflere dokunulmuyor."
+    },
+    {
+      "family_id": "family_raw_00867_d3c190baa1",
+      "source_position": 1035,
+      "decision": "needs_fix",
+      "notes": "hard_02 (c10) 'sezonun ilk yolculuğunda Kars'ta iki saat bekletildi': Kars hattın uç noktası olduğu için 'Kars'tan iki saat geç kalktı' diye okunabiliyor, yani ikinci doğru aday. 'yolcular trenden indirilmeden' eki bekletmenin varışta olduğunu gösteriyor, LOC 'Kars'ta' korunuyor. Kalkış öncesi bekleme okuması tamamen kapanmıyor; Kuzey isterse 'perona girmeden önce' gibi daha kesin bir ifade seçebilir."
+    },
+    {
+      "family_id": "family_raw_00869_7ff0435ff5",
+      "source_position": 1036,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00872_44c30a718e",
+      "source_position": 1037,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00875_2d82df23be",
+      "source_position": 1038,
+      "decision": "reject",
+      "notes": "hard_01 (c09) 'velilerimize', okulun resmî dilinde ('Sayın velilerimiz') öğrencilerin velileri demek, yani gold ile aynı kişiler; ikinci doğru cevap oluyor. Tek sözcüklü alternatifler de ya eşanlamlı (velisine, velilere, velilerinize) ya dilbilgisi dışı (velilerinden/velilerinde teslim edildi), bu yüzden minimal negatif yeniden üretilmeli. Ayrıca hard_03 (c10) 'Karne ... öğrencinin kendisine değil velisine' genel/dağıtımsal okunup sorgudaki 'her öğrencinin velisine' ile örtüşüyor. hard_05 (c02) 'teslim edilecek' de ortak bağlam cümlesindeki 'teslim tutanakları ... arşive kaldırılmıştır' ile çelişiyor."
+    },
+    {
+      "family_id": "family_raw_00877_3ae7dc008c",
+      "source_position": 1039,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00878_57392810e0",
+      "source_position": 1040,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00879_715d2a8129",
+      "source_position": 1041,
+      "decision": "approve",
+      "notes": "Gold, 'Öğretmen'e' yerine 'Hoca'ya' diyor: bu geçerli bir allomorf ve eşanlamlı değişimi ('okuldaki' imam okumasını dışlıyor). hard_03 (c01) 'Kemal'in hocasına' başka bir kişiyi gösteriyor."
+    },
+    {
+      "family_id": "family_raw_00882_48c75a37d5",
+      "source_position": 1042,
+      "decision": "needs_fix",
+      "notes": "hard_06 (c08) 'sel bölgesi için satın alınan jeneratörlerle ilgili tartışmaların günlerdir sürdüğü' cümlesi, tartışılan jeneratörlerin sel bölgesi için alındığını önvarsayıyor ve sorguyu kısmen karşılıyor; 'satın alınması planlanan' bu önvarsayımı kaldırıyor. hard_01 (c09) çıplak 'jeneratör' ile kurulan belirli/belirsiz nesne karşıtlığı ince ama doğru; Kuzey teyit etsin."
+    },
+    {
+      "family_id": "family_raw_00883_9816717940",
+      "source_position": 1043,
+      "decision": "approve",
+      "notes": "Judge'ın c02-c05 için verdiği 'unnatural' işareti, bu adayların sorguyla çelişmesinden geliyor (amaçlanan durum); hepsi doğal Türkçe. Easy adaylar c01/c11 bağlam cümlesiyle ('nemlendirici... acısı') biraz uyumsuz ama zararsız. hard_02 (c08) geçen yazki unutmayı ima ediyor ama karşı-olgusal iddiayı kurmuyor; negatif olarak geçerli."
+    },
+    {
+      "family_id": "family_raw_00886_0440a2df09",
+      "source_position": 1044,
+      "decision": "needs_fix",
+      "notes": "hard_03 (c08) 'esnaf vadesi geçen kredilerini kendisi yapılandırabilir hâle geldi' hem doğal değil hem de sorguyu içeriyor: esnaf kredisini yapılandırabiliyorsa yapılandırma mümkün olmuş demektir. Düzeltme özneyi 'esnaf değil, büyük şirketler' yapıyor, etken 'yapılandırabilir' korunuyor. Katı minimal çift c05/c06 (-Abil-Ir ↔ -mIş) doğru; c06 ve c03 fiilen yapılandırmayı bildiriyor (olanak ↔ gerçekleşme), bu tasarlanmış karşıtlık kabul edilebilir."
+    },
+    {
+      "family_id": "family_raw_00888_f539d2e9ce",
+      "source_position": 1045,
+      "decision": "approve",
+      "notes": "hard_01 (c02) 'artırdı' aynı olayı doğrudan bildiriyor; tek fark kanıtsallık olduğu için hakem c02'yi de doğru saydı. Bu PRF.EVID özelliğinin genel sorunu, family'ye özgü değil ve yerel bir düzeltmesi yok. Kuzey kanıtsallık farkını yeterli sayıyorsa onaylanabilir."
+    },
+    {
+      "family_id": "family_raw_00890_93b16d5209",
+      "source_position": 1046,
+      "decision": "approve",
+      "notes": ""
+    },
+    {
+      "family_id": "family_raw_00893_31f63d2685",
+      "source_position": 1047,
+      "decision": "approve",
+      "notes": "Kesinlik/tahmin karşıtlığı tasarım gereği ince: hard_01 (c08) 'işleniyor' kesin bilgi, hard_03 (c09) 'işleniyormuş' aktarım. Gold (c05) 'işleniyordur' doğru. hard_05 (c06)'da yalnız yan cümledeki toplantının katılımcısı değişiyor (zümre başkanları), ana tahmin aynı; insan kontrolünde kısmi alakalı sayılabilir."
+    },
+    {
+      "family_id": "family_raw_00894_3a94b13f66",
+      "source_position": 1048,
+      "decision": "needs_fix",
+      "notes": "hard_05 (c11) 'pansiyonun ayarladığı şoför karşılamayacaktı, o yüzden hiç gelmedi' mantıkça tuhaf: şoför ayarlandıysa neden karşılamayacaktı? 'transferi önceden iptal ettiğimiz için' eklenince cümle tutarlı hale geliyor. Sorgudaki 'geçerli plan gerçekleşmedi' anlamından farkı da korunuyor."
+    },
+    {
+      "family_id": "family_raw_00896_c9310bfc54",
+      "source_position": 1049,
+      "decision": "approve",
+      "notes": "Gold c04 ve minimal negatif c05 ('kesin oldu') yalnız kritik sözcükte ayrışıyor; 'kesinleşti' daha doğal olurdu ama minimal çift için kabul edilebilir."
+    },
+    {
+      "family_id": "family_raw_00898_8a74bfb12d",
+      "source_position": 1050,
+      "decision": "approve",
+      "notes": "Küçük not: easy_01 (c04) 'Aynı doktor' ile başlıyor ama pasajda öncülü yok. Easy negatif olduğu için etkisi yok; istenirse 'Doktorum' yapılabilir."
+    }
+  ],
+  "assisted_by": "Claude Opus 5.5 ön-incelemesi (aile başına bir inceleyici + bir karşıt doğrulayıcı ajan); kararları Kuzey toplu olarak onayladı, aile aile ayrı ayrı incelemedi.",
+  "fixed_data": "kuzey_v2.fixed.jsonl"
+}

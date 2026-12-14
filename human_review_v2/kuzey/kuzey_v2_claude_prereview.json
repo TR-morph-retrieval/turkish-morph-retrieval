@@ -1,0 +1,3297 @@
+{
+ "family_raw_00600_177036e752": {
+  "source_position": 901,
+  "decision": "approve",
+  "notes_tr": "Gold c08 (mudiye, -yA) sorgudaki 'sahibine' ile aynı yönelme işlevini taşıyor. Tek çekince hard_03 (c01): 'ortak hesabın mudilerine eşit paylarla' farkı tekil/çoğul alıcıya dayanıyor; 'mevduat sahibi' genel anlamda okunursa yakınlaşıyor, ama sorgu tekil olduğu için negatif olarak kabul edilebilir.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 78,
+  "reviewer_notes": "Gold c08 (mudiye, -yA) sorgudaki 'sahibine' ile aynı yönelme işlevini taşıyor, sorun yok. Tek çekince hard_03 (c01): 'ortak hesabın mudilerine eşit paylarla' farkı tekil/çoğul alıcıya dayanıyor, ince ama sorgu tekil olduğu için kabul edilebilir.",
+  "reviewer_issues": [
+   "weak_number_contrast_c01"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00603_016c97f401": {
+  "source_position": 902,
+  "decision": "approve",
+  "notes_tr": "Gold c05 doğru. hard_01 (c09) 'yeni stajyer dolabı' belirtisiz tamlama olarak dilbilgisel; 'belli bir stajyerin kendi dolabı' yerine 'stajyerlere ayrılan dolap türü' anlamı veriyor, yani GEN karşıtlığı doğru kurulmuş. Katı minimal çift olduğu için yerel düzeltme yapılamaz. Kulağa yapay gelip gelmediğine Kuzey baksın.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 80,
+  "reviewer_notes": "Gold c05 sorguyu karşılıyor. hard_01 (c09) 'yeni stajyer dolabı' belirtisiz tamlama olarak dilbilgisel ve 'stajyerlere ayrılmış dolap' anlamıyla GEN karşıtlığını doğru kuruyor. Kulağa biraz yapay gelebilir, Kuzey teyit etsin.",
+  "reviewer_issues": [
+   "minor_naturalness_minimal_negative"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00604_28d4686dd8": {
+  "source_position": 903,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00605_bbb3aabe2f": {
+  "source_position": 904,
+  "decision": "needs_fix",
+  "notes_tr": "hard_04 (c03) 'kardeşim ... itiraz edecekti, ama sonunda o da vazgeçti' cümlesindeki 'o da', konuşanın da vazgeçtiğini ima ediyor ve sorgudaki 'itiraz edecektim ama vazgeçtim' önermesini dolaylı olarak sızdırıyor. 'o da' çıkarıldı, böylece negatif yalnız kardeşi anlatıyor. Kritik kelime değişmedi.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c03",
+    "old": "ama sonunda o da vazgeçti",
+    "new": "ama sonunda vazgeçti",
+    "critical_word_new": "",
+    "reason": "'o da' presupposes that someone else (the narrator, whose fine it is) also gave up, which hints at the query proposition. Dropping 'o da' keeps the participant trap clean."
+   }
+  ],
+  "agree": false,
+  "reviewer_decision": "approve",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "Reviewer approved. The 'o da' focus-particle presupposition in c03 implies the narrator also gave up, which partially leaks the query proposition into a participant-trap negative. A one-word deletion fixes it.",
+  "missed_issues": [
+   "c03 'o da vazgeçti' presupposes narrator also gave up (implicature leak)",
+   "context sentence 'O günlerde' sits awkwardly after c01's present/future 'bu hafta ... edeceğim' (minor, not changed)"
+  ],
+  "confidence": 70,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00608_e874aee7b9": {
+  "source_position": 905,
+  "decision": "approve",
+  "notes_tr": "positive_01 (c06) 'şemsiyelerini' teoride rehberin kendi şemsiyeleri (ÇOĞ+3TEK) diye de okunabilir. Ama nesne çoğul ve hemen önünde 'turistler müzeye girmeden önce' yan cümlesi var; bu yüzden baskın okuma turistlerin şemsiyeleri (krş. 'Anne, çocuklar okula gitmeden önce çantalarını hazırladı'). c02 'şemsiyesini' ise açıkça rehberin şemsiyesi, yani strict çift amaçlandığı gibi çalışıyor. Yerel bir düzeltme çifti bozacağı için dokunulmadı; Kuzey rehber okumasını baskın bulursa reddetmeli.",
+  "edits": [],
+  "agree": false,
+  "reviewer_decision": "reject",
+  "verifier_decision": "approve",
+  "disagreement_reason": "The reviewer rejected on possessor ambiguity, at 55 confidence. The ambiguity is real but resolved in practice: a plural possessed noun right after an adverbial clause with a plural subject defaults to that plural referent (cf. 'Anne, çocuklar okula gitmeden önce çantalarını hazırladı' = the children's bags), and one guide owning several umbrellas is odd. So the gold supports the query and the c06/c02 strict pair tests 3PL vs 3SG as intended. The ambiguity is a caveat for Kuzey, not grounds for regeneration. Both judges' flags come from parsing 'rehberin' (the clause's genitive subject) as the possessor.",
+  "missed_issues": [
+   "c11 one tourist owning several umbrellas is slightly odd, but the noun_possessor_number_trap requires it; acceptable"
+  ],
+  "confidence": 60,
+  "reviewer_notes": "positive_01 (c06) sorgudaki 'onların'ı düşürüyor; yan cümlenin öznesi 'rehberin' olduğu için 'şemsiyelerini' hem turistlerin şemsiyeleri (3ÇOĞ iyelik) hem rehberin kendi şemsiyeleri (ÇOĞ+3TEK) diye okunabiliyor ve özneye dönüş varsayılanı rehberi gösteriyor. İki tarafa da 'onların' eklemek c02'yi geçerli bir 3ÇOĞ 'onların şemsiyesini'ne çevirip strict çifti bozuyor, yani yerel düzeltme yok: 3TEK rakip göndergesi olmayan bir çerçeveyle yeniden üretilmeli. Kuzey turist okumasını baskın buluyorsa onaylayabilir; morph judge'ın 'rehberin = iyelik sahibi' gerekçesi yanlış ayrıştırma.",
+  "reviewer_issues": [
+   "gold_possessor_ambiguous",
+   "poss3pl_vs_pl_poss3sg_homophony",
+   "strict_pair_not_fixable_locally"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": false,
+  "target_contrast_ok": false
+ },
+ "family_raw_00611_323bc1ad92": {
+  "source_position": 906,
+  "decision": "approve",
+  "notes_tr": "hard_03 (c11) 'uygulamamalı' doğal bir gereklilik cümlesi, judge'ın unnatural işareti yerinde değil. hard_06 (c01), hard_08 (c07) ve hard_07 (c08) sorguyla aynı bağlamda geçiyor ama 'imza gelene kadar aşı yapmadı' önermesini bildirmiyor; tek doğru c05.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "hard_03 (c11) 'uygulamamalı' doğal bir gereklilik cümlesi; judge'ın unnatural işareti yerinde değil. hard_06 (c01) ve hard_08 (c07) sorguyla uyumlu bağlamda ama sorgunun önermesini (imza gelene kadar aşı yapmadı) bildirmiyor.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00613_670d16f977": {
+  "source_position": 907,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00614_4939732387": {
+  "source_position": 908,
+  "decision": "approve",
+  "notes_tr": "Sorun yok. Sistemsel not: 'size ait' kibar tekil okunursa hard_01 (c07) 'şemsiyen' aynı kişiye yalnız hitap düzeyinde farklı biçimde gönderme yapar. POSS.2PL özelliğinin tasarlanan sizin↔senin karşıtlığı bu.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [
+   "POSS.2PL vs 2SG contrast is register-only if 'siz' is read as polite singular (systemic to the feature, not this family)"
+  ],
+  "confidence": 84,
+  "reviewer_notes": "Sorun yok. Küçük not: 'size ait' kibar tekil okunursa hard_01 (c07) 'şemsiyen' yalnız hitap düzeyinde ayrılıyor; tasarlanan sizin↔senin karşıtlığı bu.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00617_0787f780c2": {
+  "source_position": 909,
+  "decision": "approve",
+  "notes_tr": "Küçük not: hard_02 (c05) 'uyaracak olan kaptandı' ve hard_01 (c06) 'uyarılan kaptan oldu' biraz işaretli ama dilbilgisel. c05 uyarının yapıldığını söylemiyor, yalnız niyet/görev bildiriyor; c06'daki yapan↔maruz kalan ters çevirmesi hedefle örtüşüyor.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "Küçük not: hard_02 (c05) 'uyaracak olan kaptandı' ve hard_01 (c06) 'uyarılan kaptan oldu' biraz işaretli ama dilbilgisel. c06'daki yapan↔maruz kalan karşıtlığı hedefle birebir örtüşüyor.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00618_ecbf507a02": {
+  "source_position": 910,
+  "decision": "needs_fix",
+  "notes_tr": "hard_02 (c01) 'iptal etmek isteyen alıcılara ... geri gönderildi': iptal edebilen her müşteri iptal etmek isteyenlerin içinde olduğu için cümle sorguyu mantıksal olarak kapsıyor, yani ikinci doğru aday. 'gönderildi' → 'gönderilemedi' ile iade o gün yapılamamış oluyor ve sorguyla açıkça çelişiyor; kritik sözcük 'isteyen' aynen kalıyor.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c01",
+    "old": "tutar talep günü içinde geri gönderildi",
+    "new": "tutar talep günü içinde geri gönderilemedi",
+    "critical_word_new": "",
+    "reason": "Customers who managed to cancel are a subset of those who wanted to cancel, so 'refund sent same day to those who wanted to cancel' entails the query. With 'gönderilemedi' the refund was not made that day, which contradicts the query and keeps the 'isteyen' critical word."
+   }
+  ],
+  "agree": false,
+  "reviewer_decision": "approve",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "Reviewer approved with only a note. The desiderative group is a superset of the abilitive group, so c01 as written entails the query. That is a second correct answer, not just a borderline reading, so it needs a fix.",
+  "missed_issues": [
+   "c01 entails the query (wanted-to-cancel group ⊇ able-to-cancel group, both refunded same day)"
+  ],
+  "confidence": 58,
+  "reviewer_notes": "Küçük not: hard_02 (c01) 'iptal etmek isteyen alıcılara ... geri gönderildi' kargodan önce iptal her zaman mümkün olduğundan sorguyu fiilen kapsıyor gibi okunabilir; isteme/yapabilme karşıtlığı şablonun gereği, Kuzey'in bakması yeterli.",
+  "reviewer_issues": [
+   "borderline: c01 desiderative may be read as entailing the query"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00621_cba385d182": {
+  "source_position": 911,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 90,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00623_04f27950cc": {
+  "source_position": 912,
+  "decision": "approve",
+  "notes_tr": "hard_01 (c09) 'kucaklaştı' aynı olayı ettirgen olmadan veriyor; bu tasarlanan strict karşıtlık, sorun değil. c03 'kucaklandı' edilgen (başkası sarıldı), c11 'okulun iki öğrencisi' tek okul; hepsi açıkça farklı.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "hard_01 (c09) 'kucaklaştı' sorgudaki olayı ettirgen olmadan içeriyor; bu tasarlanan minimal karşıtlık, sorun değil. c07 'bittiğinde ... kucaklaştırılacak' doğal Türkçe.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00624_09f69f46ed": {
+  "source_position": 913,
+  "decision": "needs_fix",
+  "notes_tr": "hard_01 (c10)'da 'kan şekeri sonucunu poliklinikten aldığını' ölçümün poliklinikte yapıldığını güçlü biçimde ima ediyor. Düzeltmeyle cümle 'ölçümü için poliklinikten randevu aldığını' oluyor: ABL korunuyor, ölçüm henüz yapılmamış. Aynı ima hard_03 (c06)'da da var (poliklinikteki doktor sonucu telefonla bildiriyor). 'doktora telefonla bildirdiğini' ile sonucu Nermin Hanım kendisi bildiriyor, yani ölçüm başka yerde yapılmış.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c10",
+    "old": "kan şekeri sonucunu mahalledeki poliklinikten aldığını",
+    "new": "kan şekeri ölçümü için mahalledeki poliklinikten randevu aldığını",
+    "critical_word_new": "",
+    "reason": "Picking up the blood-sugar result at the polyclinic strongly implies the measurement was done there. An appointment for a future measurement does not answer the query and keeps poliklinikten (ABL)."
+   },
+   {
+    "scope": "candidate",
+    "candidate_id": "c06",
+    "old": "doktorun telefonla bildirdiğini",
+    "new": "doktora telefonla bildirdiğini",
+    "critical_word_new": "",
+    "reason": "The polyclinic doctor phoning her with the result implies the test was done at the polyclinic. If she reports the result to the doctor herself, the measurement happened elsewhere. poliklinikteki (LOC+ki) is kept."
+   }
+  ],
+  "agree": false,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "Decision and the c10 edit are the same. The reviewer only mentioned the c06 risk; I added a one-word edit for it (doktorun→doktora) because the doctor phoning with the result implies the same thing as c10. Lexical gate re-checked: unchanged.",
+  "missed_issues": [
+   "c06 (hard_03): the polyclinic doctor reporting the result implies the measurement was done at the polyclinic"
+  ],
+  "confidence": 65,
+  "reviewer_notes": "hard_01 (c10), 'kan şekeri sonucunu poliklinikten aldığını' diyerek ölçümün poliklinikte yapıldığını güçlü biçimde ima ediyor; sorguya ikinci doğru cevap gibi okunabilir. Düzeltmeyle c10 'ölçüm için poliklinikten randevu aldı' oluyor: ABL korunuyor, ölçüm henüz yapılmamış. Daha zayıf benzer bir risk hard_03'te (c06) var: sonucu poliklinikteki doktor telefonla bildiriyor.",
+  "reviewer_issues": [
+   "hard_negative_possibly_relevant",
+   "implied_measurement_location"
+  ],
+  "other_correct_candidates": [
+   "c10"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00626_e4dc7f783a": {
+  "source_position": 914,
+  "decision": "approve",
+  "notes_tr": "Gold c05 (edilgen 'el konuldu') sorguyu tam karşılıyor. Yargıcın işaretlediği hard_01 (c02) 'kutulardan birinin üstüne elini koydu' doğal Türkçe; kalıbın düz anlamlı kullanımı olarak geçerli bir negatif.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "Gold c05 (edilgen 'el konuldu') sorguyu tam karşılıyor. Yargıcın işaretlediği hard_01 (c02) 'kutulardan birinin üstüne elini koydu' doğal Türkçe; kalıbın düz anlamlı kullanımı olarak iyi bir negatif.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00630_974a9a3c8d": {
+  "source_position": 915,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 90,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00631_22cd21fb10": {
+  "source_position": 916,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00632_5a00b912cf": {
+  "source_position": 917,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00634_dd8dda285b": {
+  "source_position": 918,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00637_6883f6eeed": {
+  "source_position": 919,
+  "decision": "approve",
+  "notes_tr": "Not: hard_03 (c11) 'yükleyememiş'te asıl ayırıcı 'raporumu' (1. tekil iyelik); katılmadı/katılamadı karşıtlığı benchmark gereği zaten negatif sayılıyor. hard_02 (c10) 'yüklemeyecekmiş' raporun yüklenmediğini ima ediyor, hard_01 (c02) aynı olguyu doğrudan tanıklıkla veriyor. İkisi de tasarım gereği (zaman / kanıtsallık) negatif sayıldı, Kuzey teyit etsin.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [
+   "c02 states the same fact with direct evidence; it is negative only through the evidential/source contrast (by design)"
+  ],
+  "confidence": 72,
+  "reviewer_notes": "Not: hard_03 (c11) 'yükleyememiş' tek başına 'yüklememiş'i gerektirir; asıl ayırıcı 'raporumu' (1. tekil iyelik), yine de geçerli negatif. hard_02 (c10) 'yüklemeyecekmiş' raporun yüklenmediğini ima ediyor; zaman karşıtlığı benchmark gereği negatif sayıldı, Kuzey teyit etsin.",
+  "reviewer_issues": [
+   "c11 discriminator is POSS on 'raporumu', not the ABIL critical word",
+   "c10 future-neg implies report not uploaded (tense contrast by design)"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00638_39889cb764": {
+  "source_position": 920,
+  "decision": "approve",
+  "notes_tr": "Gold c07 'müdahale etmekteyken' eşzamanlılığı koruyor. Dikkat: hard_03 (c06) 'müdahale edince' süreğen bir eylemle kullanıldığı için çöküşün müdahale sırasında olmasını tam dışlamıyor. -ince/-ken karşıtlığı tasarım gereği olduğu için onayladım; Kuzey sınırda bulursa c06'nın 'müdahale bittikten sonra' anlamına çekilmesi gerekir.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 74,
+  "reviewer_notes": "Gold c07 'müdahale etmekteyken' eşzamanlılığı koruyor. Küçük not: hard_03 (c06) 'müdahale edince' süreğen bir eylemde çöküşün müdahale sırasında olmasını tam dışlamıyor, ama -ince/-ken karşıtlığı tasarım gereği; değişiklik gerekmez.",
+  "reviewer_issues": [
+   "minor: -ince vs -ken overlap for durative event"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00639_8f8f5de687": {
+  "source_position": 921,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00641_a73e5da152": {
+  "source_position": 922,
+  "decision": "approve",
+  "notes_tr": "Gold c04 'kapalıydı' ile sorguyu karşılıyor (morfoloji yargıcının 'not_confirmed' notu 'kaynaklanmıyordu'ya bakmasından geliyor, kritik sözcük doğru). hard_03 (c06) 'kapalı olmalı' tahmin kipi, sorgudaki kesin bildirimle geçerli bir karşıtlık; hard_01 (c09) biraz hantal ama dilbilgisel ve koşullu.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 80,
+  "reviewer_notes": "Gold c04 'kapalıydı' ile sorguyu karşılıyor. hard_01 (c09) 'değil de ... kapalıysa' yapısı biraz hantal ama dilbilgisel ve koşullu olduğu için doğru negatif. c06 'kapalı olmalı' çıkarım kipi de geçerli bir karşıtlık.",
+  "reviewer_issues": [
+   "slightly_clunky_c09"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00645_0e94a27016": {
+  "source_position": 923,
+  "decision": "approve",
+  "notes_tr": "Minimal çift c11 'pansiyonu' / hard_01 (c03) 'pansiyonları' yalnız kritik sözcükte ayrılıyor. Küçük çekince: hard_02 (c02) 'pansiyondaki arkadaşlarını arayıp' alıcıyı pansiyon yerine arkadaşlar yapıyor; yumuşak ama geçerli bir negatif.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [
+   "c02 'pansiyondaki arkadaşlarını' is a soft recipient contrast (minor, no edit)"
+  ],
+  "confidence": 84,
+  "reviewer_notes": "Sorgu 'pansiyona telefon etti' (DAT) ile parafraz, ACC yalnız adaylarda. Minimal negatif hard_01 (c03) 'pansiyonları' ALLO tasarımı gereği sayıyı değiştiriyor ve gold ile yalnız kritik sözcükte ayrılıyor, sorun yok.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00646_0d894f56f3": {
+  "source_position": 924,
+  "decision": "approve",
+  "notes_tr": "Gold c03 ve minimal negatif c01 'satıcıdan' doğru. hard_03 (c09) 'aktartan' (ettirgen) ince bir negatif: pazaryeri parayı başkasına aktarttırıyor, yani doğrudan göndermiyor. Gündelik okumada 'gönderdi'ye yakın düşebilir, ama fail farkı açık olduğu için kabul edilebilir.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 80,
+  "reviewer_notes": "Gold c03 ve minimal çift c01 'satıcıdan' doğru. hard_03 (c09) 'aktartan' (ettirgen) ince bir fark: 'pazaryeri aktarttı' ile 'gönderdi' arasında gündelik okumada yakınlık var, ama fail farkı açık olduğu için kabul edilebilir.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00648_51cb91f9ed": {
+  "source_position": 925,
+  "decision": "needs_fix",
+  "notes_tr": "hard_02 (c11) 'turnuvadan önceki son hafta ... hazırlanacak' gelecek zaman, oysa aynı belgedeki 'Turnuva ... düzenlendi' geçmiş zaman; belge kendi içinde çelişiyor. 'hazırlanacaktı' ile zaman tutarlı oluyor; cümle gerçekleşmemiş bir planı anlatıyor ve olumsuz aday olarak kalıyor.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c11",
+    "old": "hazırlanacak",
+    "new": "hazırlanacaktı",
+    "critical_word_new": "hazırlanacaktı",
+    "reason": "The future tense clashes with the past-tense context sentence ('Turnuva ... düzenlendi'). Future-in-past keeps it a wrong-inflection negative that does not assert the event."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 65,
+  "reviewer_notes": "hard_02 (c11) 'turnuvadan önceki son hafta ... hazırlanacak' gelecek zaman, ama aynı belgedeki bağlam cümlesi 'Turnuva ... düzenlendi' geçmişte; belge kendi içinde çelişiyor. 'hazırlanacaktı' yapılınca zaman tutarlı oluyor, cümle yine gerçekleşmemiş bir plan anlatıyor ve olumsuz olarak kalıyor.",
+  "reviewer_issues": [
+   "context coherence: future tense vs past context sentence (c11)"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00650_a136fc11cc": {
+  "source_position": 926,
+  "decision": "approve",
+  "notes_tr": "Gold c08 'selamlaştırdıktan' RECP.CAUS'u taşıyor ve sorguyu karşılıyor. hard_01 (c01) komşuların muhtarın yanında kendiliğinden selamlaştığını söylüyor, muhtarın onları selamlaştırdığını değil; bu tasarlanan RECP↔RECP.CAUS farkı. c09'da çayın reddedilmesi, sorgudaki 'çay ısmarlamış' ile çelişiyor.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 84,
+  "reviewer_notes": "Gold c08 'selamlaştırdıktan' RECP.CAUS'u taşıyor ve sorguyu karşılıyor. Negatifler (c01 yalnız işteş, c06 edilgen/akraba, c09 çayı reddetme) net biçimde ayrılıyor.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00652_dfbb2d8f4c": {
+  "source_position": 927,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 90,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00653_3a51fd56cd": {
+  "source_position": 928,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 90,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00657_8e9647ff2e": {
+  "source_position": 929,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00659_b41d516990": {
+  "source_position": 930,
+  "decision": "needs_fix",
+  "notes_tr": "hard_02 (c02) 'bekletilmeyecek kişi ... oldu' 'bekletilmemesine karar verilen kişi Hatice'ydi' diye okunuyor, 'bekletilecek' yapıldı. hard_03 (c05) 'sırada beklememiş' sorguyu fiilen gerektiriyor (beklemediyse bekletilmemiştir), 'beklemiş' yapıldı. hard_06 (c08) 'sıraya bile alınmamış' yaşlıya öncelik okumasında 'sıraya girmeden işlem gördü' anlamına gelebiliyor; 'alınmadan geri çevrilmiş' ile reddedilme anlamı netleşiyor.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c02",
+    "old": "bekletilmeyecek",
+    "new": "bekletilecek",
+    "critical_word_new": "bekletilecek",
+    "reason": "'bekletilmeyecek kişi ... oldu' reads as 'the one chosen not to be kept waiting was Hatice', so it answers the query. The affirmative future contradicts it."
+   },
+   {
+    "scope": "candidate",
+    "candidate_id": "c05",
+    "old": "beklememiş",
+    "new": "beklemiş",
+    "critical_word_new": "beklemiş",
+    "reason": "Not waiting in line entails not being kept waiting in line, so 'beklememiş' is a second correct answer. 'beklemiş' (she waited in line) keeps the voice contrast and contradicts the query."
+   },
+   {
+    "scope": "candidate",
+    "candidate_id": "c08",
+    "old": "sıraya bile alınmamış",
+    "new": "sıraya bile alınmadan geri çevrilmiş",
+    "critical_word_new": "çevrilmiş",
+    "reason": "For an 80-year-old, 'sıraya bile alınmamış' can mean she skipped the queue (served directly), which answers the query. 'Turned away without even being queued' makes the negative meaning explicit."
+   }
+  ],
+  "agree": false,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "I keep the reviewer's c02 edit. The reviewer only flagged c05 as borderline, but 'beklememiş' entails 'bekletilmemiş', so it is a real second correct answer and needs an edit. c08 'sıraya bile alınmamış' also has a priority-service reading that answers the query.",
+  "missed_issues": [
+   "c05 'beklememiş' entails the query (did not wait ⇒ was not kept waiting)",
+   "c08 'sıraya bile alınmamış' has a 'served without queueing' reading that answers the query"
+  ],
+  "confidence": 60,
+  "reviewer_notes": "hard_02 (c02) 'sırada bekletilmeyecek kişi ... Hatice teyze oldu', 'bekletilmemesi kararlaştırılan kişi Hatice'ydi' diye okunuyor; yani sorguyu karşılıyor (yargıç da doğal bulmamış). 'bekletilecek' yapılınca açıkça çelişiyor. Ayrıca hard_03 (c05) 'beklememiş' anlamca çok yakın, Kuzey'in bakmasında yarar var.",
+  "reviewer_issues": [
+   "c02 future participle reads as 'the one designated not to be kept waiting' = answers query",
+   "borderline: c05 beklememiş is close to bekletilmemiş"
+  ],
+  "other_correct_candidates": [
+   "c02"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00660_048749c583": {
+  "source_position": 931,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00662_5a66e3e6b8": {
+  "source_position": 932,
+  "decision": "approve",
+  "notes_tr": "Küçük not: hard_03 (c03) 'müşterinin ofisinden' sorgudaki sahipsiz 'ofisten'den farklı bir yer olarak okunuyor. Kabul edilebilir.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00664_c9161d8341": {
+  "source_position": 933,
+  "decision": "needs_fix",
+  "notes_tr": "hard_03 (c10) 'şüpheli, sevkiyat rafının arkasına gizletti' nesnesiz ve ettirilen kişisiz olduğu için kırık okunuyor; düzeltme 'kolileri' nesnesini ekleyip cümleyi doğallaştırıyor. hard_01 (c07) 'gizledi' de nesnesiz, ama strict çift olduğu için dokunulmadı. Türkçede nesne düşürmek dilbilgisel; doğallığını Kuzey onaylamalı.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c10",
+    "old": "şüpheli, sevkiyat rafının arkasına gizletti",
+    "new": "şüpheli, kolileri sevkiyat rafının arkasına gizletti",
+    "critical_word_new": "",
+    "reason": "The causative 'gizletti' has neither an object nor a causee, so it reads as broken Turkish and gives a cheap grammar cue. Adding the object makes it natural and keeps the CAUS contrast."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 72,
+  "reviewer_notes": "hard_03 (c10) 'şüpheli, sevkiyat rafının arkasına gizletti' nesnesiz ve ettirilen kişisiz kaldığı için kırık okunuyor; düzeltme 'kolileri' nesnesini ekleyerek cümleyi doğallaştırıyor. hard_01 (c07) 'gizledi' de nesnesiz, fakat strict çift olduğu için ona dokunulmadı; nesne düşürme Türkçede dilbilgisel, doğallığını Kuzey onaylamalı.",
+  "reviewer_issues": [
+   "c10_causative_missing_object_and_causee",
+   "c07_elliptical_object_in_strict_pair"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00667_17c124394c": {
+  "source_position": 934,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 90,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00669_27292f18ed": {
+  "source_position": 935,
+  "decision": "approve",
+  "notes_tr": "Strict-minimal çift (c01/c05: değiştirdiğini/değiştireceğini) temiz, iki cümle yalnız kritik kelimede ayrılıyor. hard_08 (c08) 'öğrenmeyen ... geri çekti' ve hard_03 (c02) 'değiştirmediğini öğrenen ... geri çekti' pragmatik olarak tuhaf ama dilbilgisel. c09 doğal, judge'ın unnatural işareti yerinde değil.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "Strict-minimal çift (c01/c05 değiştirdiğini/değiştireceğini) temiz. hard_08 (c08) 'öğrenmeyen ... geri çekti' pragmatik olarak tuhaf ama dilbilgisel bir kapsam tuzağı; c09 doğal, judge'ın unnatural işareti yerinde değil.",
+  "reviewer_issues": [
+   "c08 pragmatically odd but grammatical"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00670_23114f4c85": {
+  "source_position": 936,
+  "decision": "approve",
+  "notes_tr": "Küçük not: hard_03 (c03) 'araba taksitleri' bir taşıt kredisi de olabilir. Varsayılan okumada sorgudaki 'kalan kredi borcu'ndan farklı bir borç olduğu için onaylandı.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 80,
+  "reviewer_notes": "Küçük not: hard_03 (c03) 'araba taksitleri' bir taşıt kredisi de olabilir; varsayılan okumada sorgudaki 'kalan kredi borcu'ndan farklı borç, o yüzden onaylandı.",
+  "reviewer_issues": [
+   "c03 'araba taksitleri' could be a car loan (minor underspecification)"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00672_0c3ba5f84b": {
+  "source_position": 937,
+  "decision": "approve",
+  "notes_tr": "Gold c08 'geçmezse' koşulu ve dönem başı sözünü koruyor. hard_01 (c02) 'geçmediği için ... gönderdi' gerçekleşmiş sonucu anlatıyor, söz ya da koşul yok; karşıtlık temiz.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "Gold c08 'geçmezse' koşulu ve dönem başı sözünü koruyor. Küçük üslup notu: 'Dönem başında okul müdürümüz, lise yıllarımda ...' sıralaması biraz tuhaf ama anlam açık.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00675_1d593877ec": {
+  "source_position": 938,
+  "decision": "approve",
+  "notes_tr": "Gold c01 doğru. Küçük not: gold'daki 'Salı toplantıları ne zaman yapılırsa yapılsın' ifadesi, bağlamdaki sabit saatle (salı 10:00) hafifçe çelişiyor. Kuzey isterse 'Hangi salı toplantısı olursa olsun' biçimine çevirebilir; zorunlu değil.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 82,
+  "reviewer_notes": "Gold c01 doğru. Küçük not: 'Salı toplantıları ne zaman yapılırsa yapılsın' bağlamdaki sabit saatle (salı 10:00) hafif çelişiyor; istenirse 'Hangi salı toplantısı olursa olsun' yapılabilir.",
+  "reviewer_issues": [
+   "minor_context_coherence_gold"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00676_e4f05cf7c4": {
+  "source_position": 939,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00678_858e6924bb": {
+  "source_position": 940,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00680_687022dd32": {
+  "source_position": 941,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00683_6775fc22ef": {
+  "source_position": 942,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00684_23a3a7e20e": {
+  "source_position": 943,
+  "decision": "approve",
+  "notes_tr": "Gold (c09) 'tansiyonlarını' iyelikten sonra gelen -nı allomorfunu kullanıyor; surface_forms listesinde yok ama geçerli bir belirtme allomorfu, hata değil.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "Gold (c09) 'tansiyonlarını' iyelik sonrası -nı allomorfunu kullanıyor; surface_forms listesinde yok ama geçerli bir belirtme allomorfu, hata değil.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00686_9d2d369e97": {
+  "source_position": 944,
+  "decision": "approve",
+  "notes_tr": "Küçük not: hard_07 (c11) 'işletme seferleri bir türlü durduramadı' pragmatik olarak tuhaf ve gerçek bir rol ters çevirmesi değil, ama 'biz teleferiğe binmiştik' dediği için sorguyu karşılamadığı açık. Düzeltme gerekmiyor.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 82,
+  "reviewer_notes": "Küçük not: hard_07 (c11) 'işletme seferleri bir türlü durduramadı' akla biraz yatkın değil ve gerçek bir rol tersine çevirme de içermiyor, ama sorguyu karşılamadığı açık. Düzeltme gerekmiyor.",
+  "reviewer_issues": [
+   "minor_implausibility_negative"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00688_60fa22f7fe": {
+  "source_position": 945,
+  "decision": "needs_fix",
+  "notes_tr": "hard_03 (c10) 'iki avukatla paylaştığımız ortak odamıza' diyor. Bu oda da iki avukatın birlikte kullandığı oda olduğu için sorgunun önermesini karşılıyor. Düzeltme 'iki avukatın değil, bizim ortak odamıza' ile 1PL ve 3PL sahip arasındaki karşıtlığı açık hale getiriyor. Örtüşme kapısı korunuyor.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c10",
+    "old": "iki avukatla paylaştığımız ortak odamıza",
+    "new": "iki avukatın değil, bizim ortak odamıza",
+    "critical_word_new": "",
+    "reason": "A room we share with the two lawyers is still a room the two lawyers use together. The edit makes the 1PL possessor exclusive and keeps odamıza (1PL vs 3PL)."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 65,
+  "reviewer_notes": "hard_03 (c10) 'iki avukatla paylaştığımız ortak odamıza' diyor; bu oda da iki avukatın birlikte kullandığı oda olduğu için sorgunun önermesini karşılıyor. Düzeltme 1PL sahip ile iki avukatın odası arasındaki karşıtlığı açık yapıyor: 'iki avukatın değil, bizim ortak odamıza'.",
+  "reviewer_issues": [
+   "hard_negative_possibly_relevant",
+   "possessor_overlap"
+  ],
+  "other_correct_candidates": [
+   "c10"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00689_fb4defef6a": {
+  "source_position": 946,
+  "decision": "approve",
+  "notes_tr": "hard_02 (c02) 'Halkbank ... mevduat faizini de yükseltti mi?' evet/hayır sorusu: özneyi değil olayı soruyor, 'de' ile ikinci eyleme odaklanıyor. Önvarsayım farkı gerçek ve Q.PART.SCOPE'un ölçtüğü şey bu, ama hakem c02'yi de doğru saydı. Kuzey odak farkını yeterli bulmazsa bu özellik genel olarak sorunludur; yerel bir düzeltme yok. c05/c08 ağır ama dilbilgisel.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 65,
+  "reviewer_notes": "hard_02 (c02) 'Halkbank ... yükseltti mi?' aynı olayı evet/hayır sorusu olarak soruyor; odak farkı (özne vs yüklem/önerme) tasarlanan karşıtlık ve önvarsayım farkı gerçek, ama hakem c02'yi de doğru saydı. Kuzey bu odak farkını yeterli bulmazsa c02 sorunlu sayılmalı; c05/c08 ağır ama dilbilgisel.",
+  "reviewer_issues": [
+   "borderline: subject-focus vs polarity question (c02) is a subtle contrast"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00692_f5013b386b": {
+  "source_position": 947,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00694_8027f51b65": {
+  "source_position": 948,
+  "decision": "needs_fix",
+  "notes_tr": "hard_03 (c02) 'itirazınızı ... yeniden görüşeceksiniz', failsiz edilgen 'yeniden görüşülecek' ile pratikte aynı bilgiyi veriyor ve doğal da değil. Fiil 'yeniden düzenleyeceksiniz' yapılıyor. hard_08 (c06)'da sahipsiz 'itiraz' muhalefetin kendi itirazı gibi okunabiliyor; 'vatandaş itirazı' ile itirazın başkasına ait olduğu netleşiyor. Not: hard_01 (c09) 'itirazın' gruba 2SG hitap ettiği için pragmatik olarak tuhaf ama minimal çift gereği bırakıldı.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c02",
+    "old": "yeniden görüşeceksiniz",
+    "new": "yeniden düzenleyeceksiniz",
+    "critical_word_new": "düzenleyeceksiniz",
+    "reason": "'You will discuss your objection again next week' says the same as the agentless passive 'will be discussed again', and it is also unnatural. Revising the objection is a different event; 2PL agreement and the possessive are kept."
+   },
+   {
+    "scope": "candidate",
+    "candidate_id": "c06",
+    "old": "reddettiği itiraz gelecek",
+    "new": "reddettiği vatandaş itirazı gelecek",
+    "critical_word_new": "",
+    "reason": "The unpossessed 'itiraz' rejected yesterday can be read as the opposition's own objection, which would make c06 answer the query. 'vatandaş itirazı' makes it a third party's objection; the 2PL stays on raporunuzla."
+   }
+  ],
+  "agree": false,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "Decision and the c02 edit are the same. I added a c06 edit: in the morph distractor, the unpossessed 'itiraz' rejected yesterday is most naturally the addressees' own objection, which makes c06 a likely second correct answer. Lexical gate re-checked: unchanged (7 hards at or above gold, gap 0).",
+  "missed_issues": [
+   "c06 (hard_08): unpossessed 'itiraz' can be read as the opposition's own objection, so it may answer the query"
+  ],
+  "confidence": 65,
+  "reviewer_notes": "hard_03 (c02) 'itirazınızı gelecek hafta yeniden görüşeceksiniz' meclis bağlamında sorgudaki 'yeniden görüşülecek' ile pratikte aynı bilgiyi veriyor; failsiz edilgen muhalefetin görüşmesini dışlamıyor. Düzeltmeyle fiil 'yeniden düzenleyeceksiniz' oluyor, 2PL ve iyelik korunuyor. Not: hard_01 (c09) 'itirazın' bir gruba 2SG hitap olduğu için pragmatik olarak tuhaf ama minimal çift gereği kabul edilebilir.",
+  "reviewer_issues": [
+   "hard_negative_possibly_relevant",
+   "agentless_passive_vs_active",
+   "pragmatic_oddity_2sg_to_group"
+  ],
+  "other_correct_candidates": [
+   "c02"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00696_38e7d031c9": {
+  "source_position": 949,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 90,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00700_7d1f5406ea": {
+  "source_position": 950,
+  "decision": "needs_fix",
+  "notes_tr": "hard_07 (c04) 'Ayşe kredi kartından tamamen vazgeçti' cümlesi 'tamamen' ile birlikte genel okumada 'kredi kartı kullanmayı tümden bıraktı' anlamına geliyor, yani sorguyu da karşılıyor. 'en çok kullandığı kredi kartından' eklemesi tek bir kartı kastettiğini netleştiriyor; tekil iyelik+ayrılma (kartından) korunuyor.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c04",
+    "old": "Ayşe kredi kartından tamamen vazgeçti",
+    "new": "Ayşe en çok kullandığı kredi kartından tamamen vazgeçti",
+    "critical_word_new": "",
+    "reason": "'kredi kartından tamamen vazgeçti' has a generic reading ('gave up credit cards altogether') that satisfies the query; the relative clause pins it to one specific card. Keeps singular POSS+ABL 'kartından' as the partial-chain negative."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 76,
+  "reviewer_notes": "hard_07 (c04) 'Ayşe kredi kartından tamamen vazgeçti' Türkçede genel/tür okumasıyla 'kredi kartı kullanmayı tamamen bıraktı' anlamına geliyor, yani sorguyu da karşılayabiliyor. 'en çok kullandığı kredi kartından' eklemesi tek bir kartı kastettiğini netleştiriyor; tekil iyelik+ayrılma (kartından) korunuyor.",
+  "reviewer_issues": [
+   "generic singular reading makes negative also correct"
+  ],
+  "other_correct_candidates": [
+   "c04"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00702_abaaef939d": {
+  "source_position": 951,
+  "decision": "needs_fix",
+  "notes_tr": "hard_01 (c04) 'durakta unutulmuş ilaç poşetinin eczaneden alındığını' kayıp eşya bağlamında 'poşet eczaneden teslim alındı' diye okunabiliyor. Bu okuma poşetin önce eczaneye bırakıldığını gerektirdiği için c04 ikinci doğru cevaba yaklaşıyor. 'satın alındığını' yapınca yalnız 'eczaneden satın alınmış' okuması kalıyor; ABL kritik sözcüğü korunuyor.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c04",
+    "old": "eczaneden alındığını",
+    "new": "eczaneden satın alındığını",
+    "critical_word_new": "",
+    "reason": "In a lost-item story 'durakta unutulmuş ilaç poşetinin eczaneden alındığını' easily reads as 'the bag was collected from the pharmacy', which presupposes it had been handed in there, so c04 could count as answering the query. 'satın alındığını' forces the purchase reading; critical word 'eczaneden' (ABL vs DAT) is kept."
+   }
+  ],
+  "agree": false,
+  "reviewer_decision": "approve",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "Reviewer approved. c04's natural lost-and-found reading ('picked up from the pharmacy') entails that the bag had been delivered to the pharmacy, so it can be read as a second correct answer. A one-word edit removes that reading.",
+  "missed_issues": [
+   "c04 'eczaneden alındı' pickup reading entails delivery to the pharmacy (possible second correct answer)"
+  ],
+  "confidence": 68,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00703_7802cc2152": {
+  "source_position": 952,
+  "decision": "approve",
+  "notes_tr": "hard_07 (c04): görevlinin, yardıma gelen müdüre kitapları dizdirmesi pragmatik olarak biraz tuhaf. Yine de dilbilgisel ve rol ters çevirme negatifi olarak geçerli.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "hard_07 (c04) görevlinin müdüre kitap dizdirmesi pragmatik olarak biraz tuhaf ama dilbilgisel ve rol ters çevirme negatifi olarak geçerli.",
+  "reviewer_issues": [
+   "c04 role reversal slightly odd pragmatically but grammatical"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00704_beace24c90": {
+  "source_position": 953,
+  "decision": "approve",
+  "notes_tr": "Sorun yok. Küçük not: hard_02 (c08) 'kanundan önceki eski harç' ifadesinde hangi kanunun kastedildiği belirsiz, ama yürürlükteki yasal harç olmadığı açık; negatif geçerli.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 84,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00707_fd4f908072": {
+  "source_position": 954,
+  "decision": "needs_fix",
+  "notes_tr": "hard_02 (c07) 'ekibi İzmir ofisinde tuttu, başka bir yere taşımadı', sorgudaki 'İzmir bürosundan ayrılmadı, oraya yerleştirildi' ile fiilen aynı şeyi söylüyor; ikinci doğru aday. Düzeltmede ekip bir süre İzmir'de tutulup sonra başka yere taşınıyor, LOC 'ofisinde' korunuyor. Sorgu ile gold'daki 'ayrılmadı/çekmedi + oraya taşıdı' kurgusu biraz tuhaf ama birbiriyle tutarlı.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c07",
+    "old": "tuttu, ekibi başka bir yere taşımadı",
+    "new": "bir süre tuttu, sonra ekibi başka bir yere taşıdı",
+    "critical_word_new": "",
+    "reason": "As written, c07 says the team stayed in İzmir, which satisfies the query's 'İzmir bürosundan ayrılmadı'. The edit makes the team leave İzmir and keeps the LOC critical word 'ofisinde'."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 66,
+  "reviewer_notes": "hard_02 (c07) 'ekibi İzmir ofisinde tuttu, başka bir yere taşımadı', sorgudaki 'İzmir bürosundan ayrılmadı, oraya yerleştirildi' ile fiilen aynı anlama geliyor; ikinci doğru aday. Düzeltmeyle ekip bir süre İzmir'de tutulup sonra başka yere taşınıyor, LOC 'ofisinde' korunuyor. Sorgu ile gold'daki 'ayrılmadı/çekmedi + oraya taşıdı' kurgusu da biraz tuhaf ama birbirine uyuyor.",
+  "reviewer_issues": [
+   "c07 (kept team in İzmir, did not move it) matches query's 'did not leave İzmir bureau'",
+   "query/gold presupposition slightly odd (did not leave X yet was placed at X)"
+  ],
+  "other_correct_candidates": [
+   "c07"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00708_9801b36f93": {
+  "source_position": 955,
+  "decision": "approve",
+  "notes_tr": "Gold c09 'kapsamındaydı' doğru. hard_01 (c08) 'kapsamındaymış' tasarım gereği aktarım/kanıtsallık karşıtlığı. Ancak miratif ('meğer') okumada aynı olguyu bildirdiği düşünülebilir; karar Kuzey'de. c03 (teslimde garanti kapsamındaydı) zayıf ama geçerli bir zaman tuzağı.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 72,
+  "reviewer_notes": "Gold c09 'kapsamındaydı' doğru. hard_01 (c08) 'kapsamındaymış' tasarım gereği aktarım/kanıtsallık karşıtlığı; ancak 'meğer' (miratif) okumasında aynı olguyu bildirdiği düşünülebilir, Kuzey'in onayına bırakıyorum. c03 (teslimde garanti kapsamında) zayıf ama geçerli bir zaman tuzağı.",
+  "reviewer_issues": [
+   "evidential_contrast_subtle_c08"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00711_ee20c0c5ca": {
+  "source_position": 956,
+  "decision": "approve",
+  "notes_tr": "Gold c10 doğru. Hakemin doğal bulmadığı hard_03 (c09) 'ablamın yazdırdığı dilekçe' aslında doğal Türkçe ('arzuhalciye yazdırmak'). Dilekçeyi yazan kişiyi değiştirdiği için geçerli bir negatif. hard_07 (c07) 'sandı' yanlış inanç ima ettiği için negatif olarak çalışıyor.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "Gold c10 doğru. Hakemin doğal bulmadığı hard_03 (c09) 'ablamın yazdırdığı dilekçe' aslında doğal Türkçe ('arzuhalciye yazdırmak'). Dilekçeyi yazan kişiyi değiştirdiği için geçerli bir negatif.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00712_8a12f9c8b3": {
+  "source_position": 957,
+  "decision": "needs_fix",
+  "notes_tr": "hard_03 (c08) 'imzalayacakmış': sorgu ('Ayşe'den duyduğuma göre') da aday ('Ayşe'nin anlattığına bakılırsa') da duyum çerçevesinde, bu yüzden -AcAkmIş'ın 'imzalayacaktı (söylenene göre)' okuması sorguyu karşılıyor. 'imzalamıştı' (PLUPRF, gerçekleşmiş olay) -DI geçmiş katmanını koruyor ve gerçekleşmemiş niyet ↔ gerçekleşmiş olay karşıtlığını netleştiriyor.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c08",
+    "old": "imzalayacakmış",
+    "new": "imzalamıştı",
+    "critical_word_new": "imzalamıştı",
+    "reason": "Under an explicit hearsay frame, -AcAkmIş can mean a past intention (the evidential counterpart of -AcAktI, as in 'gelecekmiş ama gelmemiş'), so c08 could answer the query. The pluperfect keeps the past copula and states a realized event, which clearly contradicts the unrealized intention."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [
+   "c09 'imzalayacak' (plain future under hearsay) also sits fairly close to the query's FUT.PST; standard wrong-inflection negative, left as is"
+  ],
+  "confidence": 65,
+  "reviewer_notes": "hard_03 (c08) 'imzalayacakmış': sorgu ('Ayşe'den duyduğuma göre') da aday ('Ayşe'nin anlattığına bakılırsa') da zaten duyum çerçevesinde, bu yüzden -AcAkmIş'ın 'imzalayacaktı (söylenene göre)' okuması sorguyu karşılıyor. 'imzalamıştı' (PLUPRF, gerçekleşmiş) -DI geçmiş katmanını koruyor ve gerçekleşmemiş niyet ↔ gerçekleşmiş olay karşıtlığını netleştiriyor.",
+  "reviewer_issues": [
+   "c08_fut_evid_compatible_with_hearsay_query"
+  ],
+  "other_correct_candidates": [
+   "c08"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00714_e56e8ad62c": {
+  "source_position": 958,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 82,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00715_6fd8a5c329": {
+  "source_position": 959,
+  "decision": "approve",
+  "notes_tr": "Morph judge'ın belirsizliği yersiz: c10'daki 'sınıfı' ACC (sınıfı geçmek), c07'deki 'sınıfı' POSS.3SG (sınıfı dersliğe geçen). Hedeflenen bağlamsal belirsizlik doğru kurulmuş.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 86,
+  "reviewer_notes": "Morph judge'ın belirsizliği yersiz: c10'daki 'sınıfı' ACC (sınıfı geçmek), c07'deki 'sınıfı' POSS.3SG (sınıfı dersliğe geçen); hedeflenen bağlamsal belirsizlik doğru kurulmuş.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00718_0c1587a26a": {
+  "source_position": 960,
+  "decision": "needs_fix",
+  "notes_tr": "hard_03 (c09) 'iki kez aranamadı' doğal değil; 'iki kez arandı ama ulaşılamadı' diye okunursa sorguyu (alıcıyı iki kez aradılar) karşılıyor. 'bir kez bile aranamadı' yapılınca hiç aranmadığı netleşiyor, kritik kelime 'aranamadı' (ABIL.NEG) korunuyor; lexical gate hâlâ geçiyor (gold kadar örtüşen hard 7→6, eşik 4).",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c09",
+    "old": "iki kez aranamadı",
+    "new": "bir kez bile aranamadı",
+    "critical_word_new": "",
+    "reason": "'iki kez aranamadı' is unnatural and can be read as two failed call attempts (calls were made, matching the query). 'bir kez bile aranamadı' keeps ABIL.NEG on the critical word 'aranamadı' and clearly contradicts the query. Verified: old occurs once in text and critical_sentence; lexical gate still passes (hards at/above gold 7->6, min 4; median gap 0.0)."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 70,
+  "reviewer_notes": "hard_03 (c09) 'iki kez aranamadı' doğal değil; 'iki kez arandı ama ulaşılamadı' diye okunursa sorguyu (alıcıyı iki kez aradılar) karşılıyor. 'bir kez bile aranamadı' yapılınca hiç aranmadığı netleşiyor, kritik kelime 'aranamadı' (ABIL.NEG) korunuyor; lexical gate hâlâ geçiyor (gold kadar örtüşen hard 7→6, eşik 4).",
+  "reviewer_issues": [
+   "c09 unnatural 'iki kez aranamadı'",
+   "c09 ability-negation could be read as two failed call attempts, compatible with query"
+  ],
+  "other_correct_candidates": [
+   "c09"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00721_a3e9c4dcad": {
+  "source_position": 961,
+  "decision": "approve",
+  "notes_tr": "Küçük not: hard_01 (c05) ile hard_02 (c09) neredeyse aynı (ikisi de 'ödeyeceğimi'), ama ikisi de geçerli negatif. hard_07 (c02) 'ortak kartımızla ödediğimizi' sorgudaki 'kendi kartımla ödediğimi'den açıkça ayrılıyor.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "Küçük not: hard_01 (c05) ile hard_02 (c09) neredeyse aynı (ikisi de 'ödeyeceğimi'), ama ikisi de geçerli negatif. 'Ödeyeceğimi hatırlıyorum' doğal bir ifade.",
+  "reviewer_issues": [
+   "near_duplicate_negatives"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00724_a4f127504c": {
+  "source_position": 962,
+  "decision": "needs_fix",
+  "notes_tr": "hard_08 (c04) 'rehberimizin tur otobüsü' rehberin bizimle bindiği otobüs, yani bizim otobüsümüz olarak okunabiliyor; 'arkamızdaki tur otobüsü' ile -mız eki başka sözcükte kalıyor ve otobüs açıkça başka oluyor. hard_03 (c05) 'onların' bağlamdaki kafileyi gösteriyor, yani gold ile aynı otobüs; 'başka bir kafilenin' 3. kişi iyeliği koruyup gönderimi ayırıyor. Not: c10 'tur otobüsüm' şoför ağzından aynı otobüs de olabilir, ama bu POSS.1PL↔1SG karşıtlığının doğasında var.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c04",
+    "old": "rehberimizin",
+    "new": "arkamızdaki",
+    "critical_word_new": "arkamızdaki",
+    "reason": "'our guide's tour bus' can pragmatically be the group's own bus (the guide rides with us); 'the tour bus behind us' keeps POSS.1PL on another word (morph_distractor) and is unambiguously a different bus"
+   },
+   {
+    "scope": "candidate",
+    "candidate_id": "c05",
+    "old": "onların",
+    "new": "başka bir kafilenin",
+    "critical_word_new": "",
+    "reason": "'onların' resolves to the kafile of the shared context sentence, i.e. the same bus the gold calls 'otobüsümüz'; an explicit other group keeps the 3rd-person possessive on otobüsü but makes the bus different"
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 75,
+  "reviewer_notes": "hard_08 (c04) 'rehberimizin tur otobüsü' rehberin bindiği otobüs yani bizim otobüsümüz olarak okunuyor; 'arkamızdaki tur otobüsü' ile -mız ekini başka sözcüğe bağlayıp otobüsü açıkça başka yapıyoruz. hard_03 (c05) 'onların' bağlam cümlesindeki kafileye gönderim yapıyor ve gold'daki 'biz' ile aynı otobüsü anlatıyor; 'başka bir kafilenin' ile 3. kişi iyelik korunarak gönderim ayrıştırılıyor.",
+  "reviewer_issues": [
+   "hard_08 (c04) 'rehberimizin tur otobüsü' pragmatically = our own bus",
+   "hard_03 (c05) 'onların' anaphorically refers to the kafile in the shared context, i.e. the same bus as the gold"
+  ],
+  "other_correct_candidates": [
+   "c04",
+   "c05"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00725_9df62abdda": {
+  "source_position": 963,
+  "decision": "approve",
+  "notes_tr": "hard_02 (c05) 'doktorla köylüler anlattı' ve hard_01 (c06) 'doktora köylüler anlattı' nesnesiz olduğu için biraz eksik duruyor ama dilbilgisel. Minimal çift (doktoru/doktora) doğru.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 80,
+  "reviewer_notes": "hard_02 (c05) 'doktorla köylüler anlattı' ve hard_01 (c06) 'doktora köylüler anlattı' nesnesiz olduğu için biraz eksik duruyor ama dilbilgisel. Minimal çift (doktoru/doktora) doğru.",
+  "reviewer_issues": [
+   "elliptical_object_minor"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00726_dcc27d7284": {
+  "source_position": 964,
+  "decision": "approve",
+  "notes_tr": "Gold c09 ve minimal negatif c08 ('dönmeden') yalnız kritik sözcükte ayrışıyor. hard_03 (c11) 'dönünceye kadar ... düzenlendi' biraz kırık ('dönene kadar düzenlenmişti' daha doğal) ama anlaşılır ve yanlış olduğu açık; değişiklik şart değil.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 83,
+  "reviewer_notes": "Gold c09 ve minimal negatif c08 yalnız kritik sözcükte ayrışıyor. hard_03 (c11) 'dönünceye kadar ... düzenlendi' biraz kırık ('dönene kadar düzenlenmişti' daha doğal) ama anlaşılır ve yanlış olduğu açık; değişiklik şart değil.",
+  "reviewer_issues": [
+   "minor naturalness: dönünceye kadar + perfective"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00729_e75f151cd0": {
+  "source_position": 965,
+  "decision": "needs_fix",
+  "notes_tr": "hard_07 (c07) 'hikâyeniz' nezaket (siz) okumasıyla tek kişinin hikâyesi olabilir ve gold'la eşleşir; 'ortak hikâyeniz' ile ortak/çoğul sahiplik zorunlu hâle getirildi. hard_03 (c01) 'hikâyenden bir bölüm seçilmiş' kısmen 'hikâyen seçildi' sayılabilir; 'hikâyenden esinlenen bir şiir seçilmiş' ile ABL korunup net negatif yapıldı. Minimal çift (c04/c03) değişmedi.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c07",
+    "old": "hikâyeniz seçilmiş",
+    "new": "ortak hikâyeniz seçilmiş",
+    "critical_word_new": "",
+    "reason": "Rules out the honorific singular reading of -nIz and forces a joint (plural) possessor, so c07 cannot equal the gold."
+   },
+   {
+    "scope": "candidate",
+    "candidate_id": "c01",
+    "old": "hikâyenden bir bölüm seçilmiş",
+    "new": "hikâyenden esinlenen bir şiir seçilmiş",
+    "critical_word_new": "",
+    "reason": "If an excerpt of your story is selected, that is close to 'your story was selected'. Here the selected item is clearly not the addressee's story, and POSS.2SG+ABL on the critical word is kept."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 68,
+  "reviewer_notes": "hard_07 (c07) 'hikâyeniz' nezaket (siz) okumasıyla tek kişiye ait hikâye olabilir, gold'la aynı anlama gelir; 'ortak hikâyeniz' ile çoğul sahiplik zorunlu kılındı. hard_03 (c01) 'hikâyenden bir bölüm seçilmiş' kısmen 'hikâyen seçildi' sayılabilir; 'hikâyenden esinlenen bir şiir seçilmiş' yapılarak ABL korunup net negatif yapıldı.",
+  "reviewer_issues": [
+   "c07 'hikâyeniz' has honorific 2SG reading -> could equal gold",
+   "c01 'an excerpt of your story was selected' arguably answers 'your story was selected'"
+  ],
+  "other_correct_candidates": [
+   "c07",
+   "c01"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00730_9278323048": {
+  "source_position": 966,
+  "decision": "needs_fix",
+  "notes_tr": "hard_03 (c06) 'mühendisler robotları çocuklara çarpıştırttı': sorgudaki 'onların yönlendirmesiyle' 'mühendislerin rehberliğiyle' diye okunursa c06 da sorguyu karşılıyor, çünkü çarpışma yine mühendislerin yönlendirmesiyle oluyor (morfoloji yargıcı da c06'yı belirsiz işaretlemiş). Sorguya 'bizzat' eklemek yönlendirmeyi mühendislerin kendisine bağlıyor; gold c01 etkilenmiyor. Minimal negatif c02 'mühendisler ... çarpıştı' anlamca tuhaf ama katı minimal çiftin kaçınılmaz sonucu.",
+  "edits": [
+   {
+    "scope": "query",
+    "candidate_id": "",
+    "old": "kendiliğinden değil, onların",
+    "new": "kendiliğinden değil, bizzat onların",
+    "critical_word_new": "",
+    "reason": "'onların yönlendirmesiyle' also reads as 'under the engineers' guidance', which the double causative c06 (engineers had the children crash the robots) satisfies. 'bizzat' ties the steering to the engineers themselves. Gold c01 is unaffected, the query critical phrase stays intact, and no candidate contains 'bizzat', so overlap gating is unchanged."
+   }
+  ],
+  "agree": false,
+  "reviewer_decision": "approve",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "Reviewer approved and only discussed c02. 'yönlendirme' commonly means guidance, so the double causative c06 (engineers had the children collide the robots) plausibly also satisfies the query. A one-word query edit ('bizzat') removes this without touching any candidate.",
+  "missed_issues": [
+   "c06 double causative compatible with 'onların yönlendirmesiyle' read as guidance (possible second correct answer)"
+  ],
+  "confidence": 66,
+  "reviewer_notes": "Gold c01 'çarpıştırdı' sorguyu karşılıyor. Minimal negatif hard_01 (c02) 'mühendisler ... çarpıştı' (mühendislerin çarpışması) anlamca tuhaf ama dilbilgisel ve kesin olarak yanlış. Katı minimal çiftin kaçınılmaz sonucu.",
+  "reviewer_issues": [
+   "odd_semantics_minimal_negative_c02"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00732_053345d2d3": {
+  "source_position": 967,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 90,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00734_1e4be111e8": {
+  "source_position": 968,
+  "decision": "reject",
+  "notes_tr": "Varış noktası bir taşıyıcı (lojistik firma) olduğu için yönelme/ayrılma karşıtlığı anlamı ayırmıyor: hard_01 (c06) 'lojistik firmadan yollandı' gündelik dilde 'firma aracılığıyla gönderildi' diye okunuyor ('kargodan yolladım' gibi). hard_03 (c03) 'firmanın aracıyla yollandı' ve hard_02 (c08) 'firmada bekletildi' de ütünün firmaya ulaştığını ima ediyor. Katı minimal çift korunarak yerel düzeltme mümkün değil; taşıyıcı olmayan bir varış noktasıyla (servis, depo, üretici) yeniden üretilmeli.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "reject",
+  "verifier_decision": "reject",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 70,
+  "reviewer_notes": "Lojistik firma taşıyıcı olduğu için yönelme/ayrılma karşıtlığı anlamı ayırmıyor. hard_01 (c06) 'lojistik firmadan yollandı' gündelik Türkçede 'firma aracılığıyla gönderildi' diye okunuyor ('kargodan yolladım' gibi) ve sorguyla aynı olayı anlatıyor. hard_03 (c03) 'firmanın aracıyla yollandı' ve hard_02 (c08) 'firmada bekletildi' de ütünün firmaya ulaştığını ima ediyor; yerel düzeltme yok, varış noktası taşıyıcı olmayan bir varlıkla (ör. servis, depo) yeniden üretilmeli.",
+  "reviewer_issues": [
+   "strict_minimal_negative_ambiguous",
+   "carrier_entity_collapses_DAT_ABL_contrast",
+   "negatives_entail_query"
+  ],
+  "other_correct_candidates": [
+   "c06",
+   "c03",
+   "c08"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": false
+ },
+ "family_raw_00737_2e2f4d0847": {
+  "source_position": 969,
+  "decision": "approve",
+  "notes_tr": "Gold c06 'taşındığı' sözlükselleşmiş dönüşlü -n taşıyor; taxonomy REFL için '-n' ekini kabul ediyor. hard_01 (c04) 'annesini taşıdığı' başkasına yapma, hard_02 (c08) 'sandık taşındığı' edilgen anlam veriyor; karşıtlık doğru kurulmuş. Morfoloji hakeminin 'not_confirmed' demesinin nedeni sorgunun paraphrase olması. Kuzey taşın-'ın REFL sayılmasını teyit etsin.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 78,
+  "reviewer_notes": "Gold c06 'taşındığı' sözlükselleşmiş dönüşlü -n taşıyor. hard_01 (c04) 'annesini taşıdığı' başkasına yapma, hard_02 (c08) 'sandık taşındığı' edilgen; karşıtlık doğru kurulmuş. Morfoloji hakeminin 'not_confirmed' demesinin nedeni sorgunun paraphrase olması. Kuzey taşın-'ın REFL sayılmasını teyit etsin.",
+  "reviewer_issues": [
+   "lexicalized_reflexive"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00739_06294bb2c5": {
+  "source_position": 970,
+  "decision": "approve",
+  "notes_tr": "hard_07 (c09) koşulu tersine çeviriyor ('Hasan Bey yürütecekse kapıcı izne çıkabilecek'): Hasan Bey'in görevi üstleneceği kararlaştırılmamış, izin ona bağlanmış. 'Ancak o zaman' okumasıyla dolaylı olarak aynı sonuç çıkıyor ama önerme farklı, negatif olarak kabul edilebilir.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 75,
+  "reviewer_notes": "hard_07 (c09) koşulu tersine çeviriyor ('Hasan Bey yürütecekse kapıcı izne çıkabilecek'); 'ancak o zaman' okumasıyla izin sırasında Hasan Bey'in yürüteceği yine çıkıyor, ama karar içeriği farklı olduğu için negatif olarak kabul edilebilir.",
+  "reviewer_issues": [
+   "minor: conditional reversal in c09 still implies Hasan Bey covers during leave"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00740_7419a69369": {
+  "source_position": 971,
+  "decision": "needs_fix",
+  "notes_tr": "hard_07 (c10)'da Elif, Deniz'in bilgisayarında oynamak istemiş ama ekran kartı yetmediği için oynayamamış. Sorgunun ana bilgisi (engel isteksizlik değil donanım) aynen karşılanıyor, tek fark bilgisayarın sahibi. Düzeltme oyuncu ile sahibi yer değiştiriyor: 'Deniz, Elif'in eski dizüstü bilgisayarında ... oynayamadı'.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c10",
+    "old": "Elif, Deniz'in eski",
+    "new": "Deniz, Elif'in eski",
+    "critical_word_new": "",
+    "reason": "As written, Elif herself could not play because of the GPU, which answers the core of the query; only the laptop owner differs. Swapping player and owner makes it a real role reversal."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 70,
+  "reviewer_notes": "hard_07 (c10)'da Elif, Deniz'in bilgisayarında oynamak istemiş ama ekran kartı yetmediği için oynayamamış; sorgunun ana bilgisi (engel isteksizlik değil donanım) aynen karşılanıyor, tek fark bilgisayarın sahibi. Düzeltme oyuncu ile sahibin rollerini çeviriyor: 'Deniz, Elif'in eski dizüstü bilgisayarında ... oynayamadı'.",
+  "reviewer_issues": [
+   "hard_negative_possibly_relevant",
+   "peripheral_owner_change_only"
+  ],
+  "other_correct_candidates": [
+   "c10"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00742_d98ce6e793": {
+  "source_position": 972,
+  "decision": "approve",
+  "notes_tr": "Gold c04 'şirketimizden' (-den), sorgudaki 'şirketten' (-ten) ile aynı işlevde farklı allomorf; geçerli. 'Önceki çeyrekte' ile 'geçen çeyrekte' eşdeğer.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 87,
+  "reviewer_notes": "Gold c04 'şirketimizden' (-den) sorgudaki 'şirketten' (-ten) ile aynı işlevde farklı allomorf; geçerli.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00744_47c1ea8fc1": {
+  "source_position": 973,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00748_ccce47715a": {
+  "source_position": 974,
+  "decision": "approve",
+  "notes_tr": "Yargıç hard_07 (c03) 'dörder dosya vermek istedi' adayını doğru saymış, ama cümle dosyaların verildiğini söylemiyor; geçerli bir kip olumsuzu. Minimal çift c06/c02 yalnız 'dörder/dört' farkıyla temiz.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 78,
+  "reviewer_notes": "Yargıç hard_07 (c03) 'dörder dosya vermek istedi' adayını doğru saymış, ama bu cümle verildiğini söylemiyor; geçerli bir kip olumsuzu bence. Minimal çift c06/c02 yalnız 'dörder/dört' farkıyla temiz.",
+  "reviewer_issues": [
+   "judge flagged c03 as answering; 'vermek istedi' does not assert giving"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00750_09e4a428ed": {
+  "source_position": 975,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 90,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00752_a35e235a38": {
+  "source_position": 976,
+  "decision": "needs_fix",
+  "notes_tr": "hard_04 (c09) 'ekibiyle ambalaj tedarikçisiyle' art arda iki -(y)lA kullanıyor; kulağa ağır geliyor ve belirsiz. Gold'daki yapıya uygun olarak 'ekibiyle birlikte' yapıldı. hard_07 (c05) işteş fiilde rol çevirmesi yazışmanın kendisini değiştirmiyor, fark yalnız kaydı kimin geçirdiğinde (Deniz Hanım değil taşıyıcı temsilcisi); yine de geçerli bir negatif.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c09",
+    "old": "ekibiyle ambalaj tedarikçisiyle",
+    "new": "ekibiyle birlikte ambalaj tedarikçisiyle",
+    "critical_word_new": "",
+    "reason": "Back-to-back double comitative (-(y)lA -(y)lA) is clunky and ambiguous; adding 'birlikte' mirrors the gold's construction without adding query words."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 80,
+  "reviewer_notes": "hard_04 (c09) 'ekibiyle ambalaj tedarikçisiyle' art arda iki -(y)lA kullanıyor; hem kulağa ağır geliyor hem belirsiz. 'ekibiyle birlikte' yapıldı. Not: hard_07 (c05) işteş fiilde rol çevirmesi etkisiz kalıyor, fark yalnız kaydı kimin geçirdiğinde. Yine de negatif sayılabilir.",
+  "reviewer_issues": [
+   "double_comitative_awkward",
+   "reciprocal_role_reversal_weak"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00753_87d064f218": {
+  "source_position": 977,
+  "decision": "needs_fix",
+  "notes_tr": "hard_05 (c04) 'yenileyecek… ayıracak' gelecek zamanı, ortak bağlamdaki 'Noterdeki işlem yarım saat kadar sürdü' ile çelişiyor. İlk yüklemi 'yeniledi' yapmak zaman tuzağını ('ayıracak') koruyor ve metni tutarlı hale getiriyor. c07'deki 'kendilerine' kiracılara gönderimli okunuyor; nezaket çoğulu okuması zayıf, sorun yok.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c04",
+    "old": "sözleşmesini noterde yenileyecek,",
+    "new": "sözleşmesini noterde yeniledi,",
+    "critical_word_new": "",
+    "reason": "The future 'yenileyecek' contradicts the appended context sentence saying the notary procedure already took half an hour. The time trap stays on 'ayıracak'."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 72,
+  "reviewer_notes": "hard_05 (c04) 'yenileyecek… ayıracak' gelecek zamanı, ortak bağlamdaki 'Noterdeki işlem yarım saat kadar sürdü' ile çelişiyor. İlk yüklemi 'yeniledi' yapmak zaman tuzağını ('ayıracak') koruyor ve metni tutarlı hale getiriyor. c07 'kendilerine' kiracılara gönderimli okunuyor; nezaket çoğulu okuması zayıf, sorun yok.",
+  "reviewer_issues": [
+   "c04_future_conflicts_with_shared_context"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00754_43dc08b1bf": {
+  "source_position": 978,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 83,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00757_56729a1326": {
+  "source_position": 979,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00758_55930e8c5d": {
+  "source_position": 980,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 90,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00759_2b55e4ca3e": {
+  "source_position": 981,
+  "decision": "needs_fix",
+  "notes_tr": "hard_01 (c02) 'raporun TBMM'de düzenlenen bir toplantıda sunulması' milletvekillerine sunum, yani 'Meclis'e sundu' olarak okunabilir. Düzeltme toplantıyı 'basın toplantısı' yapıyor: rapor Meclis'e değil basına sunulmuş oluyor. Kritik sözcük 'TBMM'de' aynı kalıyor.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c02",
+    "old": "bir toplantıda",
+    "new": "bir basın toplantısında",
+    "critical_word_new": "",
+    "reason": "'Presented at a meeting in TBMM' can be read as presenting the report to MPs, i.e. 'Meclis'e sundu'. A press conference in TBMM is clearly a presentation to the press, not a submission to Parliament. The critical word TBMM'de (LOC) and the query overlap stay the same (verified: 7 = 7)."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 68,
+  "reviewer_notes": "hard_01 (c02) 'raporun TBMM'de düzenlenen bir toplantıda sunulması' pratikte 'Meclis'e sundu' olarak okunabilir (milletvekillerine sunum). Düzeltme toplantıyı 'basın toplantısı' yapıyor: rapor Meclis'e değil basına sunulmuş oluyor, kritik sözcük 'TBMM'de' aynı kalıyor.",
+  "reviewer_issues": [
+   "locative_negative_too_close_to_query"
+  ],
+  "other_correct_candidates": [
+   "c02"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00763_0386e18a5f": {
+  "source_position": 982,
+  "decision": "needs_fix",
+  "notes_tr": "hard_02 (c04) 'otobanın gişelerini kapattığını': kar haberlerinde gişelerin kapatılması otoyolun trafiğe kapatılması demek, bu yüzden c04 sorguyu karşılıyor sayılabilir. 'dinlenme tesislerini' ile GEN'li 'otobanın' korunuyor ve kapatılan şey açıkça otoyol olmaktan çıkıyor. c08 'komşu ilin otoyolu' pragmatik olarak biraz tuhaf ama farklı bir otoyol, sorun değil.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c04",
+    "old": "gişelerini",
+    "new": "dinlenme tesislerini",
+    "critical_word_new": "",
+    "reason": "In Turkish usage closing a motorway's toll gates in snow ('otoyol gişeleri kapatıldı') is how the motorway is closed to traffic, so c04 can be read as reporting the same closure; rest areas keep the GEN on otobanın (same_lemma_wrong_inflection) but are clearly not the motorway itself"
+   }
+  ],
+  "agree": false,
+  "reviewer_decision": "approve",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "Reviewer approved; c04 'otobanın gişelerini ... kapattığını' is idiomatically how a motorway closure for snow is reported (toll gates closed = entry closed), so a careful reader may count it as answering the query. A one-word fix removes the risk.",
+  "missed_issues": [
+   "hard_02 (c04) 'closed the motorway's toll gates' is a common way to say the motorway was closed to traffic: risk of a second correct candidate"
+  ],
+  "confidence": 65,
+  "reviewer_notes": "hard_03 (c08) 'valiliğin komşu ilin otoyolunu kapatması' pragmatik olarak biraz tuhaf ama açıkça başka bir otoyol; sorun değil.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00765_fc179fc2f7": {
+  "source_position": 983,
+  "decision": "approve",
+  "notes_tr": "Küçük not: hard_06 (c03) dar gelen montun kuryeye geri verildiğini söylüyor. Kapıda deneme açıkça yazmıyor ama ima edilebilir; insan kontrolünde bakılabilir.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [
+   "c03 (hard_06) weakly implies the coat was tried on and returned to the courier; not an explicit match, so it stays a caveat only"
+  ],
+  "confidence": 80,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00766_0341164279": {
+  "source_position": 984,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 86,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00769_b6dded20e4": {
+  "source_position": 985,
+  "decision": "needs_fix",
+  "notes_tr": "positive (c05) 'Selin, geçen hafta Bora'nın birikimini ... aktardığını söyledi' iki türlü okunuyor: Bora aktarmış, ya da Selin Bora'nın birikimini aktarmış ('Bora'nın' = iyelik). İkinci okuma sorguyla çelişiyor. 'Bora'nın geçen hafta birikimini' sıralamasıyla Bora özne olarak sabitlendi; minimal çift bozulmasın diye aynı değişiklik hard_01 (c02)'ye, gold'a kelime sırası avantajı kalmasın diye c01/c06/c07/c10'a da uygulandı. c09 ('aktaracağını') bilerek değişmedi, çünkü 'geçen hafta' orada 'söyledi'ye bağlı.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c05",
+    "old": "Selin, geçen hafta Bora'nın birikimini",
+    "new": "Selin, Bora'nın geçen hafta birikimini",
+    "critical_word_new": "",
+    "reason": "With an adverb between the genitive and the possessed noun, Bora'nın can only be the embedded subject. This removes the 'Selin transferred Bora's savings' reading and makes 'geçen hafta' modify the transfer."
+   },
+   {
+    "scope": "candidate",
+    "candidate_id": "c02",
+    "old": "Selin, geçen hafta Bora'nın birikimini",
+    "new": "Selin, Bora'nın geçen hafta birikimini",
+    "critical_word_new": "",
+    "reason": "Same reorder, so the strict minimal pair still differs only at hesabına/hesabından (verified)."
+   },
+   {
+    "scope": "candidate",
+    "candidate_id": "c06",
+    "old": "Selin, geçen hafta Bora'nın birikimini",
+    "new": "Selin, Bora'nın geçen hafta birikimini",
+    "critical_word_new": "",
+    "reason": "Keeps this near-minimal negative (ortaklarının) identical to the gold apart from the critical word, so the gold gets no word-order advantage."
+   },
+   {
+    "scope": "candidate",
+    "candidate_id": "c07",
+    "old": "Selin, geçen hafta Bora'nın birikimini",
+    "new": "Selin, Bora'nın geçen hafta birikimini",
+    "critical_word_new": "",
+    "reason": "Same consistency reorder for the near-minimal negative (hesabında beklettiğini)."
+   },
+   {
+    "scope": "candidate",
+    "candidate_id": "c10",
+    "old": "Selin, geçen hafta Bora'nın birikimini",
+    "new": "Selin, Bora'nın geçen hafta birikimini",
+    "critical_word_new": "",
+    "reason": "Same consistency reorder ('gave up last week' stays coherent)."
+   },
+   {
+    "scope": "candidate",
+    "candidate_id": "c01",
+    "old": "Selin, geçen hafta Bora'nın maaşını",
+    "new": "Selin, Bora'nın geçen hafta maaşını",
+    "critical_word_new": "",
+    "reason": "Same consistency reorder for the maaş content negative."
+   }
+  ],
+  "agree": false,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "Same decision and the same core fix. Extended the reorder to c01, c06, c07 and c10, which share the exact template. Otherwise the gold and c02 alone would match the query's word order ('Bora ... geçen hafta birikimini'), and the near-minimal negatives would differ from the gold in word order as well as in their critical word. c09 is left as is: future + 'geçen hafta' inside the embedded clause would be incoherent.",
+  "missed_issues": [
+   "reorder applied only to c05/c02 would leave c01/c06/c07/c10 differing from the gold in word order as well as in the critical word"
+  ],
+  "confidence": 70,
+  "reviewer_notes": "positive (c05) 'Selin, geçen hafta Bora'nın birikimini ... aktardığını söyledi' iki türlü okunuyor: Bora aktarmış ya da Selin Bora'nın birikimini aktarmış (Bora'nın = iyelik); ikinci okuma sorguyla çelişir. 'Bora'nın geçen hafta birikimini' sıralamasıyla Bora özne olarak sabitlendi; minimal çift bozulmasın diye aynı değişiklik hard_01 (c02)'ye de uygulandı.",
+  "reviewer_issues": [
+   "gold structurally ambiguous: 'Bora'nın birikimini' reads as possessor NP, making Selin the transferrer"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": false,
+  "target_contrast_ok": true
+ },
+ "family_raw_00770_036805b8f6": {
+  "source_position": 986,
+  "decision": "needs_fix",
+  "notes_tr": "hard_03 (c05) 'açık değildir': 2020 raporu bağlamında bugünden bakınca 'açık değildi' ile aynı olguyu veriyor, ikinci doğru cevap gibi okunabilir. 'artık' eklenince koleksiyonun önceden açık olduğu ima ediliyor ve sorguyla çelişiyor. Ayrıca hard_05 (c08) '2021'de dijitalleştirdiği' koleksiyon 2020 faaliyet raporunda geçiyor (kronoloji hatası); '2018'de' ile zaman tuzağı korunuyor.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c05",
+    "old": "koleksiyonu araştırmacıların",
+    "new": "koleksiyonu artık araştırmacıların",
+    "critical_word_new": "",
+    "reason": "Present 'değildir' in a 2020-report context reports the same fact as the query's past 'değildi'. 'artık' (no longer) implies the collection had been open earlier, so c05 contradicts the query; critical word and tense contrast are kept."
+   },
+   {
+    "scope": "candidate",
+    "candidate_id": "c08",
+    "old": "2021'de",
+    "new": "2018'de",
+    "critical_word_new": "",
+    "reason": "Coherence: a collection digitized in 2021 cannot be described in the institution's 2020 annual report (context sentence). 2018 keeps the year trap without the anachronism."
+   }
+  ],
+  "agree": false,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "Same decision, and the reviewer's c05 edit is endorsed. Added a second edit: c08's '2021'de' clashes with the shared context sentence about the 2020 annual report.",
+  "missed_issues": [
+   "c08 chronology: 2021 digitization reported in the 2020 annual report (context incoherence)"
+  ],
+  "confidence": 70,
+  "reviewer_notes": "hard_03 (c05) 'açık değildir': tüm adaylar 2020 faaliyet raporu bağlamında olduğundan 'raporda erişime açık değildir' bugünden bakınca 'açık değildi' ile aynı olguyu veriyor, ikinci doğru cevap gibi okunabilir. 'artık' eklenince koleksiyonun önceden açık olduğu ima ediliyor ve sorguyla çelişiyor; kritik sözcük 'değildir' korunuyor. Değerlendirmeye açık bir karar.",
+  "reviewer_issues": [
+   "second_plausible_answer_c05",
+   "weak_tense_contrast"
+  ],
+  "other_correct_candidates": [
+   "c05"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00773_c51cdd28bd": {
+  "source_position": 987,
+  "decision": "approve",
+  "notes_tr": "hard_03 (c05) 'açıklanacakmış' aynı planı duyum kipiyle veriyor. Taksonomide kanıtsallık ayrı bir anlam farkı sayıldığı için negatif olması tasarıma uygun, ama Kuzey 'aynı bilgi, yalnız aktarım' diye okursa ikinci doğru olur. hard_02 (c09) 'açıklanacak' (düz gelecek) de daha zayıf biçimde aynı riski taşıyor; insan kararı gerekli. hard_07 (c11) 'açıklanmalıydı' doğal.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [
+   "c09 plain future 'açıklanacak' differs from FUT.PST only in temporal perspective (weaker version of the c05 risk)"
+  ],
+  "confidence": 70,
+  "reviewer_notes": "hard_03 (c05) 'açıklanacakmış' aynı niyeti duyum kipiyle veriyor; tasarım gereği kanıtsallık farkı negatif sayılıyor, ama Kuzey bunu 'aynı bilgi, sadece aktarım' diye okursa ikinci doğru olur, insan kararı gerekli. hard_07 (c11) 'açıklanmalıydı' doğal, judge'ın unnatural işareti yerinde değil.",
+  "reviewer_issues": [
+   "c05 evidential FUT carries same plan via hearsay (design-intended contrast, human call)"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00774_97a0f9ac30": {
+  "source_position": 988,
+  "decision": "approve",
+  "notes_tr": "Gold c05 'aleyhine dava açtı' = 'mahkemeye verdi'. 'yıktığı'nın öznesi ileri gönderimle (komşusu) çözülüyor; biraz dolambaçlı ama anlaşılır. Negatifler net.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "Gold c05 'aleyhine dava açtı' = 'mahkemeye verdi'. 'yıktığı'nın öznesi ileri gönderimle (komşusu) çözülüyor ama anlaşılır. Negatifler net.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00775_e6c01cdd5d": {
+  "source_position": 989,
+  "decision": "approve",
+  "notes_tr": "Küçük not: hard_02 (c03) 'ödemesini yapınca indirim sona ermiş' ödemeden hemen sonra (indirim alınmış) okuması veriyor, 'yaparken' ise ödeme sırasında demek; karşıtlık ince ama feature_delta ile uyumlu, Kuzey baksın.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 78,
+  "reviewer_notes": "Küçük not: hard_02 (c03) 'ödemesini yapınca indirim sona ermiş' eşzamanlıya çok yakın bir 'hemen sonra' okuması veriyor; feature_delta ile uyumlu, yine de Kuzey baksın.",
+  "reviewer_issues": [
+   "borderline: c03 yapınca (upon) vs yaparken (while) is a subtle aspect contrast"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00778_ccbe5d958d": {
+  "source_position": 990,
+  "decision": "approve",
+  "notes_tr": "Hakemlerin aksine c06 'danışmana sordu' ve c08 'danışmanlığı sordu' dilbilgisel. Tek risk hard_03 (c08): 'psikolojik danışmanlığı sordu' (hizmet) ile 'rehber öğretmeni sordu' (kişi) arasındaki fark ince ama amaçlanan -lIk türetim karşıtlığı. Kuzey kontrol etsin; ilgili sayarsa c08'e 'okul dışı' gibi bir niteleyici eklenebilir.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 72,
+  "reviewer_notes": "Hakemlerin aksine c06 'danışmana sordu' ve c08 'danışmanlığı sordu' dilbilgisel. Tek risk hard_03 (c08): 'psikolojik danışmanlığı sordu' (hizmet) ile 'rehber öğretmeni sordu' (kişi) arasındaki fark ince, Kuzey'in kontrol etmesi iyi olur.",
+  "reviewer_issues": [
+   "subtle_derivational_negative"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00780_3dcb66b27f": {
+  "source_position": 991,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [
+   "c03/c10 (goggles left at or lent to the library) sit slightly awkwardly with the shared context 'evdeki herkes sırayla sanal müze turunu denedi'; minor, negatives only"
+  ],
+  "confidence": 88,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00784_e2a6ea4e9a": {
+  "source_position": 992,
+  "decision": "approve",
+  "notes_tr": "Gold 'dolapta' (-ta), sorgudaki 'dolabın içinde' ile aynı bulunma işlevinde; geçerli bir allomorf negatif olarak kullanılmamış (c06 'dolap da' bağlaç). Gold'daki 'şu an da' bağlaç okumasıyla dilbilgisel.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "Gold 'dolapta' (-ta) sorgudaki 'dolabın içinde' ile aynı bulunma işlevi; geçerli allomorf negatif olarak kullanılmamış. Gold'daki 'şu an da' bağlaç okumasıyla dilbilgisel.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00785_503c271357": {
+  "source_position": 993,
+  "decision": "approve",
+  "notes_tr": "Küçük not: hard_01 (c10) 'üretimi arttı' ile 'daha üretken çalıştı' arasındaki fark (çıktı ↔ verimlilik) amaçlanan türetim karşıtlığı. Gündelik okumada bu ikisi yakın sayılabileceği için en riskli negatif bu; Kuzey'in onayı iyi olur.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 75,
+  "reviewer_notes": "Küçük not: hard_01 (c10) 'üretimi arttı' ile 'daha üretken çalıştı' arasındaki fark (çıktı ↔ verimlilik) amaçlanan türetim karşıtlığı ve dikkatli bir okur için yeterince açık.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00787_484707f4f8": {
+  "source_position": 994,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 87,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00790_0320bd1dd8": {
+  "source_position": 995,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00791_21eb2ceb0d": {
+  "source_position": 996,
+  "decision": "approve",
+  "notes_tr": "Öncelik bayrağı c11 yüzünden: c11'deki 'maaşları' PL+POSS.3SG (Nermin Hanım'ın iki ayrı maaşı) ve noun_possessor_number_trap olarak tasarlanmış. Morfoloji hakeminin 'belirsiz' işareti hata değil.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00792_b7927c5543": {
+  "source_position": 997,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 89,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00794_4db488b58e": {
+  "source_position": 998,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 90,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00795_56eacd6913": {
+  "source_position": 999,
+  "decision": "approve",
+  "notes_tr": "Gold c03 'firmasınca bildirilen' ile minimal negatif c09 'firmasına bildirilen' yalnız kritik sözcükte ayrılıyor, karşıtlık temiz. Çekince: hard_03 (c11) 'kargo firmasıyla birlikte tutanağa bağlanan hasar' ortak tutanak anlatıyor, bildirenin kargo firması olduğunu söylemiyor; sorguya yakın ama ayırt edilebilir.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 78,
+  "reviewer_notes": "Gold c03 'firmasınca bildirilen' ile minimal negatif c09 'firmasına bildirilen' yalnız kritik sözcükte ayrılıyor, karşıtlık temiz. Çekince: hard_03 (c11) 'kargo firmasıyla birlikte tutanağa bağlanan hasar' bildirenin kim olduğunu değiştiriyor ama sorguya oldukça yakın. c02 de hasarı kimin bildirdiğini söylemiyor. İkisi de kabul edilebilir.",
+  "reviewer_issues": [
+   "subtle_negative_c11"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00799_3967c3e1b9": {
+  "source_position": 1000,
+  "decision": "approve",
+  "notes_tr": "Sorun yok. Not: hard_03 (c03) 'ortak kargonuz' ve hard_02 (c07) 'kargomuz' muhatabı da kapsayabilecek çoğul iyelikler; tasarlanan senin↔sizin/bizim karşıtlığı bu ve 'ortak' sözcüğü farkı belirginleştiriyor.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 83,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00801_8a11ac0231": {
+  "source_position": 1001,
+  "decision": "needs_fix",
+  "notes_tr": "hard_08 (c04) 'komisyonlardaki raportörlük görevlerimden çekilmiştim', sorgudaki 'komisyonların her birindeki görevi bırakmıştım' ifadesini karşılıyor, çünkü sorgu görev türünü belirtmiyor. Önerilen 'üyeliklerimi ise sürdürmüştüm' eki sorunu çözmüyor, sorgunun 'üyesi olduğum' ifadesi de üyeliğin sürdüğüyle uyumlu. 'komisyonlar dışındaki görevlerimden' ile komisyon görevlerinin sürdüğü netleşiyor ve kapsam tuzağı korunuyor.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c04",
+    "old": "komisyonlardaki raportörlük görevlerimden",
+    "new": "komisyonlar dışındaki görevlerimden",
+    "critical_word_new": "",
+    "reason": "The query ('üyesi olduğum komisyonların her birindeki görevi') does not say what the duty was, so leaving rapporteur duties in the committees answers it. Adding 'kept memberships' does not help: the query's 'üyesi olduğum' is compatible with still being a member. Duties outside the committees keep the scope-attachment trap and clearly do not answer the query."
+   }
+  ],
+  "agree": false,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "I agree that c04 is a second correct answer. The reviewer's edit ('raportörlük görevlerinden çekilmiş, üyeliklerimi ise sürdürmüştüm') still fits the literal query: duty left in each committee, membership kept. I replaced it with an edit that moves the abandoned duties outside the committees.",
+  "missed_issues": [
+   "reviewer's edit leaves c04 compatible with the literal query reading (duty left, membership retained)"
+  ],
+  "confidence": 60,
+  "reviewer_notes": "hard_08 (c04) 'komisyonlardaki raportörlük görevlerimden çekilmiştim', sorgunun 'komisyonların her birindeki görevi bırakmıştım' yapısıyla birebir örtüşüyor; görev türünü sorgu belirtmediği için ikinci doğru aday sayılabilir. Düzeltmeye eklenen 'üyeliklerimi ise sürdürmüştüm' ile komisyonlardan çekilmediği açık oluyor; kapsam tuzağı korunuyor.",
+  "reviewer_issues": [
+   "c04 'komisyonlardaki raportörlük görevlerimden çekilmiştim' mirrors the query's 'komisyonların her birindeki görevi bıraktım' (query does not specify the duty type)"
+  ],
+  "other_correct_candidates": [
+   "c04"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00802_134d9981a6": {
+  "source_position": 1002,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00804_0568ecc276": {
+  "source_position": 1003,
+  "decision": "approve",
+  "notes_tr": "Küçük not: hard_04 (c01) yalnız gerekçeyi değiştiriyor (satış yerine ipotek işlemi). Bağlam satışı anlattığı için ince ama geçerli bir negatif.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [
+   "c01 differs from the query only in the stated reason (mortgage vs sale); subtle but acceptable"
+  ],
+  "confidence": 86,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00806_2766fd4800": {
+  "source_position": 1004,
+  "decision": "approve",
+  "notes_tr": "hard_02 (c07) uygulamanın kurumlara ücretsiz lisansla dağıtılacağını söylüyor, ziyaretçiye ücretsiz sunulacağını söylemiyor; negatif olarak geçerli.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "hard_02 (c07) kurumlara ücretsiz lisansla dağıtım; ziyaretçiye ücretsiz sunulduğunu söylemiyor, negatif olarak geçerli.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00807_f8e075c90c": {
+  "source_position": 1005,
+  "decision": "approve",
+  "notes_tr": "Küçük not: hard_03 (c06) 'izleyicilere meslektaşıma ben okuttum' iki yönelme hâli yüzünden hantal ama dilbilgisel ve açık bir negatif. hard_01 (c07) 'bildiriden yalnızca bir bölüm okudum' kısmi okuma (ayrılma hâli ↔ belirtme hâli); 'yalnızca' bütünün okunmadığını gösterdiği için negatif sayılabilir.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [
+   "c07 partitive 'bildiriden yalnızca bir bölüm okudum' is a borderline partial match on reader identity; acceptable because 'yalnızca' marks incompleteness"
+  ],
+  "confidence": 80,
+  "reviewer_notes": "Küçük not: hard_03 (c06) 'izleyicilere meslektaşıma ben okuttum' iki yönelme hâlini art arda kullandığı için hantal ama dilbilgisel ve negatif olarak açık. İsterseniz 'izleyicilere' kaldırılabilir, ancak bu sorguyla örtüşmeyi azaltır.",
+  "reviewer_issues": [
+   "minor_naturalness_double_dative"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00809_1c5ccb84d5": {
+  "source_position": 1006,
+  "decision": "needs_fix",
+  "notes_tr": "hard_07 (c05) 'kefil olacaktı ama ev sahibi gelmedi' ile ortak bağlamdaki 'Noter memuru tarafların kimlik bilgilerini inceleyip belgeyi onayladı' çelişiyor: ev sahibi gelmediyse belge onaylanamaz. 'ev sahibi başka bir kefili tercih etti' Selim'in kefil olmadığını koruyor ve iki bağlam cümlesiyle de tutarlı. c06/c11 ile bu bağlam cümlesi arasındaki gerilim hafif, olduğu gibi kalabilir.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c05",
+    "old": "ev sahibi gelmedi",
+    "new": "ev sahibi başka bir kefili tercih etti",
+    "critical_word_new": "",
+    "reason": "'the landlord did not come' contradicts the shared context sentence that the notary clerk checked the parties' IDs and approved the document; 'the landlord preferred another guarantor' keeps Selim as not-guarantor (partial_chain 'kefil olacaktı') and fits both context sentences"
+   }
+  ],
+  "agree": false,
+  "reviewer_decision": "approve",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "Reviewer noted the context clash but approved. For c05 it is a real coherence break (the landlord, a party, is absent, yet the clerk checks the parties' IDs and approves the document), which the brief lists as an issue. A minimal local edit fixes it without touching the gold or the shared context.",
+  "missed_issues": [
+   "hard_07 (c05) internal contradiction with shared context: 'ev sahibi gelmedi' vs 'tarafların kimlik bilgilerini inceledikten sonra belgeyi onayladı'"
+  ],
+  "confidence": 70,
+  "reviewer_notes": "Ortak bağlamdaki 'Noter memuru ... belgeyi onayladı' cümlesi c05 ('ev sahibi gelmedi') ve c11 ('vazgeçti') ile hafif çelişiyor; yalnız negatifleri etkiliyor, ilgililiği değiştirmiyor.",
+  "reviewer_issues": [
+   "minor: shared context 'belgeyi onayladı' clashes with some negatives (c05, c11)"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00812_da7343dd21": {
+  "source_position": 1007,
+  "decision": "needs_fix",
+  "notes_tr": "hard_08 (c10) sorgudaki olayın tamamını ('kulaklıklar dağıtıldıktan sonra başlattı') düz -dı ile ve kaynak belirtmeden veriyor; hemen ardından 'kayıt saatlerinden anlaşıldığı kadarıyla' geldiği için okuyucu metnin tamamını kayıta dayalı sayıp doğru cevap kabul edebilir. Başa 'Salondakilerin bizzat gördüğü üzere' eklemek ana olayın gözleme dayandığını açıkça gösteriyor. Sınırda bir vaka, Kuzey onayı gerekir.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c10",
+    "old": "Deniz Aksoy panel oturumunu çeviri kulaklıkları dağıtıldıktan sonra başlattı;",
+    "new": "Salondakilerin bizzat gördüğü üzere Deniz Aksoy panel oturumunu çeviri kulaklıkları dağıtıldıktan sonra başlattı;",
+    "critical_word_new": "",
+    "reason": "The main event is stated with plain -dı and no source, while the clause right after mentions 'kayıt saatlerinden anlaşıldığı kadarıyla', so readers can take the whole text as record-based and count it as correct. Marking the main event as directly observed contradicts the query's 'tahmine dayanır'. The -mıştır distractor stays on the wrong event (dağıtmıştır)."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 62,
+  "reviewer_notes": "hard_08 (c10) sorgudaki olayın tamamını ('kulaklıklar dağıtıldıktan sonra başlattı') düz -dı ile veriyor ve gözleme dayandığını söylemiyor; kayıtlara dayalı ikinci cümleyle birlikte okuyucu bunu da doğru cevap sayabilir. Başa 'Salondakilerin bizzat gördüğü üzere' eklemek ana olayın doğrudan bilgi olduğunu açıkça gösteriyor. Sınırda bir vaka, Kuzey onayı gerekir.",
+  "reviewer_issues": [
+   "borderline: negative restates query event with unmarked past"
+  ],
+  "other_correct_candidates": [
+   "c10"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00813_a90d16d5f9": {
+  "source_position": 1008,
+  "decision": "needs_fix",
+  "notes_tr": "hard_07 (c02) 'para göndermeyecekti' tek başına yalnızca niyet bildiriyor; sonucu açık kaldığı için 'göndermedi' gibi okunup sorguya uyabiliyor. 'ama son anda havale etti' eklenince paranın gönderildiği netleşiyor; kritik sözcük değişmiyor. 'gönderdi' yerine 'havale etti' seçildi, çünkü reviewer'ın 'gönderdi' ifadesi BM25'te gold'u en üste çıkarıyordu.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c02",
+    "old": "para göndermeyecekti.",
+    "new": "para göndermeyecekti ama son anda havale etti.",
+    "critical_word_new": "",
+    "reason": "A standalone '-mAyAcAktI' leaves the outcome open and can be read as 'he did not send'. The added clause makes clear that money was sent, which contradicts the query. 'havale etti' is used instead of 'gönderdi' so that BM25 does not rank the gold first."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "Same fix, different wording. The reviewer's 'ama son anda gönderdi' lengthens c02 and makes BM25 rank the gold first (gold-top probability 0→1). 'ama son anda havale etti' keeps the same meaning and keeps the gold-top probability at 0.",
+  "missed_issues": [
+   "reviewer wording flips the BM25 gold-top probability from 0 to 1"
+  ],
+  "confidence": 65,
+  "reviewer_notes": "hard_07 (c02) 'para göndermeyecekti' tek başına yalnızca niyet bildiriyor; parayı gönderip göndermediği belirsiz ve 'göndermedi' okumasıyla sorguya uyabiliyor. Düzeltme 'ama son anda gönderdi' ekleyerek çelişkiyi netleştiriyor; kritik sözcük değişmiyor.",
+  "reviewer_issues": [
+   "hard_negative_ambiguous_outcome",
+   "incomplete_future_in_past"
+  ],
+  "other_correct_candidates": [
+   "c02"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00817_91707ea3f5": {
+  "source_position": 1009,
+  "decision": "approve",
+  "notes_tr": "hard_01 (c06) 'içtiğinden ... dönmeyecekti' biraz zorlama ama minimal çift gereği kabul edilebilir. Judge'ın c11'i çelişkili saymasına katılmıyorum: 'içmeseydi dönmeyecekti' yan etki senaryosu olarak tutarlı ve geçerli bir negatif. hard_07 (c10) 'içse ... dönmez' genel koşul, geçmişteki olayı bildirmiyor.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 82,
+  "reviewer_notes": "hard_01 (c06) 'içtiğinden ... dönmeyecekti' biraz zorlama ama minimal çift gereği kabul edilebilir. Judge'ın c11'i çelişkili saymasına katılmıyorum: 'içmeseydi dönmeyecekti' yan etki senaryosu olarak tutarlı ve geçerli negatif.",
+  "reviewer_issues": [
+   "c06 'içtiğinden ... dönmeyecekti' slightly forced (minimal-pair artefact)"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00818_c1b9c9b0b8": {
+  "source_position": 1010,
+  "decision": "approve",
+  "notes_tr": "Gold c03 'sürerse' doğru. Çekince: minimal negatif hard_01 (c08) 'artış sürdüğünden ... çıkabileceğini' sonucu yine olasılık olarak verdiği için sorguya çok yakın. 'Koşul ↔ gerçekleşmiş neden' karşıtlığı tasarım gereği ama katı minimal çift olduğundan yerel düzeltme yok; Kuzey'in onayına bırakılmalı. c06 'akaryakıt vergilerindeki artış' da 'zam'a yakın ama farklı.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [
+   "c08 'sürdüğünden' keeps the modal outcome ('çıkabileceğini'), so it is close to a second correct answer; design-inherent, not locally fixable"
+  ],
+  "confidence": 70,
+  "reviewer_notes": "Gold c03 'sürerse' doğru. Minimal negatif c08 'sürdüğünden' tasarım gereği koşul ile gerçekleşmiş neden karşıtlığı yapıyor. c11 'sürseydi ... çıkacağını' dolaylı anlatımda kabul edilebilir.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00821_6801a52a33": {
+  "source_position": 1011,
+  "decision": "needs_fix",
+  "notes_tr": "hard_02 (c11) 'henüz inceleyecekti' doğal değil. 'tam inceleyecekti' (tam incelemek üzereydi) yapıldı; 'henüz başlamamıştı ↔ hâlâ sürüyordu' karşıtlığı korunuyor. c02 (şimdiki zaman) ve c08 (geçmişte alışkanlık) zaman/görünüş farkına dayanan ince ama geçerli negatifler.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c11",
+    "old": "henüz inceleyecekti",
+    "new": "tam inceleyecekti",
+    "critical_word_new": "",
+    "reason": "'henüz + -AcAktI' is unnatural; 'tam ... -AcAktI' (was just about to) is idiomatic, keeps the critical word, and keeps the not-yet-started vs still-ongoing contrast."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [
+   "'tam inceleyecekti' has a marginal 'would examine thoroughly' reading; it is still a negative either way"
+  ],
+  "confidence": 80,
+  "reviewer_notes": "hard_02 (c11) 'henüz inceleyecekti' doğal değil. 'tam inceleyecekti' (tam incelemek üzereydi) yapıldı; karşıtlık (henüz başlamamış ↔ hâlâ sürüyordu) korunuyor. Not: c02 (şimdiki zaman) ve c08 (alışkanlık) zaman/görünüş farkına dayanan ince negatifler.",
+  "reviewer_issues": [
+   "unnatural_negative"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00822_d4d1dd3f7d": {
+  "source_position": 1012,
+  "decision": "approve",
+  "notes_tr": "Gold c02 'kitaplıkta' (-ta), sorgudaki 'kütüphanesinde' (-de) ile aynı bulunma işlevinde; geçerli allomorf. hard_01 (c09) 'kitaplıktan alınıp dağıtıldı' yeri belirtmiyor, cevap sayılmaz.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 86,
+  "reviewer_notes": "Gold c02 'kitaplıkta' (-ta), sorgudaki 'kütüphanesinde' (-de) ile aynı bulunma işlevi; geçerli allomorf.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00824_8dd3976fcd": {
+  "source_position": 1013,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00827_f7824baca9": {
+  "source_position": 1014,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 90,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00830_806e3eae8f": {
+  "source_position": 1015,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 87,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00831_3ea79d4c23": {
+  "source_position": 1016,
+  "decision": "needs_fix",
+  "notes_tr": "Yargıcın hard_03 (c03) kararı yanlış: 'binmeseydim ... dönecektim' tura binildiğini ima ediyor, iyi bir olumsuz. hard_02 (c06) 'binmeyeceğim ... döneceğim' gelecek zaman, bağlamdaki 'O hafta deniz dalgalıydı' ile çelişiyor; aile 925'teki düzeltmeyle tutarlı olarak 'binmeyecektim ... dönecektim' yapıldı, gerçekleşmemiş plan olarak olumsuz kalıyor.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c06",
+    "old": "binmeyeceğim, İstanbul'a da öyle döneceğim",
+    "new": "binmeyecektim, İstanbul'a da öyle dönecektim",
+    "critical_word_new": "binmeyecektim",
+    "reason": "The future tense conflicts with the past context sentence ('O hafta deniz biraz dalgalıydı'). Future-in-past gives an unrealized plan that does not assert the event, and matches the fix in family 925."
+   }
+  ],
+  "agree": false,
+  "reviewer_decision": "approve",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "The reviewer noted the c06 tense/context clash as minor and approved, but fixed the same kind of clash in family 925. For consistency I apply the same future-in-past fix here.",
+  "missed_issues": [
+   "c06 future tense vs past context sentence (same issue that was fixed in 925)"
+  ],
+  "confidence": 60,
+  "reviewer_notes": "Yargıç hard_03 (c03) adayını doğru saymış ama yanılıyor: 'binmeseydim ... görmeden dönecektim' tura binildiğini ima ediyor, iyi bir olumsuz. Gold c11 biraz ağır ama doğru; hard_02 (c06) gelecek zaman ile geçmiş bağlam arasında hafif bir zaman uyumsuzluğu var.",
+  "reviewer_issues": [
+   "judge error: c03 counterfactual implies the tour WAS taken",
+   "minor: c06 future plan alongside past context sentence"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00834_9d13c6bb3d": {
+  "source_position": 1017,
+  "decision": "approve",
+  "notes_tr": "Küçük not: hard_02 (c09) 'kabul etmemelidir' denetim raporu bağlamında öneri olarak okunuyor ve sorgudan ayrılıyor; yine de resmî dilde kural cümlesine yakın.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 78,
+  "reviewer_notes": "Küçük not: hard_02 (c09) 'kabul etmemelidir' denetim raporu bağlamında bir öneri olarak okunuyor ve sorgudan ayrılıyor; yine de kural cümlesine yakın.",
+  "reviewer_issues": [
+   "borderline: c09 normative 'kabul etmemelidir' close to a rule statement"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00835_88886d29ee": {
+  "source_position": 1018,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00837_07eef859de": {
+  "source_position": 1019,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 90,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00839_79342b46a2": {
+  "source_position": 1020,
+  "decision": "approve",
+  "notes_tr": "hard_08 (c04) 'bahçelerinden birer metre taşan çitleri söktü' biraz zorlama ama dilbilgisel ve bahçe kaybı bildirmiyor; düzeltmek şart değil.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "hard_08 (c04) 'bahçelerinden birer metre taşan çitleri söktü' biraz zorlama ama dilbilgisel ve bahçe kaybı bildirmiyor; düzeltme şart değil.",
+  "reviewer_issues": [
+   "c04 slightly awkward phrasing"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00840_0ec4e5ae2b": {
+  "source_position": 1021,
+  "decision": "needs_fix",
+  "notes_tr": "hard_02 (c08) 'tartırmıştı' yanlış; 'tartmak' fiilinin ettirgeni 'tarttırmak', düzeltme 'tarttırmıştı'. Ayrıca hard_03 (c11) 'grup valizlerinden ayrı kalmıştı', aynı cümledeki 'eşyalarına ancak otele vardığında kavuşan' ile birleşince yolcunun kendi valizlerinin de grup valizleri arasında olduğunu ima ediyor, yani ikinci doğru sayılabilir. Bunu yerel bir düzeltmeyle temizleyemedim (ör. 'grubun ortak malzeme valizlerinden'), Kuzey karar vermeli. c01/c10 sorgudan yalnız tekil/çoğul farkıyla ayrılıyor; bu tasarım gereği.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c08",
+    "old": "tartırmıştı",
+    "new": "tarttırmıştı",
+    "critical_word_new": "",
+    "reason": "Misspelled causative: the causative of 'tartmak' is 'tarttırmak' (TDK), so 'tartırmıştı' is not a valid Turkish form. Critical word 'valizlerini' is unchanged. Verified: old occurs once in text and critical_sentence; lexical gates are unchanged."
+   }
+  ],
+  "agree": false,
+  "reviewer_decision": "approve",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "The reviewer approved but missed a real misspelling in c08: 'tartırmıştı' should be 'tarttırmıştı'. I also rate the c11 ambiguity ('grup valizleri' likely includes his own luggage, given the shared 'eşyalarına ancak otele vardığında kavuşan' clause) as a plausible second correct answer, not a minor caveat. I found no clean minimal edit for it, so it is flagged for the human.",
+  "missed_issues": [
+   "c08 misspelled causative 'tartırmıştı' (should be 'tarttırmıştı')",
+   "c11 'grup valizlerinden ayrı kalmıştı' plus 'eşyalarına ancak otele vardığında kavuşan' plausibly implies his own luggage was in the group luggage, so a possible second correct answer"
+  ],
+  "confidence": 70,
+  "reviewer_notes": "hard_01 (c01) ve hard_07 (c10) sorgudan yalnız tekil/çoğul farkıyla ayrılıyor (hedef özellik bu, tasarım gereği). hard_03 (c11) 'grup valizlerinden ayrı kalmıştı' yolcunun kendi valizlerinin de grup valizleri arasında olduğu çıkarımına açık; Kuzey bakmalı, ama metin bunu açıkça söylemiyor.",
+  "reviewer_issues": [
+   "c01/c10 differ from query only in number (by design)",
+   "c11 'grup valizleri' may be read as including his own luggage"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00842_fae5f155d0": {
+  "source_position": 1022,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00843_8f8b1263d5": {
+  "source_position": 1023,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 87,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00846_2c906a82ea": {
+  "source_position": 1024,
+  "decision": "approve",
+  "notes_tr": "hard_02 (c05) 'annem adına notere gidilip çıkarılan' faili belirtmiyor ve vekil eliyle yapıldığını ima ediyor; sorgudaki 'çıkaran annemdi' vurgusunu karşılamıyor, negatif olarak geçerli.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00849_7bb763a7d5": {
+  "source_position": 1025,
+  "decision": "needs_fix",
+  "notes_tr": "hard_03 (c03) 'kendimi bir arkadaşıma süslettim' sorgudaki 'süslendim' ile uyumlu: 'kuaförde süslendim' gibi, süslenmek başkasının elinden de olabilir. 'dolabımı' ile ettirgen korunuyor ve süslenen şey konuşan olmaktan çıkıyor. c01 'süsledim' nesnesiz ve biraz eksik duruyor ama strict çiftin doğası gereği kabul edilebilir.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c03",
+    "old": "kendimi",
+    "new": "dolabımı",
+    "critical_word_new": "",
+    "reason": "having a friend doll me up still satisfies 'süslendim' (süslenmek doesn't require doing it oneself, cf. 'kuaförde süslendim'); making the object my locker keeps CAUS (süslettim) and removes the self-adornment reading"
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 72,
+  "reviewer_notes": "hard_03 (c03) 'kendimi bir arkadaşıma süslettim' sorgudaki 'süslendim' ile uyumlu, çünkü 'kuaförde süslendim' gibi süslenmek başkasının yardımıyla da söylenir. 'kendimi' yerine 'dolabımı' yazarak ettirgen korunuyor ve süslenen şey konuşan olmaktan çıkıyor. c01 'süsledim' nesnesiz ve biraz eksik duruyor ama strict çiftin doğası gereği kabul edilebilir.",
+  "reviewer_issues": [
+   "hard_03 (c03) 'kendimi bir arkadaşıma süslettim' is compatible with 'süslendim' (got dolled up, regardless of who did it)",
+   "minor: c01 'süsledim' has a dropped object (inherent to the strict pair)"
+  ],
+  "other_correct_candidates": [
+   "c03"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00850_21caba81b6": {
+  "source_position": 1026,
+  "decision": "needs_fix",
+  "notes_tr": "hard_02 (c01) 'tarttırılmadan ... ek desi ücreti yansıttı' gold ile aynı olguları veriyor (judge da aynı anlama geldiğini yazmış). Düzeltme 'tarttırılmasına rağmen' oluyor: koliler tartılmış ama ücret yine yansımış. Reviewer'ın 'kargo aracına yüklenmedi' önerisi örtüşme kapısını bozuyordu (gold kadar örtüşen hard sayısı 4'ten 3'e iniyor, alt sınır 4). hard_07 (c11)'de fail kurum olduğu için ettirgen ekinin yokluğu anlamı değiştirmiyor; 'teslimden sonra şubede tartılmadığından' ile neden farklılaşıyor.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c01",
+    "old": "tarttırılmadan kargo",
+    "new": "tarttırılmasına rağmen kargo",
+    "critical_word_new": "tarttırılmasına",
+    "reason": "'X tarttırılmadan ... ek desi ücreti yansıttı' gives the same facts as the gold (no weighing, extra charge). 'tarttırılmasına rağmen' says the boxes were weighed, which contradicts the query. It keeps the same lemma with a wrong inflection and keeps every query-overlap token, so the strict_minimal gate still passes (4 hards at or above gold)."
+   },
+   {
+    "scope": "candidate",
+    "candidate_id": "c11",
+    "old": "teslimden önce depo yönetimince tartılmadığından",
+    "new": "teslimden sonra şubede tartılmadığından",
+    "critical_word_new": "",
+    "reason": "With an institutional agent, 'not weighed by the warehouse management' equals 'management did not have them weighed', so c11 answers the query. Moving the missed weighing to the branch after delivery gives a different cause and keeps the PASS.NEG-without-CAUS chain."
+   }
+  ],
+  "agree": false,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "The c01 issue and the c11 edit are endorsed. The reviewer's c01 edit (replacing the main clause with 'kargo aracına yüklenmedi') removes c01's query overlap: hards at or above gold fall from 4 to 3, below the strict_minimal minimum of 4, so the family would fail the pipeline's lexical gate. I replaced it with 'tarttırılmasına rağmen', which contradicts the query and keeps the overlap (gate re-checked: 4, gap 0.029).",
+  "missed_issues": [
+   "reviewer's c01 edit drops hards_at_or_above_gold from 4 to 3, failing the strict_minimal lexical gate (min 4)"
+  ],
+  "confidence": 70,
+  "reviewer_notes": "hard_02 (c01) 'tarttırılmadan ... ek desi ücreti yansıttı' cümlesi 'tartılmaksızın' okumasıyla gold ile aynı olguları veriyor. hard_07 (c11)'de 'depo yönetimince tartılmadığından' cümlesinde, fail kurum olduğu için ettirgen ekinin yokluğu anlamı değiştirmiyor; ağırlık/desi farkı da çok ince. Düzeltmeler: c01 'tarttırılmadan kargo aracına yüklenmedi' (yani tartıldı), c11 'teslimden sonra şubede tartılmadığından' (farklı neden).",
+  "reviewer_issues": [
+   "hard_negative_possibly_relevant",
+   "madan_without_reading_equivalent",
+   "caus_contrast_vacuous_with_institutional_agent"
+  ],
+  "other_correct_candidates": [
+   "c01",
+   "c11"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00853_0cce6d2676": {
+  "source_position": 1027,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00854_3e7b0f14a6": {
+  "source_position": 1028,
+  "decision": "approve",
+  "notes_tr": "Gold c09 ve minimal negatif c01 ('vereceğini') yalnız kritik sözcükte ayrışıyor.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "Gold c09 ve minimal negatif c01 ('vereceğini') yalnız kritik sözcükte ayrışıyor.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00858_15ce0f82a5": {
+  "source_position": 1029,
+  "decision": "needs_fix",
+  "notes_tr": "hard_08 (c09) 'yalnızca asgari tutarı ödediği için değil, gelir belgesini yenilemediği için' Türkçede en doğal okumayla 'yalnız bu yüzden değil, ayrıca şu yüzden' anlamına geliyor; bu okumada sorgudaki neden de geçerli kalıyor. 'yalnızca' yerine 'iki ay üst üste' konunca anlam açıkça 'bu yüzden değil, şu yüzden' oluyor. Not: gold c10 (-mAsI+ydı) NMLZ.CASE.CNTR'yi gevşek gerçekliyor ama tanım belirsiz olduğu için hata sayılmadı.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c09",
+    "old": "yalnızca asgari tutarı ödediği için değil",
+    "new": "iki ay üst üste asgari tutarı ödediği için değil",
+    "critical_word_new": "",
+    "reason": "'yalnızca X için değil, Y için' naturally reads as 'not only X but also Y', which keeps the query's cause true. Without 'yalnızca' only the corrective 'not X but Y' reading is left. The negation-scope trap stays, and overlap with the query goes up."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 79,
+  "reviewer_notes": "hard_08 (c09) 'yalnızca asgari tutarı ödediği için değil, gelir belgesini yenilemediği için' Türkçede en doğal okumayla 'yalnız bu yüzden değil, ayrıca şu yüzden' demek; o zaman sorgudaki neden de geçerli olur. 'yalnızca' yerine 'iki ay üst üste' konunca anlam açıkça 'bu yüzden değil, şu yüzden' oluyor ve sorguyla örtüşme de artıyor. Not: gold c10 (-mAsI+ydı) NMLZ.CASE.CNTR'yi gevşek gerçekliyor, hâl eki yok; tanım belirsiz olduğu için hata saymadım.",
+  "reviewer_issues": [
+   "'yalnızca X değil, Y' reads as 'not only X but Y'",
+   "target feature NMLZ.CASE.CNTR loosely realised"
+  ],
+  "other_correct_candidates": [
+   "c09"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00859_bf32bfc614": {
+  "source_position": 1030,
+  "decision": "approve",
+  "notes_tr": "Not: hard_03 (c10) 'açıkladığında ... imzalamıştı' imzanın açıklamadan önce bittiğini söylüyor. Fark ince ama PLUPRF/PST karşıtlığı tasarım gereği negatif; Kuzey teyit etsin.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 78,
+  "reviewer_notes": "Not: hard_03 (c10) 'açıkladığında ... imzalamıştı' imzanın açıklamadan önce bittiğini söylüyor; fark ince ama sorgu zamanlamayı vurguladığı için negatif sayılabilir, Kuzey teyit etsin.",
+  "reviewer_issues": [
+   "c10 pluperfect difference (signed before vs upon announcement) is subtle"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00860_782db3f687": {
+  "source_position": 1031,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 90,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00863_073e0ca082": {
+  "source_position": 1032,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 87,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00864_125e558fc3": {
+  "source_position": 1033,
+  "decision": "needs_fix",
+  "notes_tr": "hard_03 (c01) 'doldurmuş olmalı' çıkarım bildiriyor ama 'büyük ihtimalle doldurmuştu' diye okunup sorguyu karşılıyor sayılabilir (bir judge da öyle saydı). 'ama bu kesin değil' eklenerek belirsizlik açık hâle getirildi. Kritik kelime ve minimal çift (c02/c10) değişmiyor.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c01",
+    "old": "doldurmuş olmalı;",
+    "new": "doldurmuş olmalı, ama bu kesin değil;",
+    "critical_word_new": "",
+    "reason": "Makes the epistemic (uncertain) reading explicit so c01 no longer passes as a definite 'had filled' answer, which one judge accepted it as."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 66,
+  "reviewer_notes": "hard_03 (c01) 'doldurmuş olmalı' çıkarım bildiriyor ama 'büyük ihtimalle doldurmuştu' diye okunup sorguyu karşılıyor sayılabilir (bir judge da öyle saydı). 'ama bu kesin değil' eklenerek belirsizlik açık hâle getirildi; kritik kelime ve minimal çift (c02/c10) değişmiyor.",
+  "reviewer_issues": [
+   "c01 'doldurmuş olmalı' (inference) can be read as answering the definite query"
+  ],
+  "other_correct_candidates": [
+   "c01"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00866_eed470557c": {
+  "source_position": 1034,
+  "decision": "needs_fix",
+  "notes_tr": "Sorgudaki 'Ateşinin' hem ateş-in-in (2. tekil) hem ateş-i-nin (3. tekil) okunabiliyor ve bağlamsız sorguda 3. tekil okuma daha olası. Bu okumada minimal negatif hard_01 (c03) 'ateşi düştükten sonra' doğru cevap oluyor (semantik yargıç da c03 ve c07'yi işaretlemiş). Sorguya 'Senin' eklemek 2. tekil okumayı zorunlu kılıyor; gold ve negatiflere dokunulmuyor.",
+  "edits": [
+   {
+    "scope": "query",
+    "candidate_id": "",
+    "old": "Ateşinin",
+    "new": "Senin ateşinin",
+    "critical_word_new": "",
+    "reason": "'Ateşinin' is ambiguous between POSS.2SG+GEN and POSS.3SG+GEN. 'Senin' forces the 2SG reading, so c03 'ateşi' (3SG) is no longer a valid answer. No candidate contains 'senin', so overlap gating is unaffected; critical_word_query 'ateşinin' is still present."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "Sorgudaki 'Ateşinin' hem ateş-in-in (2. tekil) hem ateş-i-nin (3. tekil) okunabiliyor; bağlamsız sorguda 3. tekil okuma daha olası. Bu okumada minimal negatif hard_01 (c03) 'ateşi düştükten sonra' doğru cevap oluyor (semantik yargıç da c03 ve c07'yi işaretlemiş). Sorguya 'Senin' eklemek 2. tekil okumayı zorunlu kılıyor; gold ve negatiflere dokunulmuyor.",
+  "reviewer_issues": [
+   "query_suffix_ambiguity_2sg_3sg",
+   "second_plausible_answer_c03"
+  ],
+  "other_correct_candidates": [
+   "c03"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": false
+ },
+ "family_raw_00867_d3c190baa1": {
+  "source_position": 1035,
+  "decision": "needs_fix",
+  "notes_tr": "hard_02 (c10) 'sezonun ilk yolculuğunda Kars'ta iki saat bekletildi': Kars hattın uç noktası olduğu için 'Kars'tan iki saat geç kalktı' diye okunabiliyor, yani ikinci doğru aday. 'yolcular trenden indirilmeden' eki bekletmenin varışta olduğunu gösteriyor, LOC 'Kars'ta' korunuyor. Kalkış öncesi bekleme okuması tamamen kapanmıyor; Kuzey isterse 'perona girmeden önce' gibi daha kesin bir ifade seçebilir.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c10",
+    "old": "Kars'ta iki saat bekletildi",
+    "new": "Kars'ta yolcular trenden indirilmeden iki saat bekletildi",
+    "critical_word_new": "",
+    "reason": "Kars is the terminus, so 'Kars'ta iki saat bekletildi' reads as a two-hour delayed departure from Kars, which answers the query. 'indirilmeden' places the hold at arrival and keeps LOC 'Kars'ta'."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 63,
+  "reviewer_notes": "hard_02 (c10) 'sezonun ilk yolculuğunda Kars'ta iki saat bekletildi': Kars hattın uç noktası olduğu için bu cümle 'Kars'tan iki saat geç kalktı' diye okunabiliyor, yani ikinci doğru aday. Düzeltmedeki 'yolcular trenden indirilmeden' eklemesi bekletmenin Kars'a varışta olduğunu netleştiriyor, LOC 'Kars'ta' korunuyor.",
+  "reviewer_issues": [
+   "c10 'Kars'ta iki saat bekletildi' can be read as a 2-hour delayed departure from Kars (Kars is a terminus)"
+  ],
+  "other_correct_candidates": [
+   "c10"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00869_7ff0435ff5": {
+  "source_position": 1036,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 92,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00872_44c30a718e": {
+  "source_position": 1037,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 90,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00875_2d82df23be": {
+  "source_position": 1038,
+  "decision": "reject",
+  "notes_tr": "hard_01 (c09) 'velilerimize', okulun resmî dilinde ('Sayın velilerimiz') öğrencilerin velileri demek, yani gold ile aynı kişiler; ikinci doğru cevap oluyor. Tek sözcüklü alternatifler de ya eşanlamlı (velisine, velilere, velilerinize) ya dilbilgisi dışı (velilerinden/velilerinde teslim edildi), bu yüzden minimal negatif yeniden üretilmeli. Ayrıca hard_03 (c10) 'Karne ... öğrencinin kendisine değil velisine' genel/dağıtımsal okunup sorgudaki 'her öğrencinin velisine' ile örtüşüyor. hard_05 (c02) 'teslim edilecek' de ortak bağlam cümlesindeki 'teslim tutanakları ... arşive kaldırılmıştır' ile çelişiyor.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "reject",
+  "verifier_decision": "reject",
+  "disagreement_reason": "",
+  "missed_issues": [
+   "hard_05 (c02) future 'teslim edilecek' contradicts the shared context sentence stating delivery records were already signed and archived (context coherence)"
+  ],
+  "confidence": 72,
+  "reviewer_notes": "hard_01 (c09) 'velilerimize' okulun resmî dilinde 'velilerimiz' (öğrencilerimizin velileri) anlamına geliyor, yani gold ile aynı kişileri gösteriyor; ikinci doğru cevap oluyor. Katı minimal çift korunarak tek sözcükle düzeltilemiyor, minimal negatif yeniden üretilmeli. Ayrıca sorgu 'her öğrencinin velisine' (tekil dağıtımsal) dediği için hard_03 (c10) 'öğrencinin kendisine değil velisine' de genel/dağıtımsal okunup doğru sayılabilir.",
+  "reviewer_issues": [
+   "minimal_negative_semantically_equivalent",
+   "institutional_1PL_possessor",
+   "singular_distributive_ambiguity"
+  ],
+  "other_correct_candidates": [
+   "c09"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": false
+ },
+ "family_raw_00877_3ae7dc008c": {
+  "source_position": 1039,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 90,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00878_57392810e0": {
+  "source_position": 1040,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 88,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00879_715d2a8129": {
+  "source_position": 1041,
+  "decision": "approve",
+  "notes_tr": "Gold, 'Öğretmen'e' yerine 'Hoca'ya' diyor: bu geçerli bir allomorf ve eşanlamlı değişimi ('okuldaki' imam okumasını dışlıyor). hard_03 (c01) 'Kemal'in hocasına' başka bir kişiyi gösteriyor.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 82,
+  "reviewer_notes": "Gold, Öğretmen'e yerine Hoca'ya diyor: bu geçerli bir allomorf ve eşanlamlı değişimi. hard_03 (c01) 'Kemal'in hocasına' doğal ve başka bir kişiyi gösteriyor.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00882_48c75a37d5": {
+  "source_position": 1042,
+  "decision": "needs_fix",
+  "notes_tr": "hard_06 (c08) 'sel bölgesi için satın alınan jeneratörlerle ilgili tartışmaların günlerdir sürdüğü' cümlesi, tartışılan jeneratörlerin sel bölgesi için alındığını önvarsayıyor ve sorguyu kısmen karşılıyor; 'satın alınması planlanan' bu önvarsayımı kaldırıyor. hard_01 (c09) çıplak 'jeneratör' ile kurulan belirli/belirsiz nesne karşıtlığı ince ama doğru; Kuzey teyit etsin.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c08",
+    "old": "için satın alınan jeneratörlerle",
+    "new": "için satın alınması planlanan jeneratörlerle",
+    "critical_word_new": "",
+    "reason": "As written, c08 presupposes that the debated generators were bought for the flood zone, which overlaps the query's core claim. Making the purchase only planned keeps the lexical trap without answering the query."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 68,
+  "reviewer_notes": "hard_06 (c08) 'sel bölgesi için satın alınan jeneratörlerle ilgili tartışmaların günlerdir sürdüğü', tartışılan jeneratörlerin sel bölgesi için alındığını önvarsayıyor ve sorguyu kısmen karşılıyor; 'satın alınması planlanan' satın alma önvarsayımını kaldırıyor. hard_01 (c09) çıplak 'jeneratör' ile kurulan belirli/belirsiz nesne karşıtlığı ince ama doğru; Kuzey teyit etsin.",
+  "reviewer_issues": [
+   "c08_presupposes_purchase_of_debated_generators",
+   "c09_definiteness_contrast_subtle"
+  ],
+  "other_correct_candidates": [
+   "c08"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00883_9816717940": {
+  "source_position": 1043,
+  "decision": "approve",
+  "notes_tr": "Judge'ın c02-c05 için verdiği 'unnatural' işareti, bu adayların sorguyla çelişmesinden geliyor (amaçlanan durum); hepsi doğal Türkçe. Easy adaylar c01/c11 bağlam cümlesiyle ('nemlendirici... acısı') biraz uyumsuz ama zararsız. hard_02 (c08) geçen yazki unutmayı ima ediyor ama karşı-olgusal iddiayı kurmuyor; negatif olarak geçerli.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "Judge'ın c02-c05 için verdiği 'unnatural' işareti, bu adayların sorguyla çelişmesinden geliyor (amaçlanan durum); hepsi doğal Türkçe. Easy adaylar c01/c11 bağlam cümlesiyle ('nemlendirici... acısı') biraz uyumsuz ama zararsız.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00886_0440a2df09": {
+  "source_position": 1044,
+  "decision": "needs_fix",
+  "notes_tr": "hard_03 (c08) 'esnaf vadesi geçen kredilerini kendisi yapılandırabilir hâle geldi' hem doğal değil hem de sorguyu içeriyor: esnaf kredisini yapılandırabiliyorsa yapılandırma mümkün olmuş demektir. Düzeltme özneyi 'esnaf değil, büyük şirketler' yapıyor, etken 'yapılandırabilir' korunuyor. Katı minimal çift c05/c06 (-Abil-Ir ↔ -mIş) doğru; c06 ve c03 fiilen yapılandırmayı bildiriyor (olanak ↔ gerçekleşme), bu tasarlanmış karşıtlık kabul edilebilir.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c08",
+    "old": "esnaf vadesi geçen kredilerini kendisi yapılandırabilir",
+    "new": "esnaf değil, büyük şirketler vadesi geçen kredilerini yapılandırabilir",
+    "critical_word_new": "",
+    "reason": "Switching between active and passive -Abil does not change the truth value here: if the tradesmen can restructure their loans, restructuring became possible, so c08 entailed the query. Making the beneficiary big companies, with 'esnaf değil', makes c08 clearly non-relevant. The active critical word yapılandırabilir stays, the overlap with the query is unchanged (5 = 5), and the stray 'kendisi' is removed."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [
+   "c06/c03 assert realized restructuring, which logically implies possibility; accepted as the designed possibility-vs-realization contrast"
+  ],
+  "confidence": 70,
+  "reviewer_notes": "hard_03 (c08) 'esnaf vadesi geçen kredilerini kendisi yapılandırabilir hâle geldi' hem doğal değil hem de sorguyu içeriyor: esnaf kredisini yapılandırabiliyorsa yapılandırma mümkün olmuş demektir (haberlerdeki 'esnaf kredilerini yapılandırabilecek' kalıbı). Düzeltme öznesi 'esnaf değil, büyük şirketler' olacak şekilde değiştiriyor; etken çatılı 'yapılandırabilir' korunuyor. Katı minimal çift c05/c06 (-Abil-Ir ↔ -mIş) doğru.",
+  "reviewer_issues": [
+   "active_passive_negative_entails_query",
+   "negative_unnatural"
+  ],
+  "other_correct_candidates": [
+   "c08"
+  ],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00888_f539d2e9ce": {
+  "source_position": 1045,
+  "decision": "approve",
+  "notes_tr": "hard_01 (c02) 'artırdı' aynı olayı doğrudan bildiriyor; tek fark kanıtsallık olduğu için hakem c02'yi de doğru saydı. Bu PRF.EVID özelliğinin genel sorunu, family'ye özgü değil ve yerel bir düzeltmesi yok. Kuzey kanıtsallık farkını yeterli sayıyorsa onaylanabilir.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 60,
+  "reviewer_notes": "hard_01 (c02) 'artırdı' aynı olayı doğrudan bildiriyor; yalnız kanıtsallık farklı olduğu için hakem c02'yi de doğru saydı. Bu PRF.EVID özelliğinin genel sorunu, family'ye özgü değil: yerel düzeltmesi yok. Kuzey kanıtsallık farkını yeterli sayıyorsa onaylanabilir.",
+  "reviewer_issues": [
+   "borderline: evidential-only contrast (c02 'artırdı' asserts the same event directly)"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00890_93b16d5209": {
+  "source_position": 1046,
+  "decision": "approve",
+  "notes_tr": "",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00893_31f63d2685": {
+  "source_position": 1047,
+  "decision": "approve",
+  "notes_tr": "Kesinlik/tahmin karşıtlığı tasarım gereği ince: hard_01 (c08) 'işleniyor' kesin bilgi, hard_03 (c09) 'işleniyormuş' aktarım. Gold (c05) 'işleniyordur' doğru. hard_05 (c06)'da yalnız yan cümledeki toplantının katılımcısı değişiyor (zümre başkanları), ana tahmin aynı; insan kontrolünde kısmi alakalı sayılabilir.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [
+   "c06 (hard_05): only the subordinate-clause participant changes; the main estimate is identical (caveat, not an edit)"
+  ],
+  "confidence": 70,
+  "reviewer_notes": "Kesinlik/tahmin karşıtlığı (hard_01 c08 'işleniyor', hard_03 c09 'işleniyormuş') tasarım gereği ince; gold (c05 'işleniyordur') doğru.",
+  "reviewer_issues": [
+   "subtle_epistemic_contrast"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00894_3a94b13f66": {
+  "source_position": 1048,
+  "decision": "needs_fix",
+  "notes_tr": "hard_05 (c11) 'pansiyonun ayarladığı şoför karşılamayacaktı, o yüzden hiç gelmedi' mantıkça tuhaf: şoför ayarlandıysa neden karşılamayacaktı? 'transferi önceden iptal ettiğimiz için' eklenince cümle tutarlı hale geliyor. Sorgudaki 'geçerli plan gerçekleşmedi' anlamından farkı da korunuyor.",
+  "edits": [
+   {
+    "scope": "candidate",
+    "candidate_id": "c11",
+    "old": "karşılamayacaktı, o yüzden hiç gelmedi.",
+    "new": "karşılamayacaktı; transferi önceden iptal ettiğimiz için hiç gelmedi.",
+    "critical_word_new": "",
+    "reason": "Original is incoherent: if the pension arranged the driver, why was he not going to meet us, and why the complaint-like 'hiç gelmedi'? The cancellation gives a coherent reason. The negated FUT.PST critical word and the 'hiç gelmedi' overlap stay, and it still clearly contradicts the query's plan that was in force but went unrealized."
+   }
+  ],
+  "agree": true,
+  "reviewer_decision": "needs_fix",
+  "verifier_decision": "needs_fix",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 72,
+  "reviewer_notes": "hard_05 (c11) 'pansiyonun ayarladığı şoför karşılamayacaktı, o yüzden hiç gelmedi' mantıkça tuhaf: şoför ayarlandıysa neden karşılamayacaktı? Gerekçe olarak 'transferi önceden iptal ettiğimiz için' eklenince cümle tutarlı hale geliyor ve sorgudan (gerçekleşmemiş plan) farkı korunuyor.",
+  "reviewer_issues": [
+   "incoherent negative: arranged driver 'was not going to' meet us"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00896_c9310bfc54": {
+  "source_position": 1049,
+  "decision": "approve",
+  "notes_tr": "Gold c04 ve minimal negatif c05 ('kesin oldu') yalnız kritik sözcükte ayrışıyor; 'kesinleşti' daha doğal olurdu ama minimal çift için kabul edilebilir.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 87,
+  "reviewer_notes": "Gold c04 ve minimal negatif c05 ('kesin oldu') yalnız kritik sözcükte ayrışıyor; 'kesinleşti' daha doğal olurdu ama minimal çift için kabul edilebilir.",
+  "reviewer_issues": [],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ },
+ "family_raw_00898_8a74bfb12d": {
+  "source_position": 1050,
+  "decision": "approve",
+  "notes_tr": "Küçük not: easy_01 (c04) 'Aynı doktor' ile başlıyor ama pasajda öncülü yok. Easy negatif olduğu için etkisi yok; istenirse 'Doktorum' yapılabilir.",
+  "edits": [],
+  "agree": true,
+  "reviewer_decision": "approve",
+  "verifier_decision": "approve",
+  "disagreement_reason": "",
+  "missed_issues": [],
+  "confidence": 85,
+  "reviewer_notes": "Küçük not: easy_01 (c04) 'Aynı doktor' ile başlıyor, pasajda öncülü yok; easy negatif olduğu için etkisi yok, istenirse 'Doktorum' yapılabilir.",
+  "reviewer_issues": [
+   "c04 easy negative opens with dangling 'Aynı doktor'"
+  ],
+  "other_correct_candidates": [],
+  "gold_ok": true,
+  "target_contrast_ok": true
+ }
+}
