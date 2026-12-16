@@ -1,0 +1,37 @@
+{
+  "manifest_version": 1,
+  "run_id": "train1250",
+  "producer": "murat",
+  "from": 4501,
+  "to": 4520,
+  "family_count": 20,
+  "shard_file": "murat_4501_4520.jsonl",
+  "slot_ids": [
+    "train_004501",
+    "train_004502",
+    "train_004503",
+    "train_004504",
+    "train_004505",
+    "train_004506",
+    "train_004507",
+    "train_004508",
+    "train_004509",
+    "train_004510",
+    "train_004511",
+    "train_004512",
+    "train_004513",
+    "train_004514",
+    "train_004515",
+    "train_004516",
+    "train_004517",
+    "train_004518",
+    "train_004519",
+    "train_004520"
+  ],
+  "shard_sha256": "babd0f585a9afb162ef91090558f9b051b7186a1e21cb73c9046e7e5b64f7168",
+  "run_contract": {
+    "contract_sha256": "20b4c81826831fd1a0c5a4e1ac675ed5f4063b1b2ab68225e21a8f9b3c5b3854",
+    "config": "train-v26-drift-aware-review"
+  },
+  "run_contract_sha256": "28bb40e911a0f5dd812cf0c9834b621aadcb455d526882ca38527d57d4feab81"
+}
