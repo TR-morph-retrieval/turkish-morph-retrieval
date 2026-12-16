@@ -1,0 +1,909 @@
+{
+  "reviewer": "burak",
+  "source_sha256": "a68226df35d75eca1e8f4fb6cc02945751d17714e10242e9112088089213ba7e",
+  "review_kind": "labelled_curation",
+  "reviews": [
+    {
+      "family_id": "family_raw_00900_a864ada849",
+      "source_position": 1051,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00901_dc7385989a",
+      "source_position": 1052,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00904_6019d384c9",
+      "source_position": 1053,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00905_ce36378cdd",
+      "source_position": 1054,
+      "decision": "approve",
+      "notes": "ALLO: query hedef eki taşımıyor ('şurubun'); allomorf eşleşmesi dolaylı ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00907_d37b1be9df",
+      "source_position": 1055,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00910_60ad36cf84",
+      "source_position": 1056,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00912_a3930933ac",
+      "source_position": 1057,
+      "decision": "approve",
+      "notes": "hard_03 'kurul adına muhtarlıkça' ve hard_07 'muhtar da' gold'a yakın ama farklı fail/yer; negatif kabul."
+    },
+    {
+      "family_id": "family_raw_00914_3e5a648955",
+      "source_position": 1058,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00915_5eac496756",
+      "source_position": 1059,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00917_5a05b7f841",
+      "source_position": 1060,
+      "decision": "needs_fix",
+      "notes": "hard_01 'yatırıldığından' yatırma ve limit açılmasının ikisini de gerçekleşmiş anlatıyor; sorguyu karşılıyordu. 'yatırılacağından' yapıldı (edit_script minimal_negative_form da güncellendi)."
+    },
+    {
+      "family_id": "family_raw_00919_7107a25233",
+      "source_position": 1061,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00921_2ea1ca0bd7",
+      "source_position": 1062,
+      "decision": "approve",
+      "notes": "Gold 'içilebilirliğinin artık sağlandığı' bürokratik ama dilbilgisel; morfoloji hakemi gold'u doğrulamamıştı, türetim farkı korunsun diye değiştirilmedi."
+    },
+    {
+      "family_id": "family_raw_00924_d1b0bb9d46",
+      "source_position": 1063,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00927_f481195c75",
+      "source_position": 1064,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00930_10d8044dd0",
+      "source_position": 1065,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00931_b7bce7cb7e",
+      "source_position": 1066,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00933_9e89ddfd0d",
+      "source_position": 1067,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00935_4522bb1ef7",
+      "source_position": 1068,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00937_1cdb67a365",
+      "source_position": 1069,
+      "decision": "approve",
+      "notes": "hard_01 'Bence…' kaynak farklı; query kaynağı açıkça verdiği için negatif."
+    },
+    {
+      "family_id": "family_raw_00938_abaaa8a62f",
+      "source_position": 1070,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00940_abe98c58c7",
+      "source_position": 1071,
+      "decision": "needs_fix",
+      "notes": "hard_07 'yansımasa, sebebi … dolması olurdu' sorgunun kuralını varsayımsal olarak veriyordu. 'olmazdı' ile sebep reddedildi."
+    },
+    {
+      "family_id": "family_raw_00943_3c2ff573b8",
+      "source_position": 1072,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00945_aefdff8bc9",
+      "source_position": 1073,
+      "decision": "approve",
+      "notes": "hard_02 olgu aynı, kaynak farklı; query kaynağı açıkça sorduğu için negatif."
+    },
+    {
+      "family_id": "family_raw_00946_e64d433466",
+      "source_position": 1074,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00950_92aef65fb2",
+      "source_position": 1075,
+      "decision": "needs_fix",
+      "notes": "Query 'Tutanakta, heyet … biliniyor' anlatım bozukluğu; 'Tutanağa göre heyet …' yapıldı. Kritik ifade korunuyor."
+    },
+    {
+      "family_id": "family_raw_00952_3fad07314c",
+      "source_position": 1076,
+      "decision": "approve",
+      "notes": "hard_01 'iten' karşılıklılık taşımıyor; hedef karşıtlık, negatif."
+    },
+    {
+      "family_id": "family_raw_00954_6c7edabd96",
+      "source_position": 1077,
+      "decision": "needs_fix",
+      "notes": "hard_07 'kaptanın haritasında işaretli olan plaj' işaretleyeni belirsiz bırakıp gold'a yaklaşıyordu. 'kaptanın haritasında rehberin işaretlediği plaj' ile işaretleyen ayrıştırıldı."
+    },
+    {
+      "family_id": "family_raw_00955_26e9b4fa9a",
+      "source_position": 1078,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00956_42987fb408",
+      "source_position": 1079,
+      "decision": "needs_fix",
+      "notes": "hard_01 'yatırımcılara' gold'dan yalnız sayıyla ayrılıyor, sorguyu karşılıyordu. 'yatırımcıdan' (ayrılma) yapıldı (edit_script güncellendi)."
+    },
+    {
+      "family_id": "family_raw_00958_682cb84441",
+      "source_position": 1080,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00960_562fbd15cb",
+      "source_position": 1081,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00963_6fb0470a6a",
+      "source_position": 1082,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00965_88ff9a383a",
+      "source_position": 1083,
+      "decision": "approve",
+      "notes": "hard_02 'boşaltılamadığını' query'ye yakın ama neden/yetersizlik ekliyor; zayıf risk."
+    },
+    {
+      "family_id": "family_raw_00968_09e9ec235a",
+      "source_position": 1084,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00970_d65da0c171",
+      "source_position": 1085,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00971_fc94634b1c",
+      "source_position": 1086,
+      "decision": "approve",
+      "notes": "hard_06 bağlamdaki gecikme bilgisiyle hafif çelişiyor; küçük."
+    },
+    {
+      "family_id": "family_raw_00972_3ce6fc1b3a",
+      "source_position": 1087,
+      "decision": "needs_fix",
+      "notes": "Gold ve h1/h6/h8 zorlama devrik cümlelerdi; kurallı söz dizimine çevrildi. Kelimeler ve kritik biçimler aynı."
+    },
+    {
+      "family_id": "family_raw_00973_2d624f2695",
+      "source_position": 1088,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00976_0b7076f177",
+      "source_position": 1089,
+      "decision": "approve",
+      "notes": "ALLO: query hedef eki taşımıyor ('Necati Bey'den')."
+    },
+    {
+      "family_id": "family_raw_00977_6dc42819e3",
+      "source_position": 1090,
+      "decision": "approve",
+      "notes": "hard_01 bilinçli MWE tuzağı."
+    },
+    {
+      "family_id": "family_raw_00981_12088a551f",
+      "source_position": 1091,
+      "decision": "needs_fix",
+      "notes": "hard_01 'hepimizi koltuklarına' konuşma dilinde 'kendi koltuklarımıza' diye okunuyordu. 'koltuğuna' ile başkasının koltuğu netleşti (edit_script güncellendi)."
+    },
+    {
+      "family_id": "family_raw_00982_610f07e0e7",
+      "source_position": 1092,
+      "decision": "approve",
+      "notes": "hard_01 ile hard_07 anlamca aynı (çeşitlilik düşük)."
+    },
+    {
+      "family_id": "family_raw_00985_0f9cb7d334",
+      "source_position": 1093,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00986_403e940680",
+      "source_position": 1094,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00987_649f77defc",
+      "source_position": 1095,
+      "decision": "approve",
+      "notes": "Gold tarihsel şimdiki zaman, query ve bağlam geçmiş; PRS.PROG hedefi gereği kabul edildi."
+    },
+    {
+      "family_id": "family_raw_00989_94267dc044",
+      "source_position": 1096,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00992_a87f0091f5",
+      "source_position": 1097,
+      "decision": "needs_fix",
+      "notes": "Query 'vadesi biten sizin tasarrufunuz' doğal değil; 'vadesi dolan tasarrufunuz' yapıldı (critical_word_query 'tasarrufunuz')."
+    },
+    {
+      "family_id": "family_raw_00994_b47e34b370",
+      "source_position": 1098,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00997_3fa9714372",
+      "source_position": 1099,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_00999_f752d71ffd",
+      "source_position": 1100,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01000_2064944b9b",
+      "source_position": 1101,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01002_dd428002bc",
+      "source_position": 1102,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01004_4b23db0056",
+      "source_position": 1103,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01006_36386c7c21",
+      "source_position": 1104,
+      "decision": "approve",
+      "notes": "hard_02 'vereceği gün' query'deki anla kısmen çakışıyor; zayıf risk."
+    },
+    {
+      "family_id": "family_raw_01010_3b8015d2cf",
+      "source_position": 1105,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01012_5c646ccab1",
+      "source_position": 1106,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01014_9e2c4f8a7a",
+      "source_position": 1107,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01015_08d25b4d43",
+      "source_position": 1108,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01017_75753d0a7b",
+      "source_position": 1109,
+      "decision": "approve",
+      "notes": "hard_03 dolaylı sonuç; zayıf risk."
+    },
+    {
+      "family_id": "family_raw_01018_efd50093d1",
+      "source_position": 1110,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01021_d5c9ba44f3",
+      "source_position": 1111,
+      "decision": "approve",
+      "notes": "hard_01 'eksikmiş' yalnız kanıtsallıkla ayrılıyor; tasarım gereği (COP.TAM). Kanıtsallık farkı tek başına negatif sayılmalı mı, koordinatörle ortak karar gerekli."
+    },
+    {
+      "family_id": "family_raw_01022_b254e89777",
+      "source_position": 1112,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01025_6f67e32511",
+      "source_position": 1113,
+      "decision": "approve",
+      "notes": "hard_04 başka bir uçuşu anlatıyor; 'de' önvarsayımı zayıf."
+    },
+    {
+      "family_id": "family_raw_01028_42d799998c",
+      "source_position": 1114,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01029_38fdfc0e11",
+      "source_position": 1115,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01031_0261655408",
+      "source_position": 1116,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01032_cb169177ca",
+      "source_position": 1117,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01036_3432a86c9a",
+      "source_position": 1118,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01038_9df9396719",
+      "source_position": 1119,
+      "decision": "approve",
+      "notes": "Gold 'karşılıklı mektup yazdırdığımı' paraphrase; hedef ek gold'da yok ama controlled_diverse için kabul edilebilir."
+    },
+    {
+      "family_id": "family_raw_01040_b391d069c5",
+      "source_position": 1120,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01041_2047139107",
+      "source_position": 1121,
+      "decision": "needs_fix",
+      "notes": "Query ve h5/h6'da dolaylı anlatımla 'odanızın' kişi karışıklığı vardı; doğrudan alıntıya çevrildi (critical_word_query 'odanız')."
+    },
+    {
+      "family_id": "family_raw_01043_d143adad50",
+      "source_position": 1122,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01044_f4dffc6130",
+      "source_position": 1123,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01046_7e6eb6cc8e",
+      "source_position": 1124,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01049_3d3b3c12ce",
+      "source_position": 1125,
+      "decision": "approve",
+      "notes": "hard_01 'ortak bir deneme düzenleyecek' ertelemeye yakın; zayıf risk."
+    },
+    {
+      "family_id": "family_raw_01050_ace99b09a5",
+      "source_position": 1126,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01052_8c1ef2f74b",
+      "source_position": 1127,
+      "decision": "needs_fix",
+      "notes": "Gold 'onun tarafından yazılmış' yapaydı; 'tek tek kendisi yazmış' yapıldı."
+    },
+    {
+      "family_id": "family_raw_01055_a62b6c8e58",
+      "source_position": 1128,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01057_c32274b0da",
+      "source_position": 1129,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01059_a0931e1e12",
+      "source_position": 1130,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01061_7abd0b7342",
+      "source_position": 1131,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01062_a529579684",
+      "source_position": 1132,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01064_af0e8f1140",
+      "source_position": 1133,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01067_469d71c388",
+      "source_position": 1134,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01068_a25588b3d3",
+      "source_position": 1135,
+      "decision": "approve",
+      "notes": "hard_02 olgu aynı, kaynak farklı; query kaynağı açıkça verdiği için negatif."
+    },
+    {
+      "family_id": "family_raw_01070_99b2d2b0cf",
+      "source_position": 1136,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01074_5f0e233fd1",
+      "source_position": 1137,
+      "decision": "needs_fix",
+      "notes": "hard_01 ve hard_03 'ben sunuyordum, fakat program değişince…' plan okumasıyla sorguyu karşılıyordu ve neredeyse aynı cümleydi. h1 'sundum', h3 'sunmuştum' yapıldı (edit_script güncellendi)."
+    },
+    {
+      "family_id": "family_raw_01075_3806b89ecb",
+      "source_position": 1138,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01076_2f1207c528",
+      "source_position": 1139,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01078_dcc4218c1d",
+      "source_position": 1140,
+      "decision": "needs_fix",
+      "notes": "hard_03 'ödeyemezse' sorgudaki 'ödememişse' koşuluyla pratikte aynıydı. 'ödeyebilirse' yapıldı."
+    },
+    {
+      "family_id": "family_raw_01081_299443f077",
+      "source_position": 1141,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01083_931260a31d",
+      "source_position": 1142,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01085_1d62d7c76e",
+      "source_position": 1143,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01086_5a2b4aa897",
+      "source_position": 1144,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01088_c000af4565",
+      "source_position": 1145,
+      "decision": "approve",
+      "notes": "hard_01 ve hard_05 kaynak/kullanım olarak yakın; zayıf risk."
+    },
+    {
+      "family_id": "family_raw_01091_0931695199",
+      "source_position": 1146,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01092_fc7188d938",
+      "source_position": 1147,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01094_1d419af472",
+      "source_position": 1148,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01096_57940e5b0f",
+      "source_position": 1149,
+      "decision": "needs_fix",
+      "notes": "hard_07 'paketlemezse takip numarası oluşmuyor' sorgunun kuralıyla aynıydı. 'paketleyince' yapıldı. Not: hard_02 'paketlemeyecekse' hâlâ yakın; tek sözcüklü değişiklik lexical kapıları bozduğu için dokunulmadı."
+    },
+    {
+      "family_id": "family_raw_01097_7acfa64d4b",
+      "source_position": 1150,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01100_d110e47227",
+      "source_position": 1151,
+      "decision": "approve",
+      "notes": "ALLO: query hedef eki taşımıyor ('kamp alanını terk ettik')."
+    },
+    {
+      "family_id": "family_raw_01102_1d5c0693d9",
+      "source_position": 1152,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01104_4541b8bad5",
+      "source_position": 1153,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01106_01b848b4fe",
+      "source_position": 1154,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01108_5f5cd85615",
+      "source_position": 1155,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01110_4efeec6fee",
+      "source_position": 1156,
+      "decision": "approve",
+      "notes": "Query/gold anlatımı mekanik ama doğru."
+    },
+    {
+      "family_id": "family_raw_01113_15f8fb66ec",
+      "source_position": 1157,
+      "decision": "approve",
+      "notes": "hard_07 'değiştirmediğim' yalnız kişiyle ayrılıyor; zayıf risk."
+    },
+    {
+      "family_id": "family_raw_01114_77c28a0c0f",
+      "source_position": 1158,
+      "decision": "approve",
+      "notes": "Gold 'ilacını' kimin ilacı belirsiz; bağlamda babanın ilacı okunuyor."
+    },
+    {
+      "family_id": "family_raw_01116_2fd47be87c",
+      "source_position": 1159,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01119_8e603faef1",
+      "source_position": 1160,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01122_52e54fd15b",
+      "source_position": 1161,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01124_1051e4bbaf",
+      "source_position": 1162,
+      "decision": "approve",
+      "notes": "hard_01 'geçer' yalnız kanıtsallıkla ayrılıyor; tasarım gereği (PRF.EVID). 1111 ile aynı ortak karar."
+    },
+    {
+      "family_id": "family_raw_01125_3d0554c1d6",
+      "source_position": 1163,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01126_a78cfd0cd0",
+      "source_position": 1164,
+      "decision": "approve",
+      "notes": "hard_08 tekil 'ilacı'; query çoğulluğu açıkça kurduğu için negatif."
+    },
+    {
+      "family_id": "family_raw_01129_4564d50e4e",
+      "source_position": 1165,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01132_be9822adce",
+      "source_position": 1166,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01134_ef304f9255",
+      "source_position": 1167,
+      "decision": "approve",
+      "notes": "ALLO: query hedef eki taşımıyor ('Kaş'ı geride bırakıp')."
+    },
+    {
+      "family_id": "family_raw_01136_9bdca562b1",
+      "source_position": 1168,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01137_53179c70f5",
+      "source_position": 1169,
+      "decision": "needs_fix",
+      "notes": "Gold kaynağı 'Emanet listesi', query 'Site defteri' diyordu. Gold 'Site defterinde' yapıldı."
+    },
+    {
+      "family_id": "family_raw_01138_a4289eef43",
+      "source_position": 1170,
+      "decision": "approve",
+      "notes": "hard_02 'arabamızla' yalnız kişiyle ayrılıyor; query sahipliği açıkça kurduğu için negatif."
+    },
+    {
+      "family_id": "family_raw_01140_bd3d64ad45",
+      "source_position": 1171,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01143_2bd37bba5f",
+      "source_position": 1172,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01144_e6531feb1d",
+      "source_position": 1173,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01146_3dbe1ab0b2",
+      "source_position": 1174,
+      "decision": "approve",
+      "notes": "hard_01 'depolarından ulaştırıldı' eksik yapı; strict çift olduğu için dokunulmadı."
+    },
+    {
+      "family_id": "family_raw_01149_799c18a52f",
+      "source_position": 1175,
+      "decision": "reject",
+      "notes": "Gold yanlış: query'de borcu Mert ile Can paylaşıp ödüyor, gold'da borcu anne paylaştırıp ödüyor. Hard'lar arasında da sorguyu karşılayan aday yok. Aynı slot ve hedef fenomenle (RECP.CAUS) yeniden üretilmeli."
+    },
+    {
+      "family_id": "family_raw_01151_9eccaed9a4",
+      "source_position": 1176,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01152_201e31488f",
+      "source_position": 1177,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01154_f4ab68594e",
+      "source_position": 1178,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01156_c863de7ab1",
+      "source_position": 1179,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01157_8abcc76743",
+      "source_position": 1180,
+      "decision": "approve",
+      "notes": "hard_03 'yenilemeliydim' de işlem yapılmamış; zayıf risk."
+    },
+    {
+      "family_id": "family_raw_01160_612fa22527",
+      "source_position": 1181,
+      "decision": "needs_fix",
+      "notes": "hard_03 'kapattıramamışsa' ve hard_02 'kapattırmazsa … açmayacak' sorgunun koşul ve sonucunu veriyordu. h3 'kapattırabilmişse', h2 'yeni sözleşmeyi yine de açacak' yapıldı."
+    },
+    {
+      "family_id": "family_raw_01161_6062b12150",
+      "source_position": 1182,
+      "decision": "needs_fix",
+      "notes": "hard_01 'gösterdiğinden baştan yazdığı' dilbilgisi dışıydı. 'gösterdiğinde' yapıldı (edit_script güncellendi). Gold'daki 'gösterdiğince' kitabi ama kabul edilebilir."
+    },
+    {
+      "family_id": "family_raw_01165_79dfc6159d",
+      "source_position": 1183,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01166_b3f491df4c",
+      "source_position": 1184,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01167_81e3f9ed19",
+      "source_position": 1185,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01170_9d614fd071",
+      "source_position": 1186,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01171_c1a5b83f19",
+      "source_position": 1187,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01174_a6e1d5ff00",
+      "source_position": 1188,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01177_4748a37f6a",
+      "source_position": 1189,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01179_84d6c223c4",
+      "source_position": 1190,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01182_0299b438ba",
+      "source_position": 1191,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01184_dc2b61344c",
+      "source_position": 1192,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01185_163658d0cb",
+      "source_position": 1193,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01187_b260e9d731",
+      "source_position": 1194,
+      "decision": "approve",
+      "notes": "hard_07 'silinebilirmiş' ve hard_03 'ödersek' gold'a yakın; zayıf risk."
+    },
+    {
+      "family_id": "family_raw_01188_39eac99883",
+      "source_position": 1195,
+      "decision": "approve",
+      "notes": "hard_01 'hasarlı koli' gold'dan yalnız belirlilikle ayrılıyor; tasarım gereği (ALLO.ACC minimal çift). Koordinatörle ortak karar gerekli."
+    },
+    {
+      "family_id": "family_raw_01192_d12d326681",
+      "source_position": 1196,
+      "decision": "approve",
+      "notes": "Gold 'hazır idi' diğer adaylardaki 'hazırdı'dan üslupça ayrılıyor; strict çift ve lexical kapılar nedeniyle dokunulmadı. hard_01 'hazır imiş' yalnız kanıtsallıkla ayrılıyor (1111 ile aynı karar)."
+    },
+    {
+      "family_id": "family_raw_01193_d294a0b486",
+      "source_position": 1197,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01196_7eb3585ea5",
+      "source_position": 1198,
+      "decision": "needs_fix",
+      "notes": "hard_07 'faizsiz değilse bile … kapatacak' sorgunun koşullu sonucunu içeriyordu. 'kapatmayacak' yapıldı."
+    },
+    {
+      "family_id": "family_raw_01197_28acf57f4e",
+      "source_position": 1199,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    },
+    {
+      "family_id": "family_raw_01199_66187ffd96",
+      "source_position": 1200,
+      "decision": "approve",
+      "notes": "Query, gold ve 11 aday okundu: gold sorguyu karşılıyor, başka doğru aday yok, hedef karşıtlık doğal Türkçeyle ölçülüyor."
+    }
+  ],
+  "assisted_by": "Claude Opus 5.5 ön incelemesi + bağımsız ikinci ajan kontrolü; kararlar ve düzeltmeler Claude tarafından önerildi, Burak onayladı.",
+  "fixed_data": "burak_v2.fixed.jsonl"
+}
