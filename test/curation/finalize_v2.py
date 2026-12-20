@@ -100,6 +100,7 @@ POST_JUDGE = {
            "hard_07": ("Mağazanın yardım sayfasında, satıcı siparişi paketlememişse takip numarası oluşmuyor diye bir kural bulunmadığı anlatılıyor.", "bulunmadığı")},
 }
 POST_JUDGE[1149]["hard_02"] = ("Mağazanın yardım sayfasında anlatıldığına göre, satıcı siparişi bugün değil yarın paketleyecekse takip numarası yine de oluşuyor.", "paketleyecekse")
+POST_JUDGE[1149]["hard_03"] = ("Mağazanın yardım sayfasına göre, satıcı siparişi depodaki ekibe paketletmemişse bile takip numarası otomatik oluşuyor.", "paketletmemişse")
 
 
 def load_lines(path):

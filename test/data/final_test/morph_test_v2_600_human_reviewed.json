@@ -353043,12 +353043,12 @@
         },
         {
           "candidate_slot": "hard_03",
-          "critical_sentence": "Mağazanın yardım sayfasında anlatıldığına göre, satıcı siparişi paketletmemişse takip numarası oluşmuyor.",
+          "critical_sentence": "Mağazanın yardım sayfasına göre, satıcı siparişi depodaki ekibe paketletmemişse bile takip numarası otomatik oluşuyor.",
           "critical_word": "paketletmemişse",
           "role": "hard_negative",
           "subtype": "related_feature_negative",
           "morph_relation": "feature_changed",
-          "text": "Mağazanın yardım sayfasında anlatıldığına göre, satıcı siparişi paketletmemişse takip numarası oluşmuyor.",
+          "text": "Mağazanın yardım sayfasına göre, satıcı siparişi depodaki ekibe paketletmemişse bile takip numarası otomatik oluşuyor.",
           "id": "family_raw_01096_57940e5b0f_c06",
           "relevance": 0
         },
@@ -353203,7 +353203,7 @@
           0.833333,
           1.0,
           1.0,
-          1.0,
+          0.833333,
           1.0,
           1.0,
           1.0,
