@@ -58,3 +58,8 @@ alanında kaynak dosyalar, reviewer/producer bilgileri ve SHA-256 değerleri bul
 - 300 Claude + 300 Codex
 - 600 positive + 4.800 hard negative + 1.200 easy negative
 - SHA-256: `53ef9cd3aec930c0d897210922be288e7b97270c9d2d346caee5eb51fd7d139e`
+## V2 uzantısı
+
+`morph_test_v2_600_human_reviewed.json` V1'e eklenen 600 aileyi içerir; V1 bu dosyaya dahil değildir.
+Dört inceleme tesliminden yeniden oluşturmak ve orijinal slot planına göre doğrulamak için
+repo kökünde `python3 -m test.curation.finalize_v2` çalıştırın. Otomatik hakem kararları yeniden alınmadı.

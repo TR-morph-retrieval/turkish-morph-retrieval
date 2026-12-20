@@ -16,6 +16,36 @@
       1038,
       1175
     ],
+    "additional_curated_positions": [
+      608,
+      617,
+      635,
+      638,
+      640,
+      646,
+      659,
+      663,
+      674,
+      684,
+      686,
+      696,
+      702,
+      709,
+      717,
+      719,
+      726,
+      734,
+      764,
+      794,
+      828,
+      835,
+      841,
+      864,
+      876,
+      968,
+      1038,
+      1175
+    ],
     "original_automatic_judge_results_not_rerun": true
   },
   "items": [
@@ -330,9 +360,9 @@
       },
       "lexical_audit": {
         "gold_word_overlap": 0.5,
-        "hard_word_overlap_median": 0.375,
-        "gold_hard_median_gap": 0.125,
-        "hards_at_or_above_gold": 3,
+        "hard_word_overlap_median": 0.4375,
+        "gold_hard_median_gap": 0.0625,
+        "hards_at_or_above_gold": 4,
         "hard_query_content_recalls": [
           0.8,
           0.6,
@@ -340,7 +370,7 @@
           0.6,
           0.4,
           0.6,
-          0.6,
+          0.8,
           0.6
         ],
         "tie_aware_gold_top_probability": {
@@ -952,8 +982,8 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.333333,
-        "hard_word_overlap_median": 0.333333,
+        "gold_word_overlap": 0.272727,
+        "hard_word_overlap_median": 0.272727,
         "gold_hard_median_gap": 0.0,
         "hards_at_or_above_gold": 7,
         "hard_query_content_recalls": [
@@ -971,9 +1001,9 @@
           "character_3gram": 0.0,
           "bm25": 0.0
         },
-        "query_gold_token_edits": 7,
-        "query_gold_token_sequence_ratio": 0.375,
-        "query_gold_word_jaccard": 0.230769,
+        "query_gold_token_edits": 9,
+        "query_gold_token_sequence_ratio": 0.315789,
+        "query_gold_word_jaccard": 0.2,
         "query_gold_lexical_band_ok": true,
         "content_preserving_hards": 6
       },
@@ -3394,7 +3424,7 @@
           0.916667,
           0.666667,
           1.0,
-          0.833333,
+          0.916667,
           0.75
         ],
         "tie_aware_gold_top_probability": {
@@ -4309,7 +4339,7 @@
       "query_sentence_count": 1,
       "passage_sentence_count": 3,
       "critical_sentence_position": 2,
-      "family_mode": "controlled_diverse",
+      "family_mode": "strict_minimal",
       "query_expression": "morph_explicit",
       "query_gold_lexical_band": "medium",
       "hard_profile": [
@@ -4354,7 +4384,7 @@
           "focus": "hedef biçim yanlış olay veya sözcüğe bağlı"
         }
       ],
-      "strict_minimal_pair": false,
+      "strict_minimal_pair": true,
       "generator_id": "generator_a",
       "semantic_frame_id": "frame_00615",
       "semantic_profile": {
@@ -4394,7 +4424,7 @@
       "critical_word_positive": "numarasını",
       "feature_delta": "onun ↔ benim/bizim",
       "edit_script": {
-        "applies": false,
+        "applies": true,
         "positive_form": "numarasını",
         "minimal_negative_form": "numaramı",
         "operation": "yalnız POSS.3SG biçimini değiştir",
@@ -4446,12 +4476,12 @@
         },
         {
           "candidate_slot": "hard_01",
-          "critical_sentence": "Arabulucuyla belediyede görüşmem bittikten sonra telefon numaramı rehberime kaydetmiş olduğumu hatırlıyorum.",
+          "critical_sentence": "Belediyede arabulucuyla görüştükten sonra numaramı telefon rehberime eklediğimi anımsıyorum.",
           "critical_word": "numaramı",
           "role": "hard_negative",
           "subtype": "minimal_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "O gün belediyeye öğleden sonra gittiğimi iyi hatırlıyorum. Arabulucuyla belediyede görüşmem bittikten sonra telefon numaramı rehberime kaydetmiş olduğumu hatırlıyorum. Danışma masasının önünde kısa bir süre sıra beklemiştim.",
+          "text": "O gün belediyeye öğleden sonra gittiğimi iyi hatırlıyorum. Belediyede arabulucuyla görüştükten sonra numaramı telefon rehberime eklediğimi anımsıyorum. Danışma masasının önünde kısa bir süre sıra beklemiştim.",
           "id": "family_raw_00615_52624a8a38_c04",
           "relevance": 0
         },
@@ -4468,12 +4498,12 @@
         },
         {
           "candidate_slot": "positive_01",
-          "critical_sentence": "Arabulucuyla belediyede görüşmem bittikten sonra onun telefon numarasını rehberime kaydetmiş olduğumu hatırlıyorum.",
+          "critical_sentence": "Belediyede arabulucuyla görüştükten sonra numarasını telefon rehberime eklediğimi anımsıyorum.",
           "critical_word": "numarasını",
           "role": "positive",
           "subtype": "equivalence_positive",
           "morph_relation": "target_preserved",
-          "text": "O gün belediyeye öğleden sonra gittiğimi iyi hatırlıyorum. Arabulucuyla belediyede görüşmem bittikten sonra onun telefon numarasını rehberime kaydetmiş olduğumu hatırlıyorum. Danışma masasının önünde kısa bir süre sıra beklemiştim.",
+          "text": "O gün belediyeye öğleden sonra gittiğimi iyi hatırlıyorum. Belediyede arabulucuyla görüştükten sonra numarasını telefon rehberime eklediğimi anımsıyorum. Danışma masasının önünde kısa bir süre sıra beklemiştim.",
           "id": "family_raw_00615_52624a8a38_c06",
           "relevance": 1
         },
@@ -4626,13 +4656,13 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.555556,
+        "gold_word_overlap": 0.444444,
         "hard_word_overlap_median": 0.555556,
-        "gold_hard_median_gap": 0.0,
-        "hards_at_or_above_gold": 4,
+        "gold_hard_median_gap": 0.111111,
+        "hards_at_or_above_gold": 7,
         "hard_query_content_recalls": [
           0.875,
-          1.0,
+          0.75,
           0.75,
           0.875,
           0.75,
@@ -4646,9 +4676,9 @@
           "bm25": 0.0
         },
         "query_gold_token_edits": 7,
-        "query_gold_token_sequence_ratio": 0.5,
-        "query_gold_word_jaccard": 0.333333,
-        "query_gold_lexical_band_ok": true,
+        "query_gold_token_sequence_ratio": 0.333333,
+        "query_gold_word_jaccard": 0.285714,
+        "query_gold_lexical_band_ok": false,
         "content_preserving_hards": 8
       },
       "provenance": {
@@ -9944,7 +9974,7 @@
       },
       "template_id": "personal_recollection",
       "critical_lemma": "onayla",
-      "critical_word_query": "onaylamadım",
+      "critical_word_query": "kabul etmedim",
       "critical_word_positive": "onaylamadım",
       "feature_delta": "kim, ne zaman ve gerçekleşip gerçekleşmediği",
       "edit_script": {
@@ -9959,7 +9989,7 @@
           "event"
         ]
       },
-      "query": "Dün satıcının kısmi iade talebini işlem kaydında ben onaylamadım.",
+      "query": "Satıcının dün kayda geçen kısmi iade isteğini ben kabul etmedim.",
       "context_sentences": [],
       "candidates": [
         {
@@ -10167,30 +10197,30 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.666667,
-        "hard_word_overlap_median": 0.666667,
+        "gold_word_overlap": 0.5,
+        "hard_word_overlap_median": 0.5,
         "gold_hard_median_gap": 0.0,
-        "hards_at_or_above_gold": 5,
+        "hards_at_or_above_gold": 6,
         "hard_query_content_recalls": [
-          0.6,
+          0.375,
+          0.25,
+          0.375,
+          0.375,
+          0.375,
           0.5,
-          0.6,
-          0.6,
-          0.6,
-          0.6,
-          0.6,
-          0.9
+          0.375,
+          0.5
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.0,
+          "word_overlap": 0.111111,
           "character_3gram": 0.0,
           "bm25": 0.0
         },
-        "query_gold_token_edits": 4,
-        "query_gold_token_sequence_ratio": 0.761905,
-        "query_gold_word_jaccard": 0.615385,
-        "query_gold_lexical_band_ok": true,
-        "content_preserving_hards": 7
+        "query_gold_token_edits": 8,
+        "query_gold_token_sequence_ratio": 0.421053,
+        "query_gold_word_jaccard": 0.357143,
+        "query_gold_lexical_band_ok": false,
+        "content_preserving_hards": 0
       },
       "provenance": {
         "generator_id": "generator_a",
@@ -11968,7 +11998,7 @@
         "gold_word_overlap": 0.636364,
         "hard_word_overlap_median": 0.636364,
         "gold_hard_median_gap": 0.0,
-        "hards_at_or_above_gold": 5,
+        "hards_at_or_above_gold": 6,
         "hard_query_content_recalls": [
           0.7,
           0.7,
@@ -11980,7 +12010,7 @@
           0.8
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.166667,
+          "word_overlap": 0.142857,
           "character_3gram": 0.0,
           "bm25": 0.0
         },
@@ -14405,9 +14435,9 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.8,
-        "hard_word_overlap_median": 0.8,
-        "gold_hard_median_gap": 0.0,
+        "gold_word_overlap": 0.636364,
+        "hard_word_overlap_median": 0.681818,
+        "gold_hard_median_gap": 0.045455,
         "hards_at_or_above_gold": 7,
         "hard_query_content_recalls": [
           0.777778,
@@ -14424,10 +14454,10 @@
           "character_3gram": 0.0,
           "bm25": 0.0
         },
-        "query_gold_token_edits": 8,
-        "query_gold_token_sequence_ratio": 0.5,
-        "query_gold_word_jaccard": 0.666667,
-        "query_gold_lexical_band_ok": true,
+        "query_gold_token_edits": 7,
+        "query_gold_token_sequence_ratio": 0.47619,
+        "query_gold_word_jaccard": 0.5,
+        "query_gold_lexical_band_ok": false,
         "content_preserving_hards": 8
       },
       "provenance": {
@@ -19962,12 +19992,12 @@
           1.0
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 1.0,
+          "word_overlap": 0.25,
           "character_3gram": 0.0,
           "bm25": 1.0
         },
-        "query_gold_token_edits": 13,
-        "query_gold_token_sequence_ratio": 0.5,
+        "query_gold_token_edits": 7,
+        "query_gold_token_sequence_ratio": 0.714286,
         "query_gold_word_jaccard": 0.555556,
         "query_gold_lexical_band_ok": true,
         "content_preserving_hards": 8
@@ -20963,12 +20993,12 @@
         },
         {
           "candidate_slot": "hard_01",
-          "critical_sentence": "Hekim, vizit sona ermeden hastane sistemine başka bir reçete kaydetti; daha önce belirlenen reçeteyi kaydetmedi.",
+          "critical_sentence": "Hekim, vizit bitmeden sisteme başka bir reçete kaydetti.",
           "critical_word": "reçete",
           "role": "hard_negative",
           "subtype": "controlled_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "Hekim, vizit sona ermeden hastane sistemine başka bir reçete kaydetti; daha önce belirlenen reçeteyi kaydetmedi.",
+          "text": "Hekim, vizit bitmeden sisteme başka bir reçete kaydetti.",
           "id": "family_raw_00668_2109de34e6_c02",
           "relevance": 0
         },
@@ -21159,7 +21189,7 @@
         "hards_at_or_above_gold": 6,
         "hard_query_content_recalls": [
           0.6,
-          0.6,
+          0.4,
           0.5,
           0.6,
           0.7,
@@ -21169,14 +21199,14 @@
         ],
         "tie_aware_gold_top_probability": {
           "word_overlap": 0.0,
-          "character_3gram": 0.0,
+          "character_3gram": 1.0,
           "bm25": 0.0
         },
         "query_gold_token_edits": 11,
         "query_gold_token_sequence_ratio": 0.285714,
         "query_gold_word_jaccard": 0.235294,
         "query_gold_lexical_band_ok": false,
-        "content_preserving_hards": 6
+        "content_preserving_hards": 5
       },
       "provenance": {
         "generator_id": "generator_a",
@@ -22762,7 +22792,7 @@
       },
       "template_id": "personal_recollection",
       "critical_lemma": "ürün",
-      "critical_word_query": "bize ait ürünlerin üç tanesini",
+      "critical_word_query": "ürün grubumuzdandı",
       "critical_word_positive": "ürünlerimizden",
       "feature_delta": "kimin kaç tanesinden ayrılma",
       "edit_script": {
@@ -22773,7 +22803,7 @@
         "changed_feature": "",
         "invariants": []
       },
-      "query": "Hatırladığım kadarıyla, bize ait ürünlerin üç tanesini sezon indiriminin dışında bıraktım.",
+      "query": "Yanlış anımsamıyorsam kampanya dışında bıraktığım üç parça kendi ürün grubumuzdandı.",
       "context_sentences": [
         "İşlemleri o gün kampanya yönetim panelinde tek tek kayda aldığımı hatırlıyorum."
       ],
@@ -22983,28 +23013,28 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.090909,
-        "hard_word_overlap_median": 0.090909,
-        "gold_hard_median_gap": 0.0,
-        "hards_at_or_above_gold": 6,
+        "gold_word_overlap": 0.1,
+        "hard_word_overlap_median": 0.0,
+        "gold_hard_median_gap": 0.1,
+        "hards_at_or_above_gold": 2,
         "hard_query_content_recalls": [
-          0.333333,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
           0.111111,
-          0.111111,
-          0.222222,
-          0.555556,
-          0.333333,
-          0.555556,
-          0.333333
+          0.0,
+          0.0,
+          0.0
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.0,
-          "character_3gram": 0.0,
+          "word_overlap": 0.25,
+          "character_3gram": 1.0,
           "bm25": 0.0
         },
-        "query_gold_token_edits": 11,
-        "query_gold_token_sequence_ratio": 0.1,
-        "query_gold_word_jaccard": 0.052632,
+        "query_gold_token_edits": 10,
+        "query_gold_token_sequence_ratio": 0.105263,
+        "query_gold_word_jaccard": 0.055556,
         "query_gold_lexical_band_ok": true,
         "content_preserving_hards": 0
       },
@@ -23865,7 +23895,7 @@
       "query_sentence_count": 2,
       "passage_sentence_count": 1,
       "critical_sentence_position": 1,
-      "family_mode": "controlled_diverse",
+      "family_mode": "strict_minimal",
       "query_expression": "morph_explicit",
       "query_gold_lexical_band": "low",
       "hard_profile": [
@@ -23910,7 +23940,7 @@
           "focus": "ek zincirinin kapsamı veya bağlanması yanlış"
         }
       ],
-      "strict_minimal_pair": false,
+      "strict_minimal_pair": true,
       "generator_id": "generator_a",
       "semantic_frame_id": "frame_00679",
       "semantic_profile": {
@@ -23941,11 +23971,11 @@
       },
       "template_id": "temporal_subordinate",
       "critical_lemma": "taburcu edil",
-      "critical_word_query": "izin verilmediği",
-      "critical_word_positive": "verilmediğini",
+      "critical_word_query": "taburcu edilmediği",
+      "critical_word_positive": "edilmediğini",
       "feature_delta": "kimin bilgisi, kaynağı ve kutupluluğu",
       "edit_script": {
-        "applies": false,
+        "applies": true,
         "positive_form": "edilmediğini",
         "minimal_negative_form": "edildiğini",
         "operation": "yalnız EVID.POSS.NEG biçimini değiştir",
@@ -23956,7 +23986,7 @@
           "event"
         ]
       },
-      "query": "Gece boyunca hastanın hastaneden çıkışına izin verilmediği, nöbetçi hemşirenin anlatımıyla servis sorumlusuna sonradan ulaşmış. Aktarım, sabah doktorlar hastaları dolaşmaya başlamadan yapılmış.",
+      "query": "Gece boyunca hastanın taburcu edilmediği, nöbetçi hemşirenin anlatımıyla servis sorumlusuna sonradan ulaşmış. Bu bilgi sabah vizitinden önce verilmiş.",
       "context_sentences": [],
       "candidates": [
         {
@@ -24060,12 +24090,12 @@
         },
         {
           "candidate_slot": "positive_01",
-          "critical_sentence": "Hemşire bildirince servis sorumlusu, hastanın gece hastaneden çıkmasına izin verilmediğini sabah vizitinden önce öğrenmiş.",
-          "critical_word": "verilmediğini",
+          "critical_sentence": "Hemşire bildirince servis sorumlusu, hastanın gece taburcu edilmediğini sabah vizitinden önce öğrenmiş.",
+          "critical_word": "edilmediğini",
           "role": "positive",
           "subtype": "equivalence_positive",
           "morph_relation": "target_preserved",
-          "text": "Hemşire bildirince servis sorumlusu, hastanın gece hastaneden çıkmasına izin verilmediğini sabah vizitinden önce öğrenmiş.",
+          "text": "Hemşire bildirince servis sorumlusu, hastanın gece taburcu edilmediğini sabah vizitinden önce öğrenmiş.",
           "id": "family_raw_00679_94f72c4201_c10",
           "relevance": 1
         },
@@ -24163,30 +24193,30 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.214286,
-        "hard_word_overlap_median": 0.214286,
+        "gold_word_overlap": 0.333333,
+        "hard_word_overlap_median": 0.333333,
         "gold_hard_median_gap": 0.0,
         "hards_at_or_above_gold": 7,
         "hard_query_content_recalls": [
-          0.384615,
-          0.384615,
-          0.230769,
-          0.384615,
-          0.461538,
-          0.384615,
-          0.384615,
-          0.307692
+          0.583333,
+          0.583333,
+          0.416667,
+          0.583333,
+          0.666667,
+          0.583333,
+          0.5,
+          0.5
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.142857,
-          "character_3gram": 0.0,
+          "word_overlap": 0.2,
+          "character_3gram": 1.0,
           "bm25": 0.0
         },
-        "query_gold_token_edits": 14,
-        "query_gold_token_sequence_ratio": 0.076923,
-        "query_gold_word_jaccard": 0.130435,
+        "query_gold_token_edits": 12,
+        "query_gold_token_sequence_ratio": 0.166667,
+        "query_gold_word_jaccard": 0.2,
         "query_gold_lexical_band_ok": true,
-        "content_preserving_hards": 0
+        "content_preserving_hards": 1
       },
       "provenance": {
         "generator_id": "generator_a",
@@ -24760,7 +24790,7 @@
         "gold_hard_median_gap": 0.1,
         "hards_at_or_above_gold": 8,
         "hard_query_content_recalls": [
-          0.888889,
+          0.777778,
           0.666667,
           0.888889,
           0.777778,
@@ -27485,7 +27515,7 @@
       "query_sentence_count": 1,
       "passage_sentence_count": 2,
       "critical_sentence_position": 2,
-      "family_mode": "controlled_diverse",
+      "family_mode": "strict_minimal",
       "query_expression": "morph_explicit",
       "query_gold_lexical_band": "high",
       "hard_profile": [
@@ -27530,7 +27560,7 @@
           "focus": "ek zincirinin kapsamı veya bağlanması yanlış"
         }
       ],
-      "strict_minimal_pair": false,
+      "strict_minimal_pair": true,
       "generator_id": "generator_a",
       "semantic_frame_id": "frame_00691",
       "semantic_profile": {
@@ -27565,7 +27595,7 @@
       "critical_word_positive": "hazırlamamışsa",
       "feature_delta": "bilgi kaynağı, ihtimal ve kutupluluk",
       "edit_script": {
-        "applies": false,
+        "applies": true,
         "positive_form": "hazırlamamışsa",
         "minimal_negative_form": "hazırlamışsa",
         "operation": "yalnız EVID.COND.NEG biçimini değiştir",
@@ -27660,12 +27690,12 @@
         },
         {
           "candidate_slot": "hard_01",
-          "critical_sentence": "Haftalık raporu hazırlamışsa Ece, öğleden sonraki ekip toplantısının planlanan saatte başlayamayacağını müdüre bildirdi.",
+          "critical_sentence": "Ece müdüre, haftalık raporu hazırlamışsa öğleden sonraki ekip toplantısının planlanan saatte başlayamayacağını bildirdi.",
           "critical_word": "hazırlamışsa",
           "role": "hard_negative",
           "subtype": "minimal_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "Ekip, toplantıdan önce gündem maddelerini gözden geçirmek için ofiste toplandı. Haftalık raporu hazırlamışsa Ece, öğleden sonraki ekip toplantısının planlanan saatte başlayamayacağını müdüre bildirdi.",
+          "text": "Ekip, toplantıdan önce gündem maddelerini gözden geçirmek için ofiste toplandı. Ece müdüre, haftalık raporu hazırlamışsa öğleden sonraki ekip toplantısının planlanan saatte başlayamayacağını bildirdi.",
           "id": "family_raw_00691_9642935e8c_c08",
           "relevance": 0
         },
@@ -29051,7 +29081,7 @@
           0.375,
           0.125,
           0.125,
-          0.125
+          0.25
         ],
         "tie_aware_gold_top_probability": {
           "word_overlap": 0.0,
@@ -35631,7 +35661,7 @@
       },
       "template_id": "personal_recollection",
       "critical_lemma": "hazırlan",
-      "critical_word_query": "hazırlık halindeydim",
+      "critical_word_query": "bağlanmak üzereydim",
       "critical_word_positive": "hazırlanıyordum",
       "feature_delta": "geçmişte sürüyordu ↔ daha önce bitmişti",
       "edit_script": {
@@ -35642,7 +35672,7 @@
         "changed_feature": "",
         "invariants": []
       },
-      "query": "Ana borunun patladığı gün belediye binası önündeki canlı bağlantı için hazırlık halindeydim. Hatırladığım kadarıyla o sırada bu iş hâlâ sürüyordu.",
+      "query": "Borunun patladığı gün belediyenin önünden yayına bağlanmak üzereydim. Hatırladığım kadarıyla hazırlık o sırada henüz bitmemişti.",
       "context_sentences": [
         "O gün mahalledeki ana boru patlayınca herkes belediyeden açıklama bekledi.",
         "Akşam bülteninde yaşananları anlatırken bu ayrıntı yeniden aklıma geldi."
@@ -35850,28 +35880,28 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.5,
-        "hard_word_overlap_median": 0.5,
+        "gold_word_overlap": 0.375,
+        "hard_word_overlap_median": 0.375,
         "gold_hard_median_gap": 0.0,
-        "hards_at_or_above_gold": 6,
+        "hards_at_or_above_gold": 7,
         "hard_query_content_recalls": [
-          0.888889,
-          0.888889,
-          0.888889,
-          0.888889,
-          0.888889,
-          0.888889,
-          0.555556,
-          0.888889
+          0.714286,
+          0.714286,
+          0.714286,
+          0.714286,
+          0.714286,
+          0.714286,
+          0.571429,
+          0.714286
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.0,
-          "character_3gram": 1.0,
-          "bm25": 0.0
+          "word_overlap": 0.125,
+          "character_3gram": 0.0,
+          "bm25": 0.166667
         },
-        "query_gold_token_edits": 7,
-        "query_gold_token_sequence_ratio": 0.521739,
-        "query_gold_word_jaccard": 0.352941,
+        "query_gold_token_edits": 8,
+        "query_gold_token_sequence_ratio": 0.315789,
+        "query_gold_word_jaccard": 0.1875,
         "query_gold_lexical_band_ok": true,
         "content_preserving_hards": 7
       },
@@ -37960,7 +37990,7 @@
       "query_sentence_count": 2,
       "passage_sentence_count": 2,
       "critical_sentence_position": 1,
-      "family_mode": "controlled_diverse",
+      "family_mode": "strict_minimal",
       "query_expression": "morph_explicit",
       "query_gold_lexical_band": "low",
       "hard_profile": [
@@ -38005,7 +38035,7 @@
           "focus": "hedef biçim yanlış olay veya sözcüğe bağlı"
         }
       ],
-      "strict_minimal_pair": false,
+      "strict_minimal_pair": true,
       "generator_id": "generator_a",
       "semantic_frame_id": "frame_00723",
       "semantic_profile": {
@@ -38040,9 +38070,9 @@
       "critical_word_positive": "koridorunda",
       "feature_delta": "bir yerde bulunma ↔ bir yerden ayrılma",
       "edit_script": {
-        "applies": false,
+        "applies": true,
         "positive_form": "koridorunda",
-        "minimal_negative_form": "koridorundan",
+        "minimal_negative_form": "koridoruna",
         "operation": "yalnız LOC biçimini değiştir",
         "changed_feature": "LOC",
         "invariants": [
@@ -38051,19 +38081,19 @@
           "event"
         ]
       },
-      "query": "İtiraz dosyası incelenirken adliyenin dosya koridorunda yürüdüğümü hatırlıyorum. Beyanım yalnız inceleme saatindeki yerimi belirtmektedir.",
+      "query": "İtiraz evrakına bakılırken adliyedeki dosya koridorunda ilk adımlarımı attığımı hatırlıyorum. Yalnız o sırada nerede olduğumu anlatıyorum.",
       "context_sentences": [
         "O güne ait giriş çizelgesi daha sonra resmi tutanağın ekine konuldu."
       ],
       "candidates": [
         {
           "candidate_slot": "positive_01",
-          "critical_sentence": "Görevli itiraz evrakını değerlendirirken adliyenin dosya koridorunda yürüdüğümü anımsıyorum.",
+          "critical_sentence": "Görevli itiraz evrakını değerlendirirken adliyenin dosya koridorunda yürümeye başladığımı anımsıyorum.",
           "critical_word": "koridorunda",
           "role": "positive",
           "subtype": "equivalence_positive",
           "morph_relation": "target_preserved",
-          "text": "Görevli itiraz evrakını değerlendirirken adliyenin dosya koridorunda yürüdüğümü anımsıyorum. O güne ait giriş çizelgesi daha sonra resmi tutanağın ekine konuldu.",
+          "text": "Görevli itiraz evrakını değerlendirirken adliyenin dosya koridorunda yürümeye başladığımı anımsıyorum. O güne ait giriş çizelgesi daha sonra resmi tutanağın ekine konuldu.",
           "id": "family_raw_00723_17e4014b61_c01",
           "relevance": 1
         },
@@ -38146,12 +38176,12 @@
         },
         {
           "candidate_slot": "hard_01",
-          "critical_sentence": "Görevli itiraz evrakını değerlendirirken adliyenin dosya koridorundan çıkıp avluda yürüdüğümü anımsıyorum.",
-          "critical_word": "koridorundan",
+          "critical_sentence": "Görevli itiraz evrakını değerlendirirken adliyenin dosya koridoruna yürümeye başladığımı anımsıyorum.",
+          "critical_word": "koridoruna",
           "role": "hard_negative",
           "subtype": "minimal_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "Görevli itiraz evrakını değerlendirirken adliyenin dosya koridorundan çıkıp avluda yürüdüğümü anımsıyorum. O güne ait giriş çizelgesi daha sonra resmi tutanağın ekine konuldu.",
+          "text": "Görevli itiraz evrakını değerlendirirken adliyenin dosya koridoruna yürümeye başladığımı anımsıyorum. O güne ait giriş çizelgesi daha sonra resmi tutanağın ekine konuldu.",
           "id": "family_raw_00723_17e4014b61_c09",
           "relevance": 0
         },
@@ -38263,30 +38293,30 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.625,
-        "hard_word_overlap_median": 0.6875,
-        "gold_hard_median_gap": 0.0625,
-        "hards_at_or_above_gold": 4,
+        "gold_word_overlap": 0.3,
+        "hard_word_overlap_median": 0.35,
+        "gold_hard_median_gap": 0.05,
+        "hards_at_or_above_gold": 5,
         "hard_query_content_recalls": [
-          0.857143,
-          1.0,
-          0.571429,
-          0.714286,
-          0.857143,
-          0.714286,
-          0.714286,
-          0.857143
+          0.555556,
+          0.555556,
+          0.333333,
+          0.555556,
+          0.555556,
+          0.555556,
+          0.555556,
+          0.444444
         ],
         "tie_aware_gold_top_probability": {
           "word_overlap": 0.0,
           "character_3gram": 0.0,
           "bm25": 0.0
         },
-        "query_gold_token_edits": 4,
-        "query_gold_token_sequence_ratio": 0.588235,
-        "query_gold_word_jaccard": 0.416667,
+        "query_gold_token_edits": 8,
+        "query_gold_token_sequence_ratio": 0.3,
+        "query_gold_word_jaccard": 0.176471,
         "query_gold_lexical_band_ok": true,
-        "content_preserving_hards": 7
+        "content_preserving_hards": 0
       },
       "provenance": {
         "generator_id": "generator_a",
@@ -44769,7 +44799,7 @@
       },
       "template_id": "causal_explanation",
       "critical_lemma": "kesil",
-      "critical_word_query": "düşülmediğini anlamış",
+      "critical_word_query": "tahsil etmediği",
       "critical_word_positive": "kesilmemiş",
       "feature_delta": "kimin bilgisi, kaynağı ve kutupluluğu",
       "edit_script": {
@@ -44780,7 +44810,7 @@
         "changed_feature": "",
         "invariants": []
       },
-      "query": "Derya, banka mesajına bakınca yıllık kart ücretinin hesabından düşülmediğini anlamış.",
+      "query": "Derya mesajı okuyunca bankanın senelik kart aidatını tahsil etmediği sonucuna varmış.",
       "context_sentences": [
         "Derya akşam bütçesini gözden geçirmek için mobil bankacılığı açtı."
       ],
@@ -44985,30 +45015,30 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.6,
-        "hard_word_overlap_median": 0.5,
-        "gold_hard_median_gap": 0.1,
-        "hards_at_or_above_gold": 2,
+        "gold_word_overlap": 0.181818,
+        "hard_word_overlap_median": 0.181818,
+        "gold_hard_median_gap": 0.0,
+        "hards_at_or_above_gold": 6,
         "hard_query_content_recalls": [
-          0.6,
-          0.6,
-          0.4,
-          0.6,
-          0.7,
-          0.6,
-          0.6,
-          0.7
+          0.363636,
+          0.272727,
+          0.272727,
+          0.272727,
+          0.363636,
+          0.363636,
+          0.363636,
+          0.363636
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.25,
-          "character_3gram": 1.0,
+          "word_overlap": 0.0,
+          "character_3gram": 0.0,
           "bm25": 0.0
         },
-        "query_gold_token_edits": 8,
-        "query_gold_token_sequence_ratio": 0.454545,
-        "query_gold_word_jaccard": 0.375,
-        "query_gold_lexical_band_ok": true,
-        "content_preserving_hards": 7
+        "query_gold_token_edits": 11,
+        "query_gold_token_sequence_ratio": 0.173913,
+        "query_gold_word_jaccard": 0.095238,
+        "query_gold_lexical_band_ok": false,
+        "content_preserving_hards": 0
       },
       "provenance": {
         "generator_id": "generator_a",
@@ -50715,7 +50745,7 @@
       "query_sentence_count": 2,
       "passage_sentence_count": 2,
       "critical_sentence_position": 2,
-      "family_mode": "controlled_diverse",
+      "family_mode": "strict_minimal",
       "query_expression": "semantic_paraphrase",
       "query_gold_lexical_band": "high",
       "hard_profile": [
@@ -50760,7 +50790,7 @@
           "focus": "hedef biçim yanlış yüklem, öge veya olaya bağlı"
         }
       ],
-      "strict_minimal_pair": false,
+      "strict_minimal_pair": true,
       "generator_id": "generator_a",
       "semantic_frame_id": "frame_00767",
       "semantic_profile": {
@@ -50792,10 +50822,10 @@
       "template_id": "temporal_subordinate",
       "critical_lemma": "sun",
       "critical_word_query": "iletmesi",
-      "critical_word_positive": "sunmasının",
+      "critical_word_positive": "sunması",
       "feature_delta": "istenen/planlanan olay ↔ gerçekleşmiş olgu bilgisi",
       "edit_script": {
-        "applies": false,
+        "applies": true,
         "positive_form": "sunması",
         "minimal_negative_form": "sunduğu",
         "operation": "yalnız NMLZ.MA_VS_DIK biçimini değiştir",
@@ -50857,12 +50887,12 @@
         },
         {
           "candidate_slot": "positive_01",
-          "critical_sentence": "Kurul kararına, ruhsat sahibinin savunmayı duruşma başlamadan önce sunmasının planlandığı yazıldı.",
-          "critical_word": "sunmasının",
+          "critical_sentence": "Kurul kararında, ruhsat sahibinin savunmayı duruşma başlamadan önce sunması kayda geçirildi.",
+          "critical_word": "sunması",
           "role": "positive",
           "subtype": "equivalence_positive",
           "morph_relation": "target_preserved",
-          "text": "Kararın ilgili bölümü inceleme tutanağına aynen aktarıldı. Kurul kararına, ruhsat sahibinin savunmayı duruşma başlamadan önce sunmasının planlandığı yazıldı.",
+          "text": "Kararın ilgili bölümü inceleme tutanağına aynen aktarıldı. Kurul kararında, ruhsat sahibinin savunmayı duruşma başlamadan önce sunması kayda geçirildi.",
           "id": "family_raw_00767_a1dcfa990d_c05",
           "relevance": 1
         },
@@ -52046,7 +52076,7 @@
         "changed_feature": "",
         "invariants": []
       },
-      "query": "Hastaların kan tahlilleri cihaz arızası yüzünden laboratuvarın içinde gecikti. Aksaklık yalnız sabah saatlerinde yaşandı.",
+      "query": "Sabah vardiyasında analiz cihazı bozulunca hastaların tetkik sonuçları laboratuvarın içinde gecikmişti. Sorun öğleden sonra yaşanmadı.",
       "context_sentences": [
         "Hastane yönetimi, incelemenin ardından teknik ekibin raporunu kamuoyuyla paylaşacağını bildirdi."
       ],
@@ -52260,30 +52290,30 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.444444,
-        "hard_word_overlap_median": 0.444444,
+        "gold_word_overlap": 0.181818,
+        "hard_word_overlap_median": 0.181818,
         "gold_hard_median_gap": 0.0,
-        "hards_at_or_above_gold": 8,
+        "hards_at_or_above_gold": 6,
         "hard_query_content_recalls": [
-          0.75,
-          0.625,
-          0.75,
-          0.75,
-          0.75,
-          0.75,
-          0.75,
-          0.75
+          0.363636,
+          0.363636,
+          0.454545,
+          0.363636,
+          0.454545,
+          0.454545,
+          0.454545,
+          0.454545
         ],
         "tie_aware_gold_top_probability": {
           "word_overlap": 0.0,
           "character_3gram": 0.0,
           "bm25": 0.0
         },
-        "query_gold_token_edits": 11,
-        "query_gold_token_sequence_ratio": 0.181818,
-        "query_gold_word_jaccard": 0.222222,
+        "query_gold_token_edits": 9,
+        "query_gold_token_sequence_ratio": 0.190476,
+        "query_gold_word_jaccard": 0.105263,
         "query_gold_lexical_band_ok": false,
-        "content_preserving_hards": 8
+        "content_preserving_hards": 0
       },
       "provenance": {
         "generator_id": "generator_a",
@@ -58199,7 +58229,7 @@
       },
       "template_id": "coordinated_events",
       "critical_lemma": "gözlem odası",
-      "critical_word_query": "gözlem amacıyla ayrılan odaya",
+      "critical_word_query": "odaya",
       "critical_word_positive": "odasına",
       "feature_delta": "hedefe doğru ↔ kaynaktan",
       "edit_script": {
@@ -58210,7 +58240,7 @@
         "changed_feature": "",
         "invariants": []
       },
-      "query": "Alerji bulgusunu uzmanla paylaşan nöbetçi hekim, hastanın gözlem amacıyla ayrılan odaya götürülmesini sağladı.",
+      "query": "Alerji bulgusunu ilgili uzmana ileten nöbetçi doktor, hastayı izlem için ayrılmış odaya aldırdı.",
       "context_sentences": [],
       "candidates": [
         {
@@ -58426,28 +58456,28 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.384615,
-        "hard_word_overlap_median": 0.346154,
+        "gold_word_overlap": 0.230769,
+        "hard_word_overlap_median": 0.269231,
         "gold_hard_median_gap": 0.038462,
-        "hards_at_or_above_gold": 4,
+        "hards_at_or_above_gold": 8,
         "hard_query_content_recalls": [
-          0.461538,
-          0.538462,
-          0.538462,
-          0.461538,
-          0.538462,
-          0.538462,
-          0.461538,
-          0.538462
+          0.333333,
+          0.416667,
+          0.416667,
+          0.333333,
+          0.416667,
+          0.416667,
+          0.416667,
+          0.416667
         ],
         "tie_aware_gold_top_probability": {
           "word_overlap": 0.0,
           "character_3gram": 0.0,
           "bm25": 0.0
         },
-        "query_gold_token_edits": 12,
-        "query_gold_token_sequence_ratio": 0.24,
-        "query_gold_word_jaccard": 0.25,
+        "query_gold_token_edits": 13,
+        "query_gold_token_sequence_ratio": 0.16,
+        "query_gold_word_jaccard": 0.136364,
         "query_gold_lexical_band_ok": false,
         "content_preserving_hards": 0
       },
@@ -60857,10 +60887,10 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.555556,
+        "gold_word_overlap": 0.666667,
         "hard_word_overlap_median": 0.555556,
-        "gold_hard_median_gap": 0.0,
-        "hards_at_or_above_gold": 6,
+        "gold_hard_median_gap": 0.111111,
+        "hards_at_or_above_gold": 3,
         "hard_query_content_recalls": [
           0.666667,
           0.777778,
@@ -60872,13 +60902,13 @@
           0.555556
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 1.0,
+          "word_overlap": 0.25,
           "character_3gram": 1.0,
           "bm25": 0.0
         },
-        "query_gold_token_edits": 10,
-        "query_gold_token_sequence_ratio": 0.454545,
-        "query_gold_word_jaccard": 0.294118,
+        "query_gold_token_edits": 8,
+        "query_gold_token_sequence_ratio": 0.571429,
+        "query_gold_word_jaccard": 0.4,
         "query_gold_lexical_band_ok": true,
         "content_preserving_hards": 5
       },
@@ -61787,7 +61817,7 @@
       "query_sentence_count": 2,
       "passage_sentence_count": 3,
       "critical_sentence_position": 1,
-      "family_mode": "controlled_diverse",
+      "family_mode": "strict_minimal",
       "query_expression": "semantic_paraphrase",
       "query_gold_lexical_band": "high",
       "hard_profile": [
@@ -61832,7 +61862,7 @@
           "focus": "ek zincirinin kapsamı veya bağlanması yanlış"
         }
       ],
-      "strict_minimal_pair": false,
+      "strict_minimal_pair": true,
       "generator_id": "generator_a",
       "semantic_frame_id": "frame_00803",
       "semantic_profile": {
@@ -61867,9 +61897,9 @@
       "critical_word_positive": "dayanıklılığı",
       "feature_delta": "kök sözcük türü, türetim adımları ve son sözcük türünün korunması ↔ farklı türetim yolu veya sınırı",
       "edit_script": {
-        "applies": false,
+        "applies": true,
         "positive_form": "dayanıklılığı",
-        "minimal_negative_form": "dayanması",
+        "minimal_negative_form": "dayanıksızlığı",
         "operation": "yalnız DERIV.IG_CHAIN biçimini değiştir",
         "changed_feature": "DERIV.IG_CHAIN",
         "invariants": [
@@ -61908,12 +61938,12 @@
         },
         {
           "candidate_slot": "hard_01",
-          "critical_sentence": "Ameliyattan sonra Mert’in tek bir uzun yürüyüşü tamamlamasına rağmen uzun yürüyüşlere düzenli olarak dayanamaması fizyoterapisti şaşırttı; bu tepki yalnız fizyoterapiste aitti.",
-          "critical_word": "dayanamaması",
+          "critical_sentence": "Ameliyattan sonra Mert'in uzun yürüyüşlere dayanıksızlığı fizyoterapisti şaşırttı; bu tepki yalnız fizyoterapiste aitti.",
+          "critical_word": "dayanıksızlığı",
           "role": "hard_negative",
           "subtype": "minimal_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "Ameliyattan sonra Mert’in tek bir uzun yürüyüşü tamamlamasına rağmen uzun yürüyüşlere düzenli olarak dayanamaması fizyoterapisti şaşırttı; bu tepki yalnız fizyoterapiste aitti. Mert kontrol için öğleden sonra sağlık merkezine gitti. Fizyoterapist günlük etkinliklerle ilgili notlarını dosyaya ekledi.",
+          "text": "Ameliyattan sonra Mert'in uzun yürüyüşlere dayanıksızlığı fizyoterapisti şaşırttı; bu tepki yalnız fizyoterapiste aitti. Mert kontrol için öğleden sonra sağlık merkezine gitti. Fizyoterapist günlük etkinliklerle ilgili notlarını dosyaya ekledi.",
           "id": "family_raw_00803_96f8f346a8_c03",
           "relevance": 0
         },
@@ -62092,14 +62122,14 @@
         "gold_hard_median_gap": 0.0,
         "hards_at_or_above_gold": 5,
         "hard_query_content_recalls": [
-          0.666667,
-          0.666667,
-          0.666667,
-          0.666667,
-          0.666667,
-          0.666667,
-          0.666667,
-          0.666667
+          0.875,
+          0.75,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875,
+          0.875
         ],
         "tie_aware_gold_top_probability": {
           "word_overlap": 0.142857,
@@ -66207,12 +66237,12 @@
       "candidates": [
         {
           "candidate_slot": "hard_01",
-          "critical_sentence": "Geçen cuma heyet, Derya’nın hazırladığı bir itiraz dilekçesi kabul etti, ancak söz konusu dosyaya ait dilekçeyi reddetti.",
-          "critical_word": "dilekçe",
+          "critical_sentence": "Geçen cuma heyet, Derya’nın bu dosyadaki değil başka bir itiraz dilekçesini kabul etti.",
+          "critical_word": "dilekçesini",
           "role": "hard_negative",
           "subtype": "controlled_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "Geçen cuma heyet, Derya’nın hazırladığı bir itiraz dilekçesi kabul etti, ancak söz konusu dosyaya ait dilekçeyi reddetti.",
+          "text": "Geçen cuma heyet, Derya’nın bu dosyadaki değil başka bir itiraz dilekçesini kabul etti.",
           "id": "family_raw_00816_13dd22d9b9_c01",
           "relevance": 0
         },
@@ -66420,7 +66450,7 @@
           0.636364,
           0.818182,
           0.545455,
-          0.454545
+          0.545455
         ],
         "tie_aware_gold_top_probability": {
           "word_overlap": 0.0,
@@ -71307,12 +71337,12 @@
         },
         {
           "candidate_slot": "hard_02",
-          "critical_sentence": "Ana stok merkezinin görevlileri ürün partisini yan depoda saydı ve sipariş kolilerini de yan depoda etiketledi.",
+          "critical_sentence": "Ana stok merkezinin görevlileri ürünleri yan depoda sayıp kolileri etiketledi.",
           "critical_word": "merkezinin",
           "role": "hard_negative",
           "subtype": "same_lemma_wrong_inflection",
           "morph_relation": "wrong_inflection",
-          "text": "Ana stok merkezinin görevlileri ürün partisini yan depoda saydı ve sipariş kolilerini de yan depoda etiketledi.",
+          "text": "Ana stok merkezinin görevlileri ürünleri yan depoda sayıp kolileri etiketledi.",
           "id": "family_raw_00832_c6c97d7938_c10",
           "relevance": 0
         },
@@ -71412,9 +71442,9 @@
       },
       "lexical_audit": {
         "gold_word_overlap": 0.615385,
-        "hard_word_overlap_median": 0.538462,
-        "gold_hard_median_gap": 0.076923,
-        "hards_at_or_above_gold": 4,
+        "hard_word_overlap_median": 0.461538,
+        "gold_hard_median_gap": 0.153846,
+        "hards_at_or_above_gold": 3,
         "hard_query_content_recalls": [
           0.6,
           0.6,
@@ -71422,19 +71452,19 @@
           0.4,
           0.6,
           0.6,
-          0.6,
+          0.3,
           0.5
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.2,
-          "character_3gram": 0.5,
+          "word_overlap": 0.25,
+          "character_3gram": 0.0,
           "bm25": 0.0
         },
         "query_gold_token_edits": 6,
         "query_gold_token_sequence_ratio": 0.64,
         "query_gold_word_jaccard": 0.470588,
         "query_gold_lexical_band_ok": true,
-        "content_preserving_hards": 5
+        "content_preserving_hards": 4
       },
       "provenance": {
         "generator_id": "generator_a",
@@ -72407,7 +72437,7 @@
       "query_sentence_count": 1,
       "passage_sentence_count": 1,
       "critical_sentence_position": 1,
-      "family_mode": "controlled_diverse",
+      "family_mode": "strict_minimal",
       "query_expression": "morph_explicit",
       "query_gold_lexical_band": "low",
       "hard_profile": [
@@ -72452,7 +72482,7 @@
           "focus": "ek zincirinin kapsamı veya bağlanması yanlış"
         }
       ],
-      "strict_minimal_pair": false,
+      "strict_minimal_pair": true,
       "generator_id": "generator_a",
       "semantic_frame_id": "frame_00836",
       "semantic_profile": {
@@ -72487,9 +72517,9 @@
       "critical_word_positive": "temizlenebilirliğini",
       "feature_delta": "kök sözcük türü, türetim adımları ve son sözcük türünün korunması ↔ farklı türetim yolu veya sınırı",
       "edit_script": {
-        "applies": false,
+        "applies": true,
         "positive_form": "temizlenebilirliğini",
-        "minimal_negative_form": "temizlendiğini",
+        "minimal_negative_form": "temizlenemezliğini",
         "operation": "yalnız DERIV.IG_CHAIN biçimini değiştir",
         "changed_feature": "DERIV.IG_CHAIN",
         "invariants": [
@@ -72547,12 +72577,12 @@
         },
         {
           "candidate_slot": "hard_01",
-          "critical_sentence": "Bu masa örtüsünün temizlenebilirliğini değerlendirmeden lekeyi sildik ve örtüyü yeniden serdik.",
-          "critical_word": "değerlendirmeden",
+          "critical_sentence": "Bu masa örtüsünün kolay temizlenemezliğini fark ettikten sonra lekeyi sildik ve örtüyü yeniden serdik.",
+          "critical_word": "temizlenemezliğini",
           "role": "hard_negative",
           "subtype": "minimal_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "Bu masa örtüsünün temizlenebilirliğini değerlendirmeden lekeyi sildik ve örtüyü yeniden serdik.",
+          "text": "Bu masa örtüsünün kolay temizlenemezliğini fark ettikten sonra lekeyi sildik ve örtüyü yeniden serdik.",
           "id": "family_raw_00836_176af0d919_c05",
           "relevance": 0
         },
@@ -76761,7 +76791,7 @@
       "query_sentence_count": 2,
       "passage_sentence_count": 3,
       "critical_sentence_position": 1,
-      "family_mode": "controlled_diverse",
+      "family_mode": "strict_minimal",
       "query_expression": "morph_explicit",
       "query_gold_lexical_band": "high",
       "hard_profile": [
@@ -76806,7 +76836,7 @@
           "focus": "geçerli hedef biçim yanlış olay veya sözcüğe bağlı"
         }
       ],
-      "strict_minimal_pair": false,
+      "strict_minimal_pair": true,
       "generator_id": "generator_a",
       "semantic_frame_id": "frame_00851",
       "semantic_profile": {
@@ -76837,13 +76867,13 @@
       },
       "template_id": "causal_explanation",
       "critical_lemma": "ocak",
-      "critical_word_query": "merkezdeki",
+      "critical_word_query": "ocağındaki",
       "critical_word_positive": "ocağında",
       "feature_delta": "aynı bulunma işlevi, farklı uyum/ötümsüzleşme",
       "edit_script": {
-        "applies": false,
+        "applies": true,
         "positive_form": "ocağında",
-        "minimal_negative_form": "ocağından",
+        "minimal_negative_form": "ocağının dışında",
         "operation": "yalnız ALLO.LOC biçimini değiştir",
         "changed_feature": "ALLO.LOC",
         "invariants": [
@@ -76852,7 +76882,7 @@
           "event"
         ]
       },
-      "query": "Sağlık merkezinin içinde bekleyen Ece’nin başını içeride yayılan keskin koku döndürdü. Baş dönmesine başka bir durum değil, merkezdeki koku yol açtı.",
+      "query": "Sağlık ocağındaki keskin kokudan Ece'nin başı döndü. Baş dönmesinin nedeni başka bir durum değil, kokuydu.",
       "context_sentences": [
         "Ece o sabah annesiyle birlikte mahalledeki sağlık birimine gitti.",
         "Görevli, yaşananları sırayla anlatmasını istedi."
@@ -76926,23 +76956,23 @@
         },
         {
           "candidate_slot": "hard_01",
-          "critical_sentence": "Ece’nin başını sağlık ocağından dışarı yayılan keskin koku, o binanın dışında beklerken döndürdü; baş dönmesi içeride başlamadı.",
-          "critical_word": "ocağından",
+          "critical_sentence": "Ece'nin başını sağlık ocağının dışında algıladığı keskin koku döndürdü; baş dönmesine başka bir durum değil, bu koku yol açtı.",
+          "critical_word": "ocağının dışında",
           "role": "hard_negative",
           "subtype": "minimal_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "Ece’nin başını sağlık ocağından dışarı yayılan keskin koku, o binanın dışında beklerken döndürdü; baş dönmesi içeride başlamadı. Ece o sabah annesiyle birlikte mahalledeki sağlık birimine gitti. Görevli, yaşananları sırayla anlatmasını istedi.",
+          "text": "Ece'nin başını sağlık ocağının dışında algıladığı keskin koku döndürdü; baş dönmesine başka bir durum değil, bu koku yol açtı. Ece o sabah annesiyle birlikte mahalledeki sağlık birimine gitti. Görevli, yaşananları sırayla anlatmasını istedi.",
           "id": "family_raw_00851_f004525de1_c07",
           "relevance": 0
         },
         {
           "candidate_slot": "positive_01",
-          "critical_sentence": "Ece'nin başını sağlık ocağında yayılan keskin koku döndürdü; baş dönmesine başka bir durum değil, merkezdeki koku yol açtı.",
+          "critical_sentence": "Ece'nin başını sağlık ocağında algıladığı keskin koku döndürdü; baş dönmesine başka bir durum değil, bu koku yol açtı.",
           "critical_word": "ocağında",
           "role": "positive",
           "subtype": "equivalence_positive",
           "morph_relation": "allomorph_equivalent",
-          "text": "Ece'nin başını sağlık ocağında yayılan keskin koku döndürdü; baş dönmesine başka bir durum değil, merkezdeki koku yol açtı. Ece o sabah annesiyle birlikte mahalledeki sağlık birimine gitti. Görevli, yaşananları sırayla anlatmasını istedi.",
+          "text": "Ece'nin başını sağlık ocağında algıladığı keskin koku döndürdü; baş dönmesine başka bir durum değil, bu koku yol açtı. Ece o sabah annesiyle birlikte mahalledeki sağlık birimine gitti. Görevli, yaşananları sırayla anlatmasını istedi.",
           "id": "family_raw_00851_f004525de1_c08",
           "relevance": 1
         },
@@ -77066,28 +77096,28 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.888889,
-        "hard_word_overlap_median": 0.833333,
-        "gold_hard_median_gap": 0.055556,
-        "hards_at_or_above_gold": 4,
+        "gold_word_overlap": 0.5,
+        "hard_word_overlap_median": 0.5,
+        "gold_hard_median_gap": 0.0,
+        "hards_at_or_above_gold": 7,
         "hard_query_content_recalls": [
-          0.857143,
-          1.0,
-          0.857143,
-          0.571429,
-          0.857143,
-          1.0,
-          0.714286,
-          1.0
+          0.666667,
+          0.666667,
+          0.833333,
+          0.666667,
+          0.666667,
+          0.666667,
+          0.666667,
+          0.5
         ],
         "tie_aware_gold_top_probability": {
           "word_overlap": 0.333333,
-          "character_3gram": 0.0,
-          "bm25": 0.333333
+          "character_3gram": 1.0,
+          "bm25": 0.5
         },
-        "query_gold_token_edits": 15,
-        "query_gold_token_sequence_ratio": 0.357143,
-        "query_gold_word_jaccard": 0.421053,
+        "query_gold_token_edits": 17,
+        "query_gold_token_sequence_ratio": 0.148148,
+        "query_gold_word_jaccard": 0.181818,
         "query_gold_lexical_band_ok": false,
         "content_preserving_hards": 7
       },
@@ -77674,7 +77704,7 @@
         "tie_aware_gold_top_probability": {
           "word_overlap": 0.111111,
           "character_3gram": 0.0,
-          "bm25": 0.0
+          "bm25": 0.25
         },
         "query_gold_token_edits": 13,
         "query_gold_token_sequence_ratio": 0.173913,
@@ -81314,7 +81344,7 @@
         ],
         "tie_aware_gold_top_probability": {
           "word_overlap": 0.0,
-          "character_3gram": 0.0,
+          "character_3gram": 1.0,
           "bm25": 0.0
         },
         "query_gold_token_edits": 4,
@@ -81597,7 +81627,7 @@
       "query_sentence_count": 2,
       "passage_sentence_count": 1,
       "critical_sentence_position": 1,
-      "family_mode": "controlled_diverse",
+      "family_mode": "strict_minimal",
       "query_expression": "morph_explicit",
       "query_gold_lexical_band": "medium",
       "hard_profile": [
@@ -81642,7 +81672,7 @@
           "focus": "hedef biçim yanlış olay veya sözcüğe bağlı"
         }
       ],
-      "strict_minimal_pair": false,
+      "strict_minimal_pair": true,
       "generator_id": "generator_a",
       "semantic_frame_id": "frame_00868",
       "semantic_profile": {
@@ -81669,12 +81699,12 @@
       "template_id": "contrastive_statement",
       "critical_lemma": "mahsup et",
       "critical_word_query": "düşüleceğini",
-      "critical_word_positive": "edileceğini",
+      "critical_word_positive": "edileceği",
       "feature_delta": "yapılacak ↔ yapılmış",
       "edit_script": {
-        "applies": false,
-        "positive_form": "edilecek",
-        "minimal_negative_form": "edilmiş",
+        "applies": true,
+        "positive_form": "edileceği",
+        "minimal_negative_form": "edildiği",
         "operation": "yalnız PTCP.FUT biçimini değiştir",
         "changed_feature": "PTCP.FUT",
         "invariants": [
@@ -81732,12 +81762,12 @@
         },
         {
           "candidate_slot": "positive_01",
-          "critical_sentence": "Denetim kaydı, teminat komisyonunun cari dönem faaliyet giderlerinden değil, dördüncü çeyrek gelirinden mahsup edileceğini belirtiyor.",
-          "critical_word": "edileceğini",
+          "critical_sentence": "Teminat komisyonunun faaliyet giderlerine yazılmayıp dördüncü çeyrek gelirinden mahsup edileceği kayda geçti.",
+          "critical_word": "edileceği",
           "role": "positive",
           "subtype": "equivalence_positive",
           "morph_relation": "target_preserved",
-          "text": "Denetim kaydı, teminat komisyonunun cari dönem faaliyet giderlerinden değil, dördüncü çeyrek gelirinden mahsup edileceğini belirtiyor.",
+          "text": "Teminat komisyonunun faaliyet giderlerine yazılmayıp dördüncü çeyrek gelirinden mahsup edileceği kayda geçti.",
           "id": "family_raw_00868_d43e003535_c05",
           "relevance": 1
         },
@@ -81798,12 +81828,12 @@
         },
         {
           "candidate_slot": "hard_01",
-          "critical_sentence": "Teminat komisyonu cari dönem faaliyet giderlerinden değil, dördüncü çeyrek gelirinden mahsup edilmiş.",
-          "critical_word": "edilmiş",
+          "critical_sentence": "Teminat komisyonunun faaliyet giderlerine yazılmayıp dördüncü çeyrek gelirinden mahsup edildiği kayda geçti.",
+          "critical_word": "edildiği",
           "role": "hard_negative",
           "subtype": "minimal_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "Teminat komisyonu cari dönem faaliyet giderlerinden değil, dördüncü çeyrek gelirinden mahsup edilmiş.",
+          "text": "Teminat komisyonunun faaliyet giderlerine yazılmayıp dördüncü çeyrek gelirinden mahsup edildiği kayda geçti.",
           "id": "family_raw_00868_d43e003535_c11",
           "relevance": 0
         }
@@ -81887,10 +81917,10 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.642857,
-        "hard_word_overlap_median": 0.607143,
-        "gold_hard_median_gap": 0.035714,
-        "hards_at_or_above_gold": 4,
+        "gold_word_overlap": 0.428571,
+        "hard_word_overlap_median": 0.571429,
+        "gold_hard_median_gap": 0.142857,
+        "hards_at_or_above_gold": 8,
         "hard_query_content_recalls": [
           0.571429,
           0.714286,
@@ -81899,18 +81929,18 @@
           0.571429,
           0.714286,
           0.714286,
-          0.714286
+          0.5
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.2,
+          "word_overlap": 0.0,
           "character_3gram": 0.0,
           "bm25": 0.0
         },
-        "query_gold_token_edits": 5,
-        "query_gold_token_sequence_ratio": 0.692308,
-        "query_gold_word_jaccard": 0.529412,
+        "query_gold_token_edits": 10,
+        "query_gold_token_sequence_ratio": 0.461538,
+        "query_gold_word_jaccard": 0.3,
         "query_gold_lexical_band_ok": true,
-        "content_preserving_hards": 5
+        "content_preserving_hards": 4
       },
       "provenance": {
         "generator_id": "generator_a",
@@ -83136,8 +83166,8 @@
       },
       "lexical_audit": {
         "gold_word_overlap": 0.428571,
-        "hard_word_overlap_median": 0.678571,
-        "gold_hard_median_gap": 0.25,
+        "hard_word_overlap_median": 0.642857,
+        "gold_hard_median_gap": 0.214286,
         "hards_at_or_above_gold": 8,
         "hard_query_content_recalls": [
           1.0,
@@ -84322,7 +84352,7 @@
         "gold_word_overlap": 0.727273,
         "hard_word_overlap_median": 0.863636,
         "gold_hard_median_gap": 0.136364,
-        "hards_at_or_above_gold": 8,
+        "hards_at_or_above_gold": 7,
         "hard_query_content_recalls": [
           1.0,
           0.9,
@@ -96695,8 +96725,8 @@
           "character_3gram": 0.0,
           "bm25": 0.0
         },
-        "query_gold_token_edits": 8,
-        "query_gold_token_sequence_ratio": 0.521739,
+        "query_gold_token_edits": 10,
+        "query_gold_token_sequence_ratio": 0.434783,
         "query_gold_word_jaccard": 0.352941,
         "query_gold_lexical_band_ok": true,
         "content_preserving_hards": 8
@@ -100129,7 +100159,7 @@
       },
       "template_id": "causal_explanation",
       "critical_lemma": "yaptır",
-      "critical_word_query": "yaptırsaydı",
+      "critical_word_query": "yapılsaydı",
       "critical_word_positive": "yaptırsaydı",
       "feature_delta": "olmadı ama olsaydı ↔ gerçekten oldu",
       "edit_script": {
@@ -100144,7 +100174,7 @@
           "event"
         ]
       },
-      "query": "Doktor kontrolde, Ece zatürre aşısını zamanında yaptırsaydı geçen haftaki ağır enfeksiyon yüzünden hastaneye yatmasının önlenebileceğini açıkladı. Yatışın asıl nedeni aşıdaki gecikmeydi.",
+      "query": "Kontrolde hekim, Ece’nin geciken zatürre aşısı vaktinde yapılsaydı ağır enfeksiyon nedeniyle geçen hafta yatışının önlenebileceğini anlattı. Hastaneye yatışta gecikmenin belirleyici olduğunu söyledi.",
       "context_sentences": [
         "Ece, taburcu olduktan sonra yapılan kontrol görüşmesine kardeşiyle birlikte geldi."
       ],
@@ -100355,30 +100385,30 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.9375,
-        "hard_word_overlap_median": 0.9375,
+        "gold_word_overlap": 0.352941,
+        "hard_word_overlap_median": 0.352941,
         "gold_hard_median_gap": 0.0,
-        "hards_at_or_above_gold": 5,
+        "hards_at_or_above_gold": 7,
         "hard_query_content_recalls": [
-          0.933333,
-          0.866667,
-          1.0,
-          1.0,
-          1.0,
-          1.0,
-          0.866667,
-          1.0
+          0.666667,
+          0.6,
+          0.466667,
+          0.733333,
+          0.733333,
+          0.733333,
+          0.666667,
+          0.733333
         ],
         "tie_aware_gold_top_probability": {
           "word_overlap": 0.0,
           "character_3gram": 0.0,
           "bm25": 0.0
         },
-        "query_gold_token_edits": 13,
-        "query_gold_token_sequence_ratio": 0.682927,
-        "query_gold_word_jaccard": 0.576923,
-        "query_gold_lexical_band_ok": true,
-        "content_preserving_hards": 8
+        "query_gold_token_edits": 24,
+        "query_gold_token_sequence_ratio": 0.238095,
+        "query_gold_word_jaccard": 0.166667,
+        "query_gold_lexical_band_ok": false,
+        "content_preserving_hards": 7
       },
       "provenance": {
         "generator_id": "generator_a",
@@ -103568,7 +103598,7 @@
           "bm25": 0.0
         },
         "query_gold_token_edits": 9,
-        "query_gold_token_sequence_ratio": 0.347826,
+        "query_gold_token_sequence_ratio": 0.434783,
         "query_gold_word_jaccard": 0.352941,
         "query_gold_lexical_band_ok": true,
         "content_preserving_hards": 7
@@ -104176,19 +104206,19 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.571429,
-        "hard_word_overlap_median": 0.571429,
-        "gold_hard_median_gap": 0.0,
-        "hards_at_or_above_gold": 5,
+        "gold_word_overlap": 0.5,
+        "hard_word_overlap_median": 0.4375,
+        "gold_hard_median_gap": 0.0625,
+        "hards_at_or_above_gold": 4,
         "hard_query_content_recalls": [
-          0.333333,
-          0.5,
-          0.5,
-          0.666667,
-          0.666667,
-          0.5,
-          0.333333,
-          0.5
+          0.285714,
+          0.428571,
+          0.285714,
+          0.571429,
+          0.571429,
+          0.428571,
+          0.285714,
+          0.428571
         ],
         "tie_aware_gold_top_probability": {
           "word_overlap": 0.0,
@@ -104196,10 +104226,10 @@
           "bm25": 0.0
         },
         "query_gold_token_edits": 4,
-        "query_gold_token_sequence_ratio": 0.533333,
-        "query_gold_word_jaccard": 0.363636,
+        "query_gold_token_sequence_ratio": 0.5,
+        "query_gold_word_jaccard": 0.333333,
         "query_gold_lexical_band_ok": true,
-        "content_preserving_hards": 2
+        "content_preserving_hards": 0
       },
       "provenance": {
         "generator_id": "generator_a",
@@ -118680,13 +118710,13 @@
       },
       "template_id": "relative_clause",
       "critical_lemma": "onayla",
-      "critical_word_query": "onaylamadığını",
-      "critical_word_positive": "onaylanmadığı",
+      "critical_word_query": "izin vermediği",
+      "critical_word_positive": "onaylanmadığını",
       "feature_delta": "kimin bilgisi, kaynağı ve kutupluluğu",
       "edit_script": {
         "applies": true,
-        "positive_form": "onaylanmadığı",
-        "minimal_negative_form": "onaylandığı",
+        "positive_form": "onaylanmadığını",
+        "minimal_negative_form": "onaylandığını",
         "operation": "yalnız EVID.POSS.NEG biçimini değiştir",
         "changed_feature": "EVID.POSS.NEG",
         "invariants": [
@@ -118695,7 +118725,7 @@
           "event"
         ]
       },
-      "query": "Ekran uyarısından bankanın döviz talimatını onaylamadığını çıkarmış olan Derya bunu bana anlattı.",
+      "query": "Derya, ekrandaki bildirimi görünce döviz talimatına bankanın izin vermediği sonucuna varmış; bunu ben de kendisinden duydum.",
       "context_sentences": [],
       "candidates": [
         {
@@ -118733,12 +118763,12 @@
         },
         {
           "candidate_slot": "positive_01",
-          "critical_sentence": "Derya, bana anlattığına göre, ekrandaki uyarıyı görünce döviz talimatının banka tarafından onaylanmadığı sonucuna varmış.",
-          "critical_word": "onaylanmadığı",
+          "critical_sentence": "Derya, döviz talimatının onaylanmadığını uyarıdan çıkarmış; bunu bana anlatmış.",
+          "critical_word": "onaylanmadığını",
           "role": "positive",
           "subtype": "equivalence_positive",
           "morph_relation": "target_preserved",
-          "text": "Derya, bana anlattığına göre, ekrandaki uyarıyı görünce döviz talimatının banka tarafından onaylanmadığı sonucuna varmış.",
+          "text": "Derya, döviz talimatının onaylanmadığını uyarıdan çıkarmış; bunu bana anlatmış.",
           "id": "family_raw_00988_813817022e_c04",
           "relevance": 1
         },
@@ -118755,12 +118785,12 @@
         },
         {
           "candidate_slot": "hard_01",
-          "critical_sentence": "Derya, bana anlattığına göre, ekrandaki uyarıyı görünce döviz talimatının banka tarafından onaylandığı sonucuna varmış.",
-          "critical_word": "onaylandığı",
+          "critical_sentence": "Derya, döviz talimatının onaylandığını uyarıdan çıkarmış; bunu bana anlatmış.",
+          "critical_word": "onaylandığını",
           "role": "hard_negative",
           "subtype": "minimal_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "Derya, bana anlattığına göre, ekrandaki uyarıyı görünce döviz talimatının banka tarafından onaylandığı sonucuna varmış.",
+          "text": "Derya, döviz talimatının onaylandığını uyarıdan çıkarmış; bunu bana anlatmış.",
           "id": "family_raw_00988_813817022e_c06",
           "relevance": 0
         },
@@ -118907,30 +118937,30 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.166667,
-        "hard_word_overlap_median": 0.166667,
-        "gold_hard_median_gap": 0.0,
-        "hards_at_or_above_gold": 6,
+        "gold_word_overlap": 0.1875,
+        "hard_word_overlap_median": 0.25,
+        "gold_hard_median_gap": 0.0625,
+        "hards_at_or_above_gold": 7,
         "hard_query_content_recalls": [
-          0.363636,
-          0.727273,
-          0.454545,
-          0.545455,
-          0.545455,
-          0.545455,
-          0.545455,
-          0.454545
+          0.384615,
+          0.384615,
+          0.461538,
+          0.538462,
+          0.230769,
+          0.384615,
+          0.538462,
+          0.538462
         ],
         "tie_aware_gold_top_probability": {
           "word_overlap": 0.0,
-          "character_3gram": 1.0,
+          "character_3gram": 0.0,
           "bm25": 0.0
         },
-        "query_gold_token_edits": 11,
-        "query_gold_token_sequence_ratio": 0.090909,
-        "query_gold_word_jaccard": 0.1,
+        "query_gold_token_edits": 13,
+        "query_gold_token_sequence_ratio": 0.24,
+        "query_gold_word_jaccard": 0.136364,
         "query_gold_lexical_band_ok": true,
-        "content_preserving_hards": 1
+        "content_preserving_hards": 0
       },
       "provenance": {
         "generator_id": "generator_a",
@@ -119520,7 +119550,7 @@
           0.9,
           0.7,
           0.8,
-          0.9,
+          0.8,
           0.9,
           0.6,
           0.8,
@@ -123917,23 +123947,23 @@
       },
       "lexical_audit": {
         "gold_word_overlap": 0.714286,
-        "hard_word_overlap_median": 0.714286,
-        "gold_hard_median_gap": 0.0,
-        "hards_at_or_above_gold": 5,
+        "hard_word_overlap_median": 0.642857,
+        "gold_hard_median_gap": 0.071429,
+        "hards_at_or_above_gold": 3,
         "hard_query_content_recalls": [
-          0.769231,
+          0.615385,
           0.769231,
           0.692308,
           0.615385,
-          0.769231,
+          0.692308,
           0.769231,
           0.769231,
           0.692308
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.166667,
+          "word_overlap": 0.25,
           "character_3gram": 0.0,
-          "bm25": 0.166667
+          "bm25": 0.25
         },
         "query_gold_token_edits": 10,
         "query_gold_token_sequence_ratio": 0.48,
@@ -133129,7 +133159,7 @@
         "gold_word_overlap": 0.7,
         "hard_word_overlap_median": 0.7,
         "gold_hard_median_gap": 0.0,
-        "hards_at_or_above_gold": 7,
+        "hards_at_or_above_gold": 6,
         "hard_query_content_recalls": [
           0.777778,
           0.666667,
@@ -133138,18 +133168,18 @@
           0.777778,
           0.777778,
           0.666667,
-          0.666667
+          0.444444
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.125,
+          "word_overlap": 0.142857,
           "character_3gram": 0.0,
-          "bm25": 0.166667
+          "bm25": 0.2
         },
         "query_gold_token_edits": 5,
         "query_gold_token_sequence_ratio": 0.631579,
         "query_gold_word_jaccard": 0.583333,
         "query_gold_lexical_band_ok": true,
-        "content_preserving_hards": 7
+        "content_preserving_hards": 6
       },
       "provenance": {
         "generator_id": "generator_a",
@@ -139532,14 +139562,14 @@
       "query_sentence_count": 1,
       "passage_sentence_count": 3,
       "critical_sentence_position": 2,
-      "family_mode": "controlled_diverse",
+      "family_mode": "strict_minimal",
       "query_expression": "semantic_paraphrase",
       "query_gold_lexical_band": "low",
       "hard_profile": [
         {
           "slot": "hard_01",
-          "subtype": "controlled_morph_negative",
-          "focus": "aynı olay ve hedef karşıtlık, farklı doğal sözdizimi"
+          "subtype": "minimal_morph_negative",
+          "focus": "yalnız hedef morfolojik karşıtlık"
         },
         {
           "slot": "hard_02",
@@ -139577,7 +139607,7 @@
           "focus": "hedef biçim yanlış olay veya sözcüğe bağlı"
         }
       ],
-      "strict_minimal_pair": false,
+      "strict_minimal_pair": true,
       "generator_id": "generator_a",
       "semantic_frame_id": "frame_01054",
       "semantic_profile": {
@@ -139612,12 +139642,16 @@
       "critical_word_positive": "tüneldedir",
       "feature_delta": "çıkarım/tahmin ↔ doğrudan bilgi",
       "edit_script": {
-        "applies": false,
-        "positive_form": "",
-        "minimal_negative_form": "",
-        "operation": "",
-        "changed_feature": "",
-        "invariants": []
+        "applies": true,
+        "positive_form": "tüneldedir",
+        "minimal_negative_form": "tüneldeydi",
+        "operation": "yalnız PRSM biçimini değiştir",
+        "changed_feature": "PRSM",
+        "invariants": [
+          "lemma",
+          "token_order",
+          "event"
+        ]
       },
       "query": "Muhabir, denetim ekibinin tünelde olduğu kanısına vardı.",
       "context_sentences": [
@@ -139682,12 +139716,12 @@
         },
         {
           "candidate_slot": "hard_01",
-          "critical_sentence": "Muhabir, denetim ekibini tünelde bizzat gördüğünü söyledi.",
-          "critical_word": "tünelde",
+          "critical_sentence": "Muhabir, girişteki araçlara bakıp denetim ekibi tüneldeydi, dedi.",
+          "critical_word": "tüneldeydi",
           "role": "hard_negative",
-          "subtype": "controlled_morph_negative",
+          "subtype": "minimal_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "Tünelin girişinde gece boyunca bakım araçları bekledi. Muhabir, denetim ekibini tünelde bizzat gördüğünü söyledi. Yetkililer bölgedeki ulaşımın kontrollü sağlandığını açıkladı.",
+          "text": "Tünelin girişinde gece boyunca bakım araçları bekledi. Muhabir, girişteki araçlara bakıp denetim ekibi tüneldeydi, dedi. Yetkililer bölgedeki ulaşımın kontrollü sağlandığını açıkladı.",
           "id": "family_raw_01054_edcd117a79_c06",
           "relevance": 0
         },
@@ -139704,12 +139738,12 @@
         },
         {
           "candidate_slot": "positive_01",
-          "critical_sentence": "Muhabir, girişteki araçlara bakıp “Denetim ekibi tüneldedir,” diye tahminde bulundu.",
+          "critical_sentence": "Muhabir, girişteki araçlara bakıp denetim ekibi tüneldedir, dedi.",
           "critical_word": "tüneldedir",
           "role": "positive",
           "subtype": "equivalence_positive",
           "morph_relation": "target_preserved",
-          "text": "Tünelin girişinde gece boyunca bakım araçları bekledi. Muhabir, girişteki araçlara bakıp “Denetim ekibi tüneldedir,” diye tahminde bulundu. Yetkililer bölgedeki ulaşımın kontrollü sağlandığını açıkladı.",
+          "text": "Tünelin girişinde gece boyunca bakım araçları bekledi. Muhabir, girişteki araçlara bakıp denetim ekibi tüneldedir, dedi. Yetkililer bölgedeki ulaşımın kontrollü sağlandığını açıkladı.",
           "id": "family_raw_01054_edcd117a79_c08",
           "relevance": 1
         },
@@ -139829,8 +139863,8 @@
       },
       "lexical_audit": {
         "gold_word_overlap": 0.285714,
-        "hard_word_overlap_median": 0.428571,
-        "gold_hard_median_gap": 0.142857,
+        "hard_word_overlap_median": 0.357143,
+        "gold_hard_median_gap": 0.071429,
         "hards_at_or_above_gold": 7,
         "hard_query_content_recalls": [
           0.857143,
@@ -140413,7 +140447,7 @@
         "gold_hard_median_gap": 0.1,
         "hards_at_or_above_gold": 2,
         "hard_query_content_recalls": [
-          0.8,
+          0.7,
           0.7,
           0.8,
           0.8,
@@ -141616,15 +141650,15 @@
       },
       "lexical_audit": {
         "gold_word_overlap": 0.75,
-        "hard_word_overlap_median": 0.625,
-        "gold_hard_median_gap": 0.125,
-        "hards_at_or_above_gold": 3,
+        "hard_word_overlap_median": 0.708333,
+        "gold_hard_median_gap": 0.041667,
+        "hards_at_or_above_gold": 4,
         "hard_query_content_recalls": [
           1.0,
           0.818182,
           0.818182,
           0.909091,
-          0.727273,
+          0.818182,
           0.727273,
           0.727273,
           0.818182
@@ -143937,12 +143971,12 @@
         },
         {
           "candidate_slot": "hard_05",
-          "critical_sentence": "İndirime giren seramik kupaların dün sepette kaldığını sanmıştım, fakat hiç sepete eklenmediklerini fark ettim.",
-          "critical_word": "sepette",
+          "critical_sentence": "İndirimli seramik kupaların alışveriş sepetine hiç eklenmediğini fark ettim.",
+          "critical_word": "sepetine",
           "role": "hard_negative",
           "subtype": "state_participant_time_trap",
           "morph_relation": "target_preserved",
-          "text": "İndirime giren seramik kupaların dün sepette kaldığını sanmıştım, fakat hiç sepete eklenmediklerini fark ettim.",
+          "text": "İndirimli seramik kupaların alışveriş sepetine hiç eklenmediğini fark ettim.",
           "id": "family_raw_01069_0fda56ada1_c07",
           "relevance": 0
         },
@@ -144074,15 +144108,15 @@
       },
       "lexical_audit": {
         "gold_word_overlap": 0.5,
-        "hard_word_overlap_median": 0.65,
-        "gold_hard_median_gap": 0.15,
+        "hard_word_overlap_median": 0.55,
+        "gold_hard_median_gap": 0.05,
         "hards_at_or_above_gold": 6,
         "hard_query_content_recalls": [
           0.7,
           0.8,
           0.7,
           0.6,
-          0.8,
+          0.7,
           0.8,
           0.8,
           0.6
@@ -145294,30 +145328,30 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.636364,
-        "hard_word_overlap_median": 0.636364,
+        "gold_word_overlap": 0.8,
+        "hard_word_overlap_median": 0.8,
         "gold_hard_median_gap": 0.0,
-        "hards_at_or_above_gold": 6,
+        "hards_at_or_above_gold": 5,
         "hard_query_content_recalls": [
-          0.454545,
-          0.454545,
-          0.727273,
-          0.636364,
-          0.636364,
-          0.727273,
-          0.636364,
-          0.636364
+          0.6,
+          0.6,
+          0.7,
+          0.8,
+          0.8,
+          0.9,
+          0.8,
+          0.8
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.0,
+          "word_overlap": 0.166667,
           "character_3gram": 0.0,
-          "bm25": 0.0
+          "bm25": 0.25
         },
-        "query_gold_token_edits": 7,
-        "query_gold_token_sequence_ratio": 0.608696,
-        "query_gold_word_jaccard": 0.4375,
-        "query_gold_lexical_band_ok": true,
-        "content_preserving_hards": 6
+        "query_gold_token_edits": 5,
+        "query_gold_token_sequence_ratio": 0.727273,
+        "query_gold_word_jaccard": 0.571429,
+        "query_gold_lexical_band_ok": false,
+        "content_preserving_hards": 8
       },
       "provenance": {
         "generator_id": "generator_a",
@@ -147120,7 +147154,7 @@
           0.5,
           0.5,
           0.5,
-          0.625,
+          0.875,
           0.625,
           0.5,
           0.625,
@@ -147507,7 +147541,7 @@
       },
       "template_id": "coordinated_events",
       "critical_lemma": "başkan",
-      "critical_word_query": "başkanlık",
+      "critical_word_query": "başkanlığına",
       "critical_word_positive": "başkanlığını",
       "feature_delta": "soyut görev/nitelik ↔ somut varlık",
       "edit_script": {
@@ -147522,7 +147556,7 @@
           "event"
         ]
       },
-      "query": "Meclis, kurulun başkanlık görevine ilişkin onay verdiğini toplantı tutanağına geçirdi.",
+      "query": "Meclis, kurulun başkanlığına onay verdiğini toplantı tutanağına yazdı.",
       "context_sentences": [],
       "candidates": [
         {
@@ -147732,29 +147766,29 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.545455,
-        "hard_word_overlap_median": 0.545455,
+        "gold_word_overlap": 0.5,
+        "hard_word_overlap_median": 0.5,
         "gold_hard_median_gap": 0.0,
-        "hards_at_or_above_gold": 5,
+        "hards_at_or_above_gold": 7,
         "hard_query_content_recalls": [
           0.5,
-          0.6,
-          0.6,
-          0.6,
-          0.6,
-          0.6,
+          0.625,
+          0.625,
+          0.625,
+          0.625,
+          0.625,
           0.5,
-          0.6
+          0.625
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.166667,
-          "character_3gram": 0.5,
-          "bm25": 0.2
+          "word_overlap": 0.125,
+          "character_3gram": 1.0,
+          "bm25": 0.0
         },
-        "query_gold_token_edits": 7,
-        "query_gold_token_sequence_ratio": 0.47619,
-        "query_gold_word_jaccard": 0.4,
-        "query_gold_lexical_band_ok": true,
+        "query_gold_token_edits": 6,
+        "query_gold_token_sequence_ratio": 0.444444,
+        "query_gold_word_jaccard": 0.285714,
+        "query_gold_lexical_band_ok": false,
         "content_preserving_hards": 6
       },
       "provenance": {
@@ -161465,7 +161499,7 @@
       },
       "template_id": "relative_clause",
       "critical_lemma": "yapıl",
-      "critical_word_query": "satmadığını",
+      "critical_word_query": "satılmadığını",
       "critical_word_positive": "yapılmadığı",
       "feature_delta": "kimin bilgisi, kaynağı ve kutupluluğu",
       "edit_script": {
@@ -161480,7 +161514,7 @@
           "event"
         ]
       },
-      "query": "Habere göre denetçi, pazaryerinin geri çağırdığı şarj cihazlarını mağazanın satmadığını öğrenmiş.",
+      "query": "İncelemeyi yürüten denetçi, platformca geri istenen şarj cihazlarının mağaza tarafından alıcılara satılmadığını haberden öğrenmiş.",
       "context_sentences": [
         "Platform, inceleme süresince ilgili ürün sayfalarını erişime kapattı.",
         "Şirket, müşterilere iade takviminin ayrıca duyurulacağını açıkladı."
@@ -161695,30 +161729,30 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.181818,
-        "hard_word_overlap_median": 0.181818,
-        "gold_hard_median_gap": 0.0,
-        "hards_at_or_above_gold": 7,
+        "gold_word_overlap": 0.5,
+        "hard_word_overlap_median": 0.607143,
+        "gold_hard_median_gap": 0.107143,
+        "hards_at_or_above_gold": 8,
         "hard_query_content_recalls": [
-          0.545455,
-          0.363636,
-          0.545455,
-          0.545455,
-          0.545455,
-          0.545455,
-          0.545455,
-          0.545455
+          0.857143,
+          0.714286,
+          0.857143,
+          0.857143,
+          0.785714,
+          0.714286,
+          0.714286,
+          0.714286
         ],
         "tie_aware_gold_top_probability": {
           "word_overlap": 0.0,
           "character_3gram": 0.0,
           "bm25": 0.0
         },
-        "query_gold_token_edits": 13,
-        "query_gold_token_sequence_ratio": 0.153846,
-        "query_gold_word_jaccard": 0.083333,
+        "query_gold_token_edits": 11,
+        "query_gold_token_sequence_ratio": 0.344828,
+        "query_gold_word_jaccard": 0.318182,
         "query_gold_lexical_band_ok": true,
-        "content_preserving_hards": 0
+        "content_preserving_hards": 8
       },
       "provenance": {
         "generator_id": "generator_a",
@@ -164755,30 +164789,30 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.888889,
-        "hard_word_overlap_median": 0.833333,
-        "gold_hard_median_gap": 0.055556,
+        "gold_word_overlap": 0.875,
+        "hard_word_overlap_median": 0.8125,
+        "gold_hard_median_gap": 0.0625,
         "hards_at_or_above_gold": 4,
         "hard_query_content_recalls": [
           1.0,
-          0.875,
-          0.75,
+          0.857143,
+          0.571429,
           1.0,
-          0.875,
-          0.875,
-          0.75,
-          0.875
+          0.857143,
+          0.857143,
+          0.714286,
+          0.857143
         ],
         "tie_aware_gold_top_probability": {
           "word_overlap": 0.0,
           "character_3gram": 0.0,
           "bm25": 0.0
         },
-        "query_gold_token_edits": 14,
-        "query_gold_token_sequence_ratio": 0.444444,
-        "query_gold_word_jaccard": 0.444444,
+        "query_gold_token_edits": 9,
+        "query_gold_token_sequence_ratio": 0.583333,
+        "query_gold_word_jaccard": 0.466667,
         "query_gold_lexical_band_ok": false,
-        "content_preserving_hards": 8
+        "content_preserving_hards": 7
       },
       "provenance": {
         "generator_id": "generator_a",
@@ -168813,7 +168847,7 @@
       },
       "template_id": "contrastive_statement",
       "critical_lemma": "yap",
-      "critical_word_query": "yapıldığı zaman",
+      "critical_word_query": "olduğunda",
       "critical_word_positive": "yapılınca",
       "feature_delta": "olay gerçekleşince ↔ olaydan bağımsız",
       "edit_script": {
@@ -168824,7 +168858,7 @@
         "changed_feature": "",
         "invariants": []
       },
-      "query": "Belediye, pazar yeri tahsis ücretini denetim yapıldığı zaman artırıyor, denetim yoksa eski tarifeyi sürdürüyor.",
+      "query": "Belediye pazar yeri tahsis bedelini denetim olduğunda yükseltiyor, yokluğunda önceki tarifeye bağlı kalıyor.",
       "context_sentences": [
         "Esnaf, yeni tarifenin hangi durumda uygulanacağını belediyeden öğrenmek istedi.",
         "Duyuru pazar yeri girişindeki panoya asıldı."
@@ -169035,30 +169069,30 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.769231,
-        "hard_word_overlap_median": 0.692308,
-        "gold_hard_median_gap": 0.076923,
-        "hards_at_or_above_gold": 3,
+        "gold_word_overlap": 0.384615,
+        "hard_word_overlap_median": 0.384615,
+        "gold_hard_median_gap": 0.0,
+        "hards_at_or_above_gold": 7,
         "hard_query_content_recalls": [
-          0.846154,
-          0.538462,
-          0.846154,
-          0.846154,
-          0.846154,
-          0.846154,
-          0.846154,
-          0.615385
+          0.461538,
+          0.384615,
+          0.461538,
+          0.461538,
+          0.461538,
+          0.461538,
+          0.461538,
+          0.384615
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.25,
+          "word_overlap": 0.125,
           "character_3gram": 0.0,
-          "bm25": 0.5
+          "bm25": 0.0
         },
-        "query_gold_token_edits": 6,
-        "query_gold_token_sequence_ratio": 0.666667,
-        "query_gold_word_jaccard": 0.666667,
-        "query_gold_lexical_band_ok": true,
-        "content_preserving_hards": 7
+        "query_gold_token_edits": 11,
+        "query_gold_token_sequence_ratio": 0.307692,
+        "query_gold_word_jaccard": 0.25,
+        "query_gold_lexical_band_ok": false,
+        "content_preserving_hards": 0
       },
       "provenance": {
         "generator_id": "generator_a",
@@ -169633,7 +169667,7 @@
         "gold_hard_median_gap": 0.0,
         "hards_at_or_above_gold": 6,
         "hard_query_content_recalls": [
-          0.8,
+          0.7,
           0.7,
           0.7,
           0.7,
@@ -175865,7 +175899,7 @@
         "gold_hard_median_gap": 0.05,
         "hards_at_or_above_gold": 4,
         "hard_query_content_recalls": [
-          0.777778,
+          0.666667,
           0.777778,
           0.777778,
           0.888889,
@@ -229850,7 +229884,7 @@
       "query_sentence_count": 1,
       "passage_sentence_count": 3,
       "critical_sentence_position": 2,
-      "family_mode": "controlled_diverse",
+      "family_mode": "strict_minimal",
       "query_expression": "morph_explicit",
       "query_gold_lexical_band": "low",
       "hard_profile": [
@@ -229895,7 +229929,7 @@
           "focus": "geçerli hedef biçim yanlış olay veya sözcüğe bağlı"
         }
       ],
-      "strict_minimal_pair": false,
+      "strict_minimal_pair": true,
       "generator_id": "generator_b",
       "semantic_frame_id": "frame_00734",
       "semantic_profile": {
@@ -229921,13 +229955,13 @@
       },
       "template_id": "event_report",
       "critical_lemma": "firma",
-      "critical_word_query": "deposuna",
+      "critical_word_query": "depoya",
       "critical_word_positive": "deposuna",
       "feature_delta": "aynı yönelme işlevi, kaynaştırmalı yüzey",
       "edit_script": {
-        "applies": false,
-        "positive_form": "firmaya",
-        "minimal_negative_form": "firmadan",
+        "applies": true,
+        "positive_form": "deposuna",
+        "minimal_negative_form": "deposundan",
         "operation": "yalnız ALLO.DAT biçimini değiştir",
         "changed_feature": "ALLO.DAT",
         "invariants": [
@@ -229936,7 +229970,7 @@
           "event"
         ]
       },
-      "query": "İadesi onaylanan kusurlu buharlı ütü, anlaşmalı lojistik şirketin iade deposuna gönderildi.",
+      "query": "Onaydan sonra sorunlu buharlı ütü, anlaşmalı taşıyıcının iadeleri kabul ettiği depoya sevk edildi.",
       "context_sentences": [
         "Müşteri, 14 Mart tarihli siparişle aldığı ürünün ilk kullanımda buhar sızdırdığını iade formunda belirtti.",
         "İşleme ilişkin tüm yazışmalar müşteri hesabının sipariş geçmişinde saklandı."
@@ -229999,12 +230033,12 @@
         },
         {
           "candidate_slot": "hard_01",
-          "critical_sentence": "İade başvurusu kabul edilince arızalı buharlı ütü, firmanın iade deposundan müşterinin evine yollandı.",
+          "critical_sentence": "İade başvurusunun kabulünün ardından arızalı buharlı ütü, sözleşmeli lojistik firmanın iade deposundan yollandı.",
           "critical_word": "deposundan",
           "role": "hard_negative",
           "subtype": "minimal_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "Müşteri, 14 Mart tarihli siparişle aldığı ürünün ilk kullanımda buhar sızdırdığını iade formunda belirtti. İade başvurusu kabul edilince arızalı buharlı ütü, firmanın iade deposundan müşterinin evine yollandı. İşleme ilişkin tüm yazışmalar müşteri hesabının sipariş geçmişinde saklandı.",
+          "text": "Müşteri, 14 Mart tarihli siparişle aldığı ürünün ilk kullanımda buhar sızdırdığını iade formunda belirtti. İade başvurusunun kabulünün ardından arızalı buharlı ütü, sözleşmeli lojistik firmanın iade deposundan yollandı. İşleme ilişkin tüm yazışmalar müşteri hesabının sipariş geçmişinde saklandı.",
           "id": "family_raw_00734_1e4be111e8_c06",
           "relevance": 0
         },
@@ -230043,12 +230077,12 @@
         },
         {
           "candidate_slot": "positive_01",
-          "critical_sentence": "İade başvurusu kabul edilince arızalı buharlı ütü, anlaşmalı firmanın iade deposuna yollandı.",
+          "critical_sentence": "İade başvurusunun kabulünün ardından arızalı buharlı ütü, sözleşmeli lojistik firmanın iade deposuna yollandı.",
           "critical_word": "deposuna",
           "role": "positive",
           "subtype": "equivalence_positive",
           "morph_relation": "allomorph_equivalent",
-          "text": "Müşteri, 14 Mart tarihli siparişle aldığı ürünün ilk kullanımda buhar sızdırdığını iade formunda belirtti. İade başvurusu kabul edilince arızalı buharlı ütü, anlaşmalı firmanın iade deposuna yollandı. İşleme ilişkin tüm yazışmalar müşteri hesabının sipariş geçmişinde saklandı.",
+          "text": "Müşteri, 14 Mart tarihli siparişle aldığı ürünün ilk kullanımda buhar sızdırdığını iade formunda belirtti. İade başvurusunun kabulünün ardından arızalı buharlı ütü, sözleşmeli lojistik firmanın iade deposuna yollandı. İşleme ilişkin tüm yazışmalar müşteri hesabının sipariş geçmişinde saklandı.",
           "id": "family_raw_00734_1e4be111e8_c10",
           "relevance": 1
         },
@@ -230145,28 +230179,28 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.363636,
-        "hard_word_overlap_median": 0.363636,
+        "gold_word_overlap": 0.153846,
+        "hard_word_overlap_median": 0.153846,
         "gold_hard_median_gap": 0.0,
         "hards_at_or_above_gold": 6,
         "hard_query_content_recalls": [
-          0.3,
-          0.3,
-          0.3,
-          0.3,
-          0.2,
-          0.3,
-          0.3,
-          0.3
+          0.181818,
+          0.181818,
+          0.181818,
+          0.181818,
+          0.090909,
+          0.181818,
+          0.181818,
+          0.181818
         ],
         "tie_aware_gold_top_probability": {
           "word_overlap": 0.142857,
           "character_3gram": 0.0,
-          "bm25": 0.333333
+          "bm25": 0.0
         },
-        "query_gold_token_edits": 10,
-        "query_gold_token_sequence_ratio": 0.272727,
-        "query_gold_word_jaccard": 0.222222,
+        "query_gold_token_edits": 13,
+        "query_gold_token_sequence_ratio": 0.153846,
+        "query_gold_word_jaccard": 0.086957,
         "query_gold_lexical_band_ok": true,
         "content_preserving_hards": 0
       },
@@ -277387,7 +277421,7 @@
       "query_sentence_count": 1,
       "passage_sentence_count": 3,
       "critical_sentence_position": 1,
-      "family_mode": "controlled_diverse",
+      "family_mode": "strict_minimal",
       "query_expression": "semantic_paraphrase",
       "query_gold_lexical_band": "high",
       "hard_profile": [
@@ -277432,7 +277466,7 @@
           "focus": "ek zincirinin kapsamı veya bağlanması yanlış"
         }
       ],
-      "strict_minimal_pair": false,
+      "strict_minimal_pair": true,
       "generator_id": "generator_b",
       "semantic_frame_id": "frame_00875",
       "semantic_profile": {
@@ -277472,9 +277506,9 @@
       "critical_word_positive": "velilerine",
       "feature_delta": "kaç tane, kimin ve yön/konum birlikte",
       "edit_script": {
-        "applies": false,
+        "applies": true,
         "positive_form": "velilerine",
-        "minimal_negative_form": "velilerimize",
+        "minimal_negative_form": "öğretmenlerine",
         "operation": "yalnız PL.POSS.CASE biçimini değiştir",
         "changed_feature": "PL.POSS.CASE",
         "invariants": [
@@ -277502,12 +277536,12 @@
         },
         {
           "candidate_slot": "hard_05",
-          "critical_sentence": "Karneler, kurul kararı uyarınca öğrencilerin kendilerine değil velilerine elden teslim edilecek.",
-          "critical_word": "edilecek",
+          "critical_sentence": "Karneler velilere elden teslim edilmedi; kurul bunların daha sonra postalanmasına karar verdi.",
+          "critical_word": "edilmedi",
           "role": "hard_negative",
           "subtype": "state_participant_time_trap",
           "morph_relation": "target_preserved",
-          "text": "Karneler, kurul kararı uyarınca öğrencilerin kendilerine değil velilerine elden teslim edilecek. Dönem sonu işlemleri Atatürk Ortaokulu öğretmenler kurulunun 14 Haziran tarihli toplantısında görüşülmüştür. Teslim tutanakları sınıf rehber öğretmenlerince imzalanarak müdürlük arşivine kaldırılmıştır.",
+          "text": "Karneler velilere elden teslim edilmedi; kurul bunların daha sonra postalanmasına karar verdi. Dönem sonu işlemleri Atatürk Ortaokulu öğretmenler kurulunun 14 Haziran tarihli toplantısında görüşülmüştür. Teslim tutanakları sınıf rehber öğretmenlerince imzalanarak müdürlük arşivine kaldırılmıştır.",
           "id": "family_raw_00875_2d82df23be_c02",
           "relevance": 0
         },
@@ -277579,23 +277613,23 @@
         },
         {
           "candidate_slot": "hard_01",
-          "critical_sentence": "Karneler, kurul kararı gereğince öğrencilerin velilerine değil, öğretmenlerine elden teslim edildi.",
+          "critical_sentence": "Karneler, kurul kararı gereğince öğrencilerin kendilerine değil öğretmenlerine elden teslim edildi.",
           "critical_word": "öğretmenlerine",
           "role": "hard_negative",
           "subtype": "minimal_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "Karneler, kurul kararı gereğince öğrencilerin velilerine değil, öğretmenlerine elden teslim edildi. Dönem sonu işlemleri Atatürk Ortaokulu öğretmenler kurulunun 14 Haziran tarihli toplantısında görüşülmüştür. Teslim tutanakları sınıf rehber öğretmenlerince imzalanarak müdürlük arşivine kaldırılmıştır.",
+          "text": "Karneler, kurul kararı gereğince öğrencilerin kendilerine değil öğretmenlerine elden teslim edildi. Dönem sonu işlemleri Atatürk Ortaokulu öğretmenler kurulunun 14 Haziran tarihli toplantısında görüşülmüştür. Teslim tutanakları sınıf rehber öğretmenlerince imzalanarak müdürlük arşivine kaldırılmıştır.",
           "id": "family_raw_00875_2d82df23be_c09",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_03",
-          "critical_sentence": "Karne, kurul kararı gereğince öğrencinin kendisine değil velisine elden teslim edildi.",
-          "critical_word": "öğrencinin",
+          "critical_sentence": "Kurul kararına rağmen, yalnız bir öğrencinin karnesi velisine elden verildi; kalan karneler teslim edilmedi.",
+          "critical_word": "velisine",
           "role": "hard_negative",
           "subtype": "related_feature_negative",
           "morph_relation": "feature_changed",
-          "text": "Karne, kurul kararı gereğince öğrencinin kendisine değil velisine elden teslim edildi. Dönem sonu işlemleri Atatürk Ortaokulu öğretmenler kurulunun 14 Haziran tarihli toplantısında görüşülmüştür. Teslim tutanakları sınıf rehber öğretmenlerince imzalanarak müdürlük arşivine kaldırılmıştır.",
+          "text": "Kurul kararına rağmen, yalnız bir öğrencinin karnesi velisine elden verildi; kalan karneler teslim edilmedi. Dönem sonu işlemleri Atatürk Ortaokulu öğretmenler kurulunun 14 Haziran tarihli toplantısında görüşülmüştür. Teslim tutanakları sınıf rehber öğretmenlerince imzalanarak müdürlük arşivine kaldırılmıştır.",
           "id": "family_raw_00875_2d82df23be_c10",
           "relevance": 0
         },
@@ -277699,21 +277733,21 @@
       },
       "lexical_audit": {
         "gold_word_overlap": 0.692308,
-        "hard_word_overlap_median": 0.692308,
-        "gold_hard_median_gap": 0.0,
-        "hards_at_or_above_gold": 5,
+        "hard_word_overlap_median": 0.576923,
+        "gold_hard_median_gap": 0.115385,
+        "hards_at_or_above_gold": 4,
         "hard_query_content_recalls": [
-          0.818182,
+          0.454545,
           0.818182,
           0.454545,
           0.818182,
           0.545455,
           0.818182,
-          0.909091,
+          0.636364,
           0.818182
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.166667,
+          "word_overlap": 0.2,
           "character_3gram": 0.0,
           "bm25": 0.0
         },
@@ -277721,7 +277755,7 @@
         "query_gold_token_sequence_ratio": 0.666667,
         "query_gold_word_jaccard": 0.6,
         "query_gold_lexical_band_ok": true,
-        "content_preserving_hards": 6
+        "content_preserving_hards": 5
       },
       "provenance": {
         "generator_id": "generator_b",
@@ -370857,7 +370891,7 @@
       "query_sentence_count": 1,
       "passage_sentence_count": 2,
       "critical_sentence_position": 1,
-      "family_mode": "controlled_diverse",
+      "family_mode": "strict_minimal",
       "query_expression": "semantic_paraphrase",
       "query_gold_lexical_band": "medium",
       "hard_profile": [
@@ -370902,7 +370936,7 @@
           "focus": "ek zincirinin kapsamı veya bağlanması yanlış"
         }
       ],
-      "strict_minimal_pair": false,
+      "strict_minimal_pair": true,
       "generator_id": "generator_b",
       "semantic_frame_id": "frame_01149",
       "semantic_profile": {
@@ -370937,9 +370971,9 @@
       "critical_word_positive": "paylaştıran",
       "feature_delta": "karşılıklı yapma ↔ karşılıklı yaptırma",
       "edit_script": {
-        "applies": false,
+        "applies": true,
         "positive_form": "paylaştıran",
-        "minimal_negative_form": "paylaşan",
+        "minimal_negative_form": "paylaştırmayan",
         "operation": "yalnız RECP.CAUS biçimini değiştir",
         "changed_feature": "RECP.CAUS",
         "invariants": [
@@ -370948,7 +370982,7 @@
           "event"
         ]
       },
-      "query": "Annem babamın kart borcunu Mert ile Can arasında bölüştürdü ve son taksiti bu ay kendisi ödedi.",
+      "query": "Annem babamın kart borcunu Mert ile Can'a ayrı paylar düşecek biçimde bölüştürdü; son ödemeyi de bu ay kendisi yaptı.",
       "context_sentences": [
         "Bankanın gönderdiği ekstrede gecikme faizi de ayrıca gösteriliyordu."
       ],
@@ -370988,23 +371022,23 @@
         },
         {
           "candidate_slot": "hard_05",
-          "critical_sentence": "Babamın kart borcunu bölüşen Mert ile annem, son ödemeyi bu ay yaptı.",
-          "critical_word": "bölüşen",
+          "critical_sentence": "Babamın kart borcunu bu ay Can ile annem aralarında bölüştü; Mert pay almadı ve son ödemeyi Can yaptı.",
+          "critical_word": "bölüştü",
           "role": "hard_negative",
           "subtype": "state_participant_time_trap",
           "morph_relation": "target_preserved",
-          "text": "Babamın kart borcunu bölüşen Mert ile annem, son ödemeyi bu ay yaptı. Bankanın gönderdiği ekstrede gecikme faizi de ayrıca gösteriliyordu.",
+          "text": "Babamın kart borcunu bu ay Can ile annem aralarında bölüştü; Mert pay almadı ve son ödemeyi Can yaptı. Bankanın gönderdiği ekstrede gecikme faizi de ayrıca gösteriliyordu.",
           "id": "family_raw_01149_799c18a52f_c04",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_03",
-          "critical_sentence": "Babamın kart borcunu taksitlere bölen Mert ile Can, son ödemeyi bu ay yaptı.",
-          "critical_word": "bölen",
+          "critical_sentence": "Babamın kart borcunu bu ay Mert ile Can arasında annem paylaştırdı, ancak son ödemeyi Mert yaptı.",
+          "critical_word": "paylaştırdı",
           "role": "hard_negative",
           "subtype": "related_feature_negative",
           "morph_relation": "feature_changed",
-          "text": "Babamın kart borcunu taksitlere bölen Mert ile Can, son ödemeyi bu ay yaptı. Bankanın gönderdiği ekstrede gecikme faizi de ayrıca gösteriliyordu.",
+          "text": "Babamın kart borcunu bu ay Mert ile Can arasında annem paylaştırdı, ancak son ödemeyi Mert yaptı. Bankanın gönderdiği ekstrede gecikme faizi de ayrıca gösteriliyordu.",
           "id": "family_raw_01149_799c18a52f_c05",
           "relevance": 0
         },
@@ -371021,23 +371055,23 @@
         },
         {
           "candidate_slot": "hard_01",
-          "critical_sentence": "Annem babamın kart borcunu Mert ile Can arasında bölüştürmedi; borcun tamamını kendisi üstlenip son taksiti bu ay ödedi.",
-          "critical_word": "bölüştürmedi",
+          "critical_sentence": "Babamın kart borcunu Mert ile Can arasında paylaştırmayan annem, son ödemeyi bu ay yaptı.",
+          "critical_word": "paylaştırmayan",
           "role": "hard_negative",
           "subtype": "minimal_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "Annem babamın kart borcunu Mert ile Can arasında bölüştürmedi; borcun tamamını kendisi üstlenip son taksiti bu ay ödedi. Bankanın gönderdiği ekstrede gecikme faizi de ayrıca gösteriliyordu.",
+          "text": "Babamın kart borcunu Mert ile Can arasında paylaştırmayan annem, son ödemeyi bu ay yaptı. Bankanın gönderdiği ekstrede gecikme faizi de ayrıca gösteriliyordu.",
           "id": "family_raw_01149_799c18a52f_c07",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_06",
-          "critical_sentence": "Babamın kart borcunu bölüşen Mert ile Can, son ödemeyi bu ay da yapamadı.",
-          "critical_word": "bölüşen",
+          "critical_sentence": "Babamın kart borcunu Mert ile Can arasında annem paylaştırdı ama son ödemeyi bu ay yapamadı.",
+          "critical_word": "paylaştırdı",
           "role": "hard_negative",
           "subtype": "close_paraphrase_wrong_meaning",
           "morph_relation": "target_preserved",
-          "text": "Babamın kart borcunu bölüşen Mert ile Can, son ödemeyi bu ay da yapamadı. Bankanın gönderdiği ekstrede gecikme faizi de ayrıca gösteriliyordu.",
+          "text": "Babamın kart borcunu Mert ile Can arasında annem paylaştırdı ama son ödemeyi bu ay yapamadı. Bankanın gönderdiği ekstrede gecikme faizi de ayrıca gösteriliyordu.",
           "id": "family_raw_01149_799c18a52f_c08",
           "relevance": 0
         },
@@ -371054,12 +371088,12 @@
         },
         {
           "candidate_slot": "hard_02",
-          "critical_sentence": "Babamın kart borcunu bölüşmeyen Mert ile Can, son ödemeyi bu ay yaptı.",
-          "critical_word": "bölüşmeyen",
+          "critical_sentence": "Babamın kart borcunu Mert ile Can arasında annem değil babam paylaştırdı, son ödemeyi de bu ay babam yaptı.",
+          "critical_word": "paylaştırdı",
           "role": "hard_negative",
           "subtype": "same_lemma_wrong_inflection",
           "morph_relation": "wrong_inflection",
-          "text": "Babamın kart borcunu bölüşmeyen Mert ile Can, son ödemeyi bu ay yaptı. Bankanın gönderdiği ekstrede gecikme faizi de ayrıca gösteriliyordu.",
+          "text": "Babamın kart borcunu Mert ile Can arasında annem değil babam paylaştırdı, son ödemeyi de bu ay babam yaptı. Bankanın gönderdiği ekstrede gecikme faizi de ayrıca gösteriliyordu.",
           "id": "family_raw_01149_799c18a52f_c10",
           "relevance": 0
         },
@@ -371156,30 +371190,30 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.692308,
-        "hard_word_overlap_median": 0.692308,
-        "gold_hard_median_gap": 0.0,
-        "hards_at_or_above_gold": 6,
+        "gold_word_overlap": 0.6,
+        "hard_word_overlap_median": 0.575,
+        "gold_hard_median_gap": 0.025,
+        "hards_at_or_above_gold": 4,
         "hard_query_content_recalls": [
-          0.5,
-          0.5,
-          0.625,
-          0.25,
-          0.625,
-          0.5,
-          0.5,
-          0.625
+          0.538462,
+          0.615385,
+          0.615385,
+          0.384615,
+          0.615385,
+          0.538462,
+          0.615385,
+          0.461538
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.142857,
-          "character_3gram": 0.0,
-          "bm25": 0.0
+          "word_overlap": 0.2,
+          "character_3gram": 1.0,
+          "bm25": 0.5
         },
-        "query_gold_token_edits": 10,
-        "query_gold_token_sequence_ratio": 0.444444,
-        "query_gold_word_jaccard": 0.5,
+        "query_gold_token_edits": 9,
+        "query_gold_token_sequence_ratio": 0.647059,
+        "query_gold_word_jaccard": 0.545455,
         "query_gold_lexical_band_ok": true,
-        "content_preserving_hards": 3
+        "content_preserving_hards": 4
       },
       "provenance": {
         "generator_id": "generator_b",
