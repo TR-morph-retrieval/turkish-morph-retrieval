@@ -24663,12 +24663,12 @@
         },
         {
           "candidate_slot": "hard_02",
-          "critical_sentence": "Editör büroya geldiğinde sel fotoğraflarını haber masasına ilettim; o anı hâlâ net hatırlıyorum.",
+          "critical_sentence": "Editör büroya geldikten sonra sel fotoğraflarını haber masasına ilettim; o anı hâlâ net hatırlıyorum.",
           "critical_word": "ilettim",
           "role": "hard_negative",
           "subtype": "same_lemma_wrong_inflection",
           "morph_relation": "wrong_inflection",
-          "text": "Editör büroya geldiğinde sel fotoğraflarını haber masasına ilettim; o anı hâlâ net hatırlıyorum.",
+          "text": "Editör büroya geldikten sonra sel fotoğraflarını haber masasına ilettim; o anı hâlâ net hatırlıyorum.",
           "id": "family_raw_00681_6a2df701f6_c08",
           "relevance": 0
         },
@@ -77561,12 +77561,12 @@
         },
         {
           "candidate_slot": "hard_07",
-          "critical_sentence": "Müdür, danışmanın sınav takvimi ve ders programındaki başlıkları yenilediğini bildirdi.",
+          "critical_sentence": "Müdür, danışmanın sınav takvimi ve ders programındaki başlıkları yalnızca incelediğini, iki belgeyi de yenilemediğini bildirdi.",
           "critical_word": "programındaki",
           "role": "hard_negative",
           "subtype": "partial_chain_negative",
           "morph_relation": "chain_partial",
-          "text": "Müdür, danışmanın sınav takvimi ve ders programındaki başlıkları yenilediğini bildirdi. Açıklama, ilçedeki eğitim toplantısının ardından basınla paylaşıldı. Yetkililer yeni döneme ilişkin hazırlıkların sürdüğünü belirtti. Okul yönetimlerine ayrıntılı bilginin hafta içinde iletileceği kaydedildi.",
+          "text": "Müdür, danışmanın sınav takvimi ve ders programındaki başlıkları yalnızca incelediğini, iki belgeyi de yenilemediğini bildirdi. Açıklama, ilçedeki eğitim toplantısının ardından basınla paylaşıldı. Yetkililer yeni döneme ilişkin hazırlıkların sürdüğünü belirtti. Okul yönetimlerine ayrıntılı bilginin hafta içinde iletileceği kaydedildi.",
           "id": "family_raw_00852_a9fd4c46e8_c07",
           "relevance": 0
         },
@@ -77702,9 +77702,9 @@
           0.538462
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.111111,
+          "word_overlap": 0.0,
           "character_3gram": 0.0,
-          "bm25": 0.25
+          "bm25": 0.0
         },
         "query_gold_token_edits": 13,
         "query_gold_token_sequence_ratio": 0.173913,
@@ -81729,12 +81729,12 @@
         },
         {
           "candidate_slot": "hard_02",
-          "critical_sentence": "Teminat komisyonu cari dönem faaliyet giderlerinden değil, dördüncü çeyrek gelirinden mahsup ediliyor.",
+          "critical_sentence": "Teminat komisyonu dördüncü çeyrek gelirinden değil, cari dönem faaliyet giderlerinden mahsup ediliyor.",
           "critical_word": "ediliyor",
           "role": "hard_negative",
           "subtype": "same_lemma_wrong_inflection",
           "morph_relation": "wrong_inflection",
-          "text": "Teminat komisyonu cari dönem faaliyet giderlerinden değil, dördüncü çeyrek gelirinden mahsup ediliyor.",
+          "text": "Teminat komisyonu dördüncü çeyrek gelirinden değil, cari dönem faaliyet giderlerinden mahsup ediliyor.",
           "id": "family_raw_00868_d43e003535_c02",
           "relevance": 0
         },
@@ -81806,12 +81806,12 @@
         },
         {
           "candidate_slot": "hard_03",
-          "critical_sentence": "Teminat komisyonu cari dönem faaliyet giderlerinden değil, dördüncü çeyrek gelirinden mahsup edilmeli.",
+          "critical_sentence": "Teminat komisyonu dördüncü çeyrek gelirinden değil, cari dönem faaliyet giderlerinden mahsup edilmeli.",
           "critical_word": "edilmeli",
           "role": "hard_negative",
           "subtype": "related_feature_negative",
           "morph_relation": "feature_changed",
-          "text": "Teminat komisyonu cari dönem faaliyet giderlerinden değil, dördüncü çeyrek gelirinden mahsup edilmeli.",
+          "text": "Teminat komisyonu dördüncü çeyrek gelirinden değil, cari dönem faaliyet giderlerinden mahsup edilmeli.",
           "id": "family_raw_00868_d43e003535_c09",
           "relevance": 0
         },
@@ -277547,12 +277547,12 @@
         },
         {
           "candidate_slot": "hard_02",
-          "critical_sentence": "Karneler, kurul kararı gereğince öğrencilerin kendilerine değil velilerinin evine elden teslim edildi.",
+          "critical_sentence": "Kurul kararı uyarınca karneler öğrencilerin kendilerine değil velilerinin komşusuna elden teslim edildi; veliler karneleri almadı.",
           "critical_word": "velilerinin",
           "role": "hard_negative",
           "subtype": "same_lemma_wrong_inflection",
           "morph_relation": "wrong_inflection",
-          "text": "Karneler, kurul kararı gereğince öğrencilerin kendilerine değil velilerinin evine elden teslim edildi. Dönem sonu işlemleri Atatürk Ortaokulu öğretmenler kurulunun 14 Haziran tarihli toplantısında görüşülmüştür. Teslim tutanakları sınıf rehber öğretmenlerince imzalanarak müdürlük arşivine kaldırılmıştır.",
+          "text": "Kurul kararı uyarınca karneler öğrencilerin kendilerine değil velilerinin komşusuna elden teslim edildi; veliler karneleri almadı. Dönem sonu işlemleri Atatürk Ortaokulu öğretmenler kurulunun 14 Haziran tarihli toplantısında görüşülmüştür. Teslim tutanakları sınıf rehber öğretmenlerince imzalanarak müdürlük arşivine kaldırılmıştır.",
           "id": "family_raw_00875_2d82df23be_c03",
           "relevance": 0
         },
@@ -277635,12 +277635,12 @@
         },
         {
           "candidate_slot": "hard_04",
-          "critical_sentence": "Devamsızlık belgeleri, kurul kararı uyarınca öğrencilerin kendilerine değil velilerine elden teslim edildi.",
+          "critical_sentence": "Kurul kararı uyarınca öğrencilerin kendilerine değil velilerine elden devamsızlık yazıları teslim edildi, karneler okulda kaldı.",
           "critical_word": "velilerine",
           "role": "hard_negative",
           "subtype": "same_morph_wrong_content",
           "morph_relation": "same_feature_wrong_content",
-          "text": "Devamsızlık belgeleri, kurul kararı uyarınca öğrencilerin kendilerine değil velilerine elden teslim edildi. Dönem sonu işlemleri Atatürk Ortaokulu öğretmenler kurulunun 14 Haziran tarihli toplantısında görüşülmüştür. Teslim tutanakları sınıf rehber öğretmenlerince imzalanarak müdürlük arşivine kaldırılmıştır.",
+          "text": "Kurul kararı uyarınca öğrencilerin kendilerine değil velilerine elden devamsızlık yazıları teslim edildi, karneler okulda kaldı. Dönem sonu işlemleri Atatürk Ortaokulu öğretmenler kurulunun 14 Haziran tarihli toplantısında görüşülmüştür. Teslim tutanakları sınıf rehber öğretmenlerince imzalanarak müdürlük arşivine kaldırılmıştır.",
           "id": "family_raw_00875_2d82df23be_c11",
           "relevance": 0
         }
@@ -277738,16 +277738,16 @@
         "hards_at_or_above_gold": 4,
         "hard_query_content_recalls": [
           0.454545,
-          0.818182,
+          0.909091,
           0.454545,
           0.818182,
           0.545455,
           0.818182,
           0.636364,
-          0.818182
+          0.909091
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.2,
+          "word_overlap": 0.0,
           "character_3gram": 0.0,
           "bm25": 0.0
         },
@@ -353065,12 +353065,12 @@
         },
         {
           "candidate_slot": "hard_07",
-          "critical_sentence": "Mağazanın yardım sayfasında anlatıldığına göre, satıcı siparişi paketleyince takip numarası oluşmuyor.",
-          "critical_word": "paketleyince",
+          "critical_sentence": "Mağazanın yardım sayfasında, satıcı siparişi paketlememişse takip numarası oluşmuyor diye bir kural bulunmadığı anlatılıyor.",
+          "critical_word": "bulunmadığı",
           "role": "hard_negative",
           "subtype": "partial_chain_negative",
           "morph_relation": "chain_partial",
-          "text": "Mağazanın yardım sayfasında anlatıldığına göre, satıcı siparişi paketleyince takip numarası oluşmuyor.",
+          "text": "Mağazanın yardım sayfasında, satıcı siparişi paketlememişse takip numarası oluşmuyor diye bir kural bulunmadığı anlatılıyor.",
           "id": "family_raw_01096_57940e5b0f_c08",
           "relevance": 0
         },
@@ -353098,12 +353098,12 @@
         },
         {
           "candidate_slot": "hard_08",
-          "critical_sentence": "Mağazanın yardım sayfasında anlatıldığına göre, satıcı siparişi paketlememişse takip numarası hemen oluşmuyor.",
-          "critical_word": "hemen",
+          "critical_sentence": "Mağazanın yardım sayfasında böyle anlatılıyor ama doğru değil: satıcı siparişi paketlememişse de takip numarası oluşuyor.",
+          "critical_word": "paketlememişse",
           "role": "hard_negative",
           "subtype": "scope_attachment_trap",
           "morph_relation": "scope_changed",
-          "text": "Mağazanın yardım sayfasında anlatıldığına göre, satıcı siparişi paketlememişse takip numarası hemen oluşmuyor.",
+          "text": "Mağazanın yardım sayfasında böyle anlatılıyor ama doğru değil: satıcı siparişi paketlememişse de takip numarası oluşuyor.",
           "id": "family_raw_01096_57940e5b0f_c11",
           "relevance": 0
         }
@@ -353207,12 +353207,12 @@
           1.0,
           1.0,
           1.0,
-          1.0
+          0.833333
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.2,
+          "word_overlap": 0.0,
           "character_3gram": 0.0,
-          "bm25": 0.333333
+          "bm25": 0.0
         },
         "query_gold_token_edits": 5,
         "query_gold_token_sequence_ratio": 0.705882,

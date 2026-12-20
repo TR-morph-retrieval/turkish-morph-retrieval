@@ -1,5 +1,6 @@
 """Merge the 600 reviewed V2 extension families; never read or rewrite V1."""
 import json
+import os
 import re
 from pathlib import Path
 from test.config import load_config
@@ -86,6 +87,19 @@ PATCHES.update({
 for position, (gold, hard, gold_word, hard_word) in PAIR_REPAIRS.items():
     PATCHES.setdefault(position, {}).update(positive_01=(gold, gold_word), hard_01=(hard, hard_word))
 
+POST_JUDGE = {
+    641: {"hard_02": ("Editör büroya geldikten sonra sel fotoğraflarını haber masasına ilettim; o anı hâlâ net hatırlıyorum.", "ilettim")},
+    727: {"hard_07": ("Müdür, danışmanın sınav takvimi ve ders programındaki başlıkları yalnızca incelediğini, iki belgeyi de yenilemediğini bildirdi.", "programındaki")},
+    734: {
+        "hard_02": ("Teminat komisyonu dördüncü çeyrek gelirinden değil, cari dönem faaliyet giderlerinden mahsup ediliyor.", "ediliyor"),
+        "hard_03": ("Teminat komisyonu dördüncü çeyrek gelirinden değil, cari dönem faaliyet giderlerinden mahsup edilmeli.", "edilmeli"),
+    },
+    1038: {"hard_02": ("Kurul kararı uyarınca karneler öğrencilerin kendilerine değil velilerinin komşusuna elden teslim edildi; veliler karneleri almadı.", "velilerinin"),
+           "hard_04": ("Kurul kararı uyarınca öğrencilerin kendilerine değil velilerine elden devamsızlık yazıları teslim edildi, karneler okulda kaldı.", "velilerine")},
+    1149: {"hard_08": ("Mağazanın yardım sayfasında böyle anlatılıyor ama doğru değil: satıcı siparişi paketlememişse de takip numarası oluşuyor.", "paketlememişse"),
+           "hard_07": ("Mağazanın yardım sayfasında, satıcı siparişi paketlememişse takip numarası oluşmuyor diye bir kural bulunmadığı anlatılıyor.", "bulunmadığı")},
+}
+
 
 def load_lines(path):
     return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
@@ -149,6 +163,11 @@ def main():
                     assert c["text"].count(c["critical_sentence"]) == 1
                     c["text"] = c["text"].replace(c["critical_sentence"], sentence, 1)
                     c["critical_sentence"], c["critical_word"] = sentence, word
+                if slot in POST_JUDGE.get(pos, {}):
+                    sentence, word = POST_JUDGE[pos][slot]
+                    assert c["text"].count(c["critical_sentence"]) == 1
+                    c["text"] = c["text"].replace(c["critical_sentence"], sentence, 1)
+                    c["critical_sentence"], c["critical_word"] = sentence, word
                 if pos in PAIR_REPAIRS and slot == "hard_01":
                     c["subtype"] = "minimal_morph_negative"
                 assert c["critical_sentence"] in c["text"], (pos, slot)
@@ -187,6 +206,9 @@ def main():
         print(f"{len(validation)} failed: {report}")
         raise SystemExit(1)
     path = ROOT / "test/data/final_test/morph_test_v2_600_human_reviewed.json"
+    if draft := os.environ.get("MORPHTR_V2_DRAFT"):
+        Path(draft).write_text(json.dumps(final, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        return
     arda = rows[:150]
     dest = REVIEW / "arda" / "arda_v2.fixed.jsonl"
     dest.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in arda), encoding="utf-8")
