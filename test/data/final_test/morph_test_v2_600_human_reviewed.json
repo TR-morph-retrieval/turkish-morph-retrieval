@@ -277547,12 +277547,12 @@
         },
         {
           "candidate_slot": "hard_02",
-          "critical_sentence": "Kurul kararı uyarınca karneler öğrencilerin kendilerine değil velilerinin komşusuna elden teslim edildi; veliler karneleri almadı.",
+          "critical_sentence": "Kurul kararı uyarınca karneler öğrencilerin kendilerine değil, velilerinin görevlendirdiği temsilcilere elden teslim edildi.",
           "critical_word": "velilerinin",
           "role": "hard_negative",
           "subtype": "same_lemma_wrong_inflection",
           "morph_relation": "wrong_inflection",
-          "text": "Kurul kararı uyarınca karneler öğrencilerin kendilerine değil velilerinin komşusuna elden teslim edildi; veliler karneleri almadı. Dönem sonu işlemleri Atatürk Ortaokulu öğretmenler kurulunun 14 Haziran tarihli toplantısında görüşülmüştür. Teslim tutanakları sınıf rehber öğretmenlerince imzalanarak müdürlük arşivine kaldırılmıştır.",
+          "text": "Kurul kararı uyarınca karneler öğrencilerin kendilerine değil, velilerinin görevlendirdiği temsilcilere elden teslim edildi. Dönem sonu işlemleri Atatürk Ortaokulu öğretmenler kurulunun 14 Haziran tarihli toplantısında görüşülmüştür. Teslim tutanakları sınıf rehber öğretmenlerince imzalanarak müdürlük arşivine kaldırılmıştır.",
           "id": "family_raw_00875_2d82df23be_c03",
           "relevance": 0
         },
@@ -352988,12 +352988,12 @@
       "candidates": [
         {
           "candidate_slot": "hard_02",
-          "critical_sentence": "Mağazanın yardım sayfasında anlatıldığına göre, satıcı siparişi paketlemeyecekse takip numarası oluşmuyor.",
-          "critical_word": "paketlemeyecekse",
+          "critical_sentence": "Mağazanın yardım sayfasında anlatıldığına göre, satıcı siparişi bugün değil yarın paketleyecekse takip numarası yine de oluşuyor.",
+          "critical_word": "paketleyecekse",
           "role": "hard_negative",
           "subtype": "same_lemma_wrong_inflection",
           "morph_relation": "wrong_inflection",
-          "text": "Mağazanın yardım sayfasında anlatıldığına göre, satıcı siparişi paketlemeyecekse takip numarası oluşmuyor.",
+          "text": "Mağazanın yardım sayfasında anlatıldığına göre, satıcı siparişi bugün değil yarın paketleyecekse takip numarası yine de oluşuyor.",
           "id": "family_raw_01096_57940e5b0f_c01",
           "relevance": 0
         },
@@ -353200,7 +353200,7 @@
         "gold_hard_median_gap": 0.083333,
         "hards_at_or_above_gold": 4,
         "hard_query_content_recalls": [
-          1.0,
+          0.833333,
           1.0,
           1.0,
           1.0,

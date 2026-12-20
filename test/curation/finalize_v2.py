@@ -94,11 +94,12 @@ POST_JUDGE = {
         "hard_02": ("Teminat komisyonu dördüncü çeyrek gelirinden değil, cari dönem faaliyet giderlerinden mahsup ediliyor.", "ediliyor"),
         "hard_03": ("Teminat komisyonu dördüncü çeyrek gelirinden değil, cari dönem faaliyet giderlerinden mahsup edilmeli.", "edilmeli"),
     },
-    1038: {"hard_02": ("Kurul kararı uyarınca karneler öğrencilerin kendilerine değil velilerinin komşusuna elden teslim edildi; veliler karneleri almadı.", "velilerinin"),
+    1038: {"hard_02": ("Kurul kararı uyarınca karneler öğrencilerin kendilerine değil, velilerinin görevlendirdiği temsilcilere elden teslim edildi.", "velilerinin"),
            "hard_04": ("Kurul kararı uyarınca öğrencilerin kendilerine değil velilerine elden devamsızlık yazıları teslim edildi, karneler okulda kaldı.", "velilerine")},
     1149: {"hard_08": ("Mağazanın yardım sayfasında böyle anlatılıyor ama doğru değil: satıcı siparişi paketlememişse de takip numarası oluşuyor.", "paketlememişse"),
            "hard_07": ("Mağazanın yardım sayfasında, satıcı siparişi paketlememişse takip numarası oluşmuyor diye bir kural bulunmadığı anlatılıyor.", "bulunmadığı")},
 }
+POST_JUDGE[1149]["hard_02"] = ("Mağazanın yardım sayfasında anlatıldığına göre, satıcı siparişi bugün değil yarın paketleyecekse takip numarası yine de oluşuyor.", "paketleyecekse")
 
 
 def load_lines(path):
