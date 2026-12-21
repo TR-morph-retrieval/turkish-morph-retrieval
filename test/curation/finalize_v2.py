@@ -197,6 +197,26 @@ def main():
         if str(pos) not in naturalness:
             continue
         revised = naturalness[str(pos)]
+        if pos == 1034:
+            revised["query"] = "Deniz, serumun ancak kendi ateşin normale dönünce çıkarılacak; Efe'nin ateşinin düşmesini beklemeyeceğiz."
+            revised["critical_word_query"] = "ateşin"
+            replacements = {
+                "hard_01": ("Deniz, serumunu Efe'nin ateşi düştükten sonra çıkaracağız.", "Efe'nin ateşi"),
+                "positive_01": ("Deniz, serumunu senin ateşin düştükten sonra çıkaracağız.", "senin ateşin"),
+                "hard_07": ("Hemşire, Deniz ile Efe'nin ateşleri normale dönene kadar Deniz'in serumunu çıkarmayacak.", "ateşleri"),
+                "hard_03": ("Deniz ve Efe, ateşiniz ikinizde de normale dönünce Deniz'in serumunu çıkaracağız.", "ateşiniz"),
+                "hard_08": ("Senin ateşinin düşmesinin ardından serum değil, kolundaki bandaj çıkarılacak.", "bandaj"),
+                "hard_02": ("Ateşim düştükten sonra serumum çıkarılacak, diye not düştü Efe.", "ateşim"),
+                "hard_06": ("Ateşin normale dönünce serumunu çıkarmayacağız; tedavi bir süre daha devam edecek.", "ateşin"),
+            }
+            for candidate in revised["candidates"]:
+                if candidate["candidate_slot"] in replacements:
+                    sentence, word = replacements[candidate["candidate_slot"]]
+                    candidate["text"] = candidate["text"].replace(candidate["critical_sentence"], sentence, 1)
+                    candidate.update(critical_sentence=sentence, critical_word=word)
+            for slot, field in (("positive_01", "positive_form"), ("hard_01", "minimal_negative_form")):
+                revised["edit_script"][field] = "senin ateşin" if slot == "positive_01" else "Efe'nin ateşi"
+            revised["critical_word_positive"] = "senin ateşin"
         for key in ("slot_id", "family_id", "target_feature", "target_split", "generator_id", "gold_id", "qrels"):
             assert revised[key] == prior[key], (pos, key)
         validation.pop(pos, None)

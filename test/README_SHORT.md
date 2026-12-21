@@ -1,6 +1,6 @@
 # Test benchmark — kısa sürüm
 
-- 600 family: 100 development + 500 final test.
+- V1: 600 family (100 development + 500 final test). V2 uzantısı: 600 ek family (100 development + 500 sealed test). Toplam 1.200 family.
 - Her family: 1 query + 1 gold + 8 hard negative + 2 easy negative.
 - Easy'ler aynı domain/ortamda farklı olayı anlatan `same_domain_off_intent` adaylardır; rastgele
   konu dışı değildir ve başka bir family'nin gold'uyla exact/fuzzy çakışamaz.
@@ -108,7 +108,9 @@ python3 -m test generate --run-id test_v39_final  # yalnız insanın reddettiği
 python3 -m test finalize --run-id test_v39_final
 ```
 
-Detaylar: [`README.md`](README.md). Final Colab:
+Detaylar: [`README.md`](README.md). V1 Colab'ı:
 [`notebooks/morph_baseline_eval_600_colab.ipynb`](notebooks/morph_baseline_eval_600_colab.ipynb).
+V1 + V2 toplam 1.200 family Colab'ı:
+[`notebooks/morph_baseline_eval_1200_colab.ipynb`](notebooks/morph_baseline_eval_1200_colab.ipynb).
 İlk 300 Codex family'sinin tamamını test olarak kullanan ara kontrol Colab'ı:
 [`notebooks/morph_baseline_eval_300_colab.ipynb`](notebooks/morph_baseline_eval_300_colab.ipynb).

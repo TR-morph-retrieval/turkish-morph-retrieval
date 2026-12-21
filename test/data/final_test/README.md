@@ -58,8 +58,34 @@ alanında kaynak dosyalar, reviewer/producer bilgileri ve SHA-256 değerleri bul
 - 300 Claude + 300 Codex
 - 600 positive + 4.800 hard negative + 1.200 easy negative
 - SHA-256: `53ef9cd3aec930c0d897210922be288e7b97270c9d2d346caee5eb51fd7d139e`
+
 ## V2 uzantısı
 
-`morph_test_v2_600_human_reviewed.json` V1'e eklenen 600 aileyi içerir; V1 bu dosyaya dahil değildir.
-Dört inceleme tesliminden yeniden oluşturmak ve orijinal slot planına göre doğrulamak için
-repo kökünde `python3 -m test.curation.finalize_v2` çalıştırın. Otomatik hakem kararları yeniden alınmadı.
+`morph_test_v2_600_human_reviewed.json`, V2 için üretilen 600 family'yi içerir; V1 bu dosyaya dahil
+değildir. V1 (600) ve V2 (600) birlikte toplam **1.200 family** eder: 200 validation + 1.000 test.
+V2 dağılımı: 100 development + 500 sealed_test; 300 Codex + 300 Claude; her family 1 positive +
+8 hard negative + 2 easy negative. SHA-256:
+`408c164a62e64f2cbc59e542c6dd40d307b32d484ceb92a46e29e8ede80a9708`.
+
+İnsan incelemesi dört kişi tarafından tamamlandı. Paylaşılan karar dosyaları `human_review_v2/<ad>/` altındadır:
+
+| İnceleyici | Konum | Onay | Düzeltme | Ret | Karar dosyası |
+|---|---:|---:|---:|---:|---|
+| arda | 601–750 | 117 | 33 | 0 | Karar özeti; düzeltilmiş teslim `arda/arda_v2.fixed.jsonl` |
+| emir | 751–900 | 121 | 29 | 0 | `emir/emir_v2_review.json` |
+| kuzey | 901–1050 | 109 | 39 | 2 | `kuzey/kuzey_v2_review.json` |
+| burak | 1051–1200 | 132 | 17 | 1 | `burak/burak_v2_review.json` |
+
+Kuzey ve Burak'ın karar dosyalarındaki `assisted_by` alanı yapay zekâ ön incelemesi desteğini
+yazar. Arda ve Emir'in karar dosyalarında bu alan yoktur. Ret kayıtlarından 3'ü (968, 1038, 1175)
+finalize sırasında düzeltildi. Ek düzeltme konumları final dosyanın
+`curation.additional_curated_positions` alanında listelenir.
+
+Tüm metinler için ikinci bir insan onayı veya tam bir otomatik yeniden yargılama yapılmadı.
+Değişen kayıtlar üzerinde hedefli hakem turları yapıldı. Son 1034 turunda morfoloji, doğallık
+ve iç tutarlılık bulgusu çıkmadı; semantik hakem iki hastanın ateşinin düşmesini şart koşan
+negatifi uygun buldu. Bu karar, sorgunun Efe'nin ateşini açıkça koşul dışı bırakmasıyla çeliştiği
+için etiketler değiştirilmedi.
+Dosyayı dört inceleme tesliminden yeniden oluşturmak ve orijinal slot planına göre doğrulamak için
+repo kökünde `python3 -m test.curation.finalize_v2` çalıştırın. Toplam 1.200 family'nin V1+V2
+skorları için `test/notebooks/morph_baseline_eval_1200_colab.ipynb` dosyasını kullanın.

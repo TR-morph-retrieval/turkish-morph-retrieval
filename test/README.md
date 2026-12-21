@@ -16,6 +16,12 @@ altında ayrıdır; test üretiminde eski JSON cümleleri few-shot örneği olar
 | Natural retrieval | 30 | 150 | 180 |
 | Generator A/B | 50/50 | 250/250 | 300/300 |
 
+Bu tablo V1'in 600 family'sini anlatır. V2 uzantısı 600 ek family ekler (100 development + 500
+sealed_test; 300 Codex + 300 Claude). V1 + V2 toplamı **1.200 family**'dir (200 validation +
+1.000 test). V2 insan incelemesinden geçirildi ve doğrulayıcıdan geçirildi; dosya,
+SHA-256 ve inceleyici kararları için [`data/final_test/README.md`](data/final_test/README.md)
+ve `python3 -m test.curation.finalize_v2` komutuna bakın.
+
 Her family tam olarak şunları içerir:
 
 - 1 query
@@ -465,7 +471,8 @@ release final insan kontrolü ve freeze sonrasında çıkar.
 | `morphology.py` | Opsiyonel Stanza audit'i |
 | `evaluation.py` | Metrikler, baseline, ablation ve istatistik |
 | `notebooks/morph_baseline_eval_300_colab.ipynb` | İlk 300 Codex family'sinin tamamını test olarak kullanan midpoint değerlendirmesi |
-| `notebooks/morph_baseline_eval_600_colab.ipynb` | İnsan-kontrollü 600 family üzerinde 8 encoder baseline'ı: E5-large, BGE-M3, ModernBERT-TR, TR-MTEB-FT, Qwen3-Embedding-8B, Mursit-Base-TR, GTE-multilingual-base ve Jina-v3 |
+| `notebooks/morph_baseline_eval_600_colab.ipynb` | İnsan-kontrollü 600 V1 family'si üzerinde 8 encoder baseline'ı: E5-large, BGE-M3, ModernBERT-TR, TR-MTEB-FT, Qwen3-Embedding-8B, Mursit-Base-TR, GTE-multilingual-base ve Jina-v3 |
+| `notebooks/morph_baseline_eval_1200_colab.ipynb` | V1 + V2 toplam 1.200 family üzerinde birleşik değerlendirme; V1, V2 ve toplam skorları ayrı gösterir |
 | `results/morph_eval_600_human_reviewed_v391_20261022/` | 600-family v3.9.1 koşusunun rapor CSV'leri, per-query çıktıları, provenance ve model hata kayıtları |
 
 Freeze çıktıları:

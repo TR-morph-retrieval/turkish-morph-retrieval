@@ -6,16 +6,19 @@ araştırma projesi. Repo artık veri yaşam döngüsünü iki bağımsız parç
 | Dizin | Amaç |
 |---|---|
 | [`train/`](train/) | Bağımsız Gemini 3.8 Flash + iki judge; kota planı, test dışlama kontrolleri, SQLite resume ve JSONL export. Üretim insan kontrolü tamamlanmış test sürümünün onayını gerektirir. |
-| [`test/`](test/) | 100 development + 500 final test; iki generator, bağımsız LLM judge, otomatik QC/qrels/freeze. |
+| [`test/`](test/) | V1: 100 development + 500 final test; V2 uzantısı: 600 ek family (100 development + 500 sealed test). İki generator, bağımsız LLM judge, otomatik QC/qrels, insan incelemesi ve freeze. Toplam 1.200 family. |
 | [`test/notebooks/morph_baseline_eval_300_colab.ipynb`](test/notebooks/morph_baseline_eval_300_colab.ipynb) | İlk 300 Codex family'sinin tamamını test olarak kullanan grafik destekli ara değerlendirme. |
-| [`test/notebooks/morph_baseline_eval_600_colab.ipynb`](test/notebooks/morph_baseline_eval_600_colab.ipynb) | 100 development + 500 final için eksiksiz paper değerlendirmesi. |
+| [`test/notebooks/morph_baseline_eval_600_colab.ipynb`](test/notebooks/morph_baseline_eval_600_colab.ipynb) | V1 (100 development + 500 final) için eksiksiz paper değerlendirmesi. |
+| [`test/notebooks/morph_baseline_eval_1200_colab.ipynb`](test/notebooks/morph_baseline_eval_1200_colab.ipynb) | V1 + V2 toplam 1.200 family için birleşik değerlendirme; V1, V2 ve toplam skorları ayrı gösterir. |
 
 Eski train üreticisi, deneme verileri ve notebook'ları kaldırıldı; Git geçmişinden bulunabilir.
 Train ve test ayrı kod/config/veri yaşam döngüleridir.
 
 ## Yeni test kararı
 
-- Toplam **600 bağımsız contrast family**: 100 development + 500 final test.
+- V1: **600 bağımsız contrast family** (100 development + 500 final test).
+- V2 uzantısı: **600 ek family** (100 development + 500 sealed test). V1 + V2 toplam **1.200 family**.
+  V2 insan incelemesiyle düzeltildi ve doğrulayıcıdan geçirildi; ayrıntı: [`test/data/final_test/README.md`](test/data/final_test/README.md).
 - Her family: 1 query, **1 positive + 8 hard negative + 2 easy negative**.
 - Query uzunluğu: **%75 bir, %25 iki cümle**; tek ve açık bir bilgi ihtiyacı.
 - Aday pasaj uzunluğu: **%30/%30/%30/%10 oranında 1/2/3/4 cümle**. Kritik cümle konumu

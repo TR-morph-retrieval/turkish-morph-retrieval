@@ -274687,13 +274687,13 @@
       },
       "template_id": "temporal_subordinate",
       "critical_lemma": "ateş",
-      "critical_word_query": "ateşinin",
-      "critical_word_positive": "ateşin",
+      "critical_word_query": "ateşin",
+      "critical_word_positive": "senin ateşin",
       "feature_delta": "senin ↔ başkasının",
       "edit_script": {
         "applies": true,
-        "positive_form": "ateşin",
-        "minimal_negative_form": "ateşi",
+        "positive_form": "senin ateşin",
+        "minimal_negative_form": "Efe'nin ateşi",
         "operation": "yalnız POSS.2SG biçimini değiştir",
         "changed_feature": "POSS.2SG",
         "invariants": [
@@ -274702,7 +274702,7 @@
           "event"
         ]
       },
-      "query": "Senin ateşinin düşmesinin ardından serum çıkarılacak.",
+      "query": "Deniz, serumun ancak kendi ateşin normale dönünce çıkarılacak; Efe'nin ateşinin düşmesini beklemeyeceğiz.",
       "context_sentences": [
         "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır.",
         "Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir.",
@@ -274711,45 +274711,45 @@
       "candidates": [
         {
           "candidate_slot": "hard_07",
-          "critical_sentence": "Serum, ateşleri düştükten sonra çıkarılacak.",
+          "critical_sentence": "Hemşire, Deniz ile Efe'nin ateşleri normale dönene kadar Deniz'in serumunu çıkarmayacak.",
           "critical_word": "ateşleri",
           "role": "hard_negative",
           "subtype": "noun_possessor_number_trap",
           "morph_relation": "feature_changed",
-          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşleri düştükten sonra çıkarılacak.",
+          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Hemşire, Deniz ile Efe'nin ateşleri normale dönene kadar Deniz'in serumunu çıkarmayacak.",
           "id": "family_raw_00866_eed470557c_c01",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_08",
-          "critical_sentence": "Ateş düştükten sonra serum değil, bandajın çıkarılacak.",
-          "critical_word": "bandajın",
+          "critical_sentence": "Senin ateşinin düşmesinin ardından serum değil, kolundaki bandaj çıkarılacak.",
+          "critical_word": "bandaj",
           "role": "hard_negative",
           "subtype": "morph_distractor",
           "morph_relation": "target_preserved",
-          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Ateş düştükten sonra serum değil, bandajın çıkarılacak.",
+          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Senin ateşinin düşmesinin ardından serum değil, kolundaki bandaj çıkarılacak.",
           "id": "family_raw_00866_eed470557c_c02",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_01",
-          "critical_sentence": "Serum, ateşi düştükten sonra çıkarılacak.",
-          "critical_word": "ateşi",
+          "critical_sentence": "Deniz, serumunu Efe'nin ateşi düştükten sonra çıkaracağız.",
+          "critical_word": "Efe'nin ateşi",
           "role": "hard_negative",
           "subtype": "minimal_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşi düştükten sonra çıkarılacak.",
+          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Deniz, serumunu Efe'nin ateşi düştükten sonra çıkaracağız.",
           "id": "family_raw_00866_eed470557c_c03",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_03",
-          "critical_sentence": "Serum, ateşiniz düştükten sonra çıkarılacak.",
+          "critical_sentence": "Deniz ve Efe, ateşiniz ikinizde de normale dönünce Deniz'in serumunu çıkaracağız.",
           "critical_word": "ateşiniz",
           "role": "hard_negative",
           "subtype": "related_feature_negative",
           "morph_relation": "feature_changed",
-          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşiniz düştükten sonra çıkarılacak.",
+          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Deniz ve Efe, ateşiniz ikinizde de normale dönünce Deniz'in serumunu çıkaracağız.",
           "id": "family_raw_00866_eed470557c_c04",
           "relevance": 0
         },
@@ -274766,23 +274766,23 @@
         },
         {
           "candidate_slot": "hard_02",
-          "critical_sentence": "Serum, ateşim düştükten sonra çıkarılacak.",
+          "critical_sentence": "Ateşim düştükten sonra serumum çıkarılacak, diye not düştü Efe.",
           "critical_word": "ateşim",
           "role": "hard_negative",
           "subtype": "same_lemma_wrong_inflection",
           "morph_relation": "wrong_inflection",
-          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşim düştükten sonra çıkarılacak.",
+          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Ateşim düştükten sonra serumum çıkarılacak, diye not düştü Efe.",
           "id": "family_raw_00866_eed470557c_c06",
           "relevance": 0
         },
         {
           "candidate_slot": "positive_01",
-          "critical_sentence": "Serum, ateşin düştükten sonra çıkarılacak.",
-          "critical_word": "ateşin",
+          "critical_sentence": "Deniz, serumunu senin ateşin düştükten sonra çıkaracağız.",
+          "critical_word": "senin ateşin",
           "role": "positive",
           "subtype": "equivalence_positive",
           "morph_relation": "target_preserved",
-          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşin düştükten sonra çıkarılacak.",
+          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Deniz, serumunu senin ateşin düştükten sonra çıkaracağız.",
           "id": "family_raw_00866_eed470557c_c07",
           "relevance": 1
         },
@@ -274799,12 +274799,12 @@
         },
         {
           "candidate_slot": "hard_06",
-          "critical_sentence": "Serum, ateşin düştükten sonra da çıkarılmayacak.",
+          "critical_sentence": "Ateşin normale dönünce serumunu çıkarmayacağız; tedavi bir süre daha devam edecek.",
           "critical_word": "ateşin",
           "role": "hard_negative",
           "subtype": "close_paraphrase_wrong_meaning",
           "morph_relation": "target_preserved",
-          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşin düştükten sonra da çıkarılmayacak.",
+          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Ateşin normale dönünce serumunu çıkarmayacağız; tedavi bir süre daha devam edecek.",
           "id": "family_raw_00866_eed470557c_c09",
           "relevance": 0
         },
@@ -274913,28 +274913,28 @@
         }
       },
       "lexical_audit": {
-        "gold_word_overlap": 0.333333,
-        "hard_word_overlap_median": 0.333333,
-        "gold_hard_median_gap": 0.0,
+        "gold_word_overlap": 0.153846,
+        "hard_word_overlap_median": 0.192308,
+        "gold_hard_median_gap": 0.038462,
         "hards_at_or_above_gold": 7,
         "hard_query_content_recalls": [
-          0.333333,
-          0.333333,
-          0.5,
-          0.5,
-          0.5,
-          0.5,
+          0.444444,
+          0.444444,
+          0.444444,
           0.666667,
-          0.333333
+          0.333333,
+          0.555556,
+          0.444444,
+          0.222222
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.125,
+          "word_overlap": 0.0,
           "character_3gram": 0.0,
-          "bm25": 0.142857
+          "bm25": 0.0
         },
-        "query_gold_token_edits": 5,
-        "query_gold_token_sequence_ratio": 0.363636,
-        "query_gold_word_jaccard": 0.222222,
+        "query_gold_token_edits": 11,
+        "query_gold_token_sequence_ratio": 0.2,
+        "query_gold_word_jaccard": 0.111111,
         "query_gold_lexical_band_ok": true,
         "content_preserving_hards": 1
       },
