@@ -40,10 +40,15 @@
       828,
       835,
       841,
+      855,
       864,
       876,
+      963,
       968,
+      1034,
       1038,
+      1043,
+      1080,
       1175
     ],
     "original_automatic_judge_results_not_rerun": true
@@ -156076,12 +156081,12 @@
       "candidates": [
         {
           "candidate_slot": "positive_01",
-          "critical_sentence": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracına kısalttırılmadı.",
+          "critical_sentence": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırılmadı.",
           "critical_word": "kısalttırılmadı",
           "role": "positive",
           "subtype": "equivalence_positive",
           "morph_relation": "target_preserved",
-          "text": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracına kısalttırılmadı.",
+          "text": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırılmadı.",
           "id": "family_raw_01109_33b44102ee_c01",
           "relevance": 1
         },
@@ -156109,12 +156114,12 @@
         },
         {
           "candidate_slot": "hard_02",
-          "critical_sentence": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracına kısalttırılmıştı.",
+          "critical_sentence": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırılmıştı.",
           "critical_word": "kısalttırılmıştı",
           "role": "hard_negative",
           "subtype": "same_lemma_wrong_inflection",
           "morph_relation": "wrong_inflection",
-          "text": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracına kısalttırılmıştı.",
+          "text": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırılmıştı.",
           "id": "family_raw_01109_33b44102ee_c04",
           "relevance": 0
         },
@@ -156131,12 +156136,12 @@
         },
         {
           "candidate_slot": "hard_07",
-          "critical_sentence": "Arşiv sorumlusu festival kaydını kendisi kısaltmadı; işlemi bir yapay zekâ aracına yaptırdı.",
+          "critical_sentence": "Arşiv sorumlusu festival kaydını kendisi kısaltmadı; kısaltma işini bir yapay zekâ aracına yaptırdı.",
           "critical_word": "kısaltmadı",
           "role": "hard_negative",
           "subtype": "partial_chain_negative",
           "morph_relation": "chain_partial",
-          "text": "Arşiv sorumlusu festival kaydını kendisi kısaltmadı; işlemi bir yapay zekâ aracına yaptırdı.",
+          "text": "Arşiv sorumlusu festival kaydını kendisi kısaltmadı; kısaltma işini bir yapay zekâ aracına yaptırdı.",
           "id": "family_raw_01109_33b44102ee_c06",
           "relevance": 0
         },
@@ -156153,45 +156158,45 @@
         },
         {
           "candidate_slot": "hard_03",
-          "critical_sentence": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracına kısalttırılmayacak.",
+          "critical_sentence": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırılmayacak.",
           "critical_word": "kısalttırılmayacak",
           "role": "hard_negative",
           "subtype": "related_feature_negative",
           "morph_relation": "feature_changed",
-          "text": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracına kısalttırılmayacak.",
+          "text": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırılmayacak.",
           "id": "family_raw_01109_33b44102ee_c08",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_04",
-          "critical_sentence": "Festival tanıtımı, arşiv sorumlusu tarafından bir yapay zekâ aracına kısalttırılmadı.",
+          "critical_sentence": "Festival tanıtımı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırılmadı.",
           "critical_word": "kısalttırılmadı",
           "role": "hard_negative",
           "subtype": "same_morph_wrong_content",
           "morph_relation": "same_feature_wrong_content",
-          "text": "Festival tanıtımı, arşiv sorumlusu tarafından bir yapay zekâ aracına kısalttırılmadı.",
+          "text": "Festival tanıtımı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırılmadı.",
           "id": "family_raw_01109_33b44102ee_c09",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_05",
-          "critical_sentence": "Festival kaydı, yayın koordinatörü tarafından bir yapay zekâ aracına kısalttırılmadı.",
+          "critical_sentence": "Festival kaydı, yayın koordinatörü tarafından bir yapay zekâ aracıyla kısalttırılmadı.",
           "critical_word": "kısalttırılmadı",
           "role": "hard_negative",
           "subtype": "state_participant_time_trap",
           "morph_relation": "target_preserved",
-          "text": "Festival kaydı, yayın koordinatörü tarafından bir yapay zekâ aracına kısalttırılmadı.",
+          "text": "Festival kaydı, yayın koordinatörü tarafından bir yapay zekâ aracıyla kısalttırılmadı.",
           "id": "family_raw_01109_33b44102ee_c10",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_01",
-          "critical_sentence": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracına kısalttırıldı.",
+          "critical_sentence": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırıldı.",
           "critical_word": "kısalttırıldı",
           "role": "hard_negative",
           "subtype": "minimal_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracına kısalttırıldı.",
+          "text": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırıldı.",
           "id": "family_raw_01109_33b44102ee_c11",
           "relevance": 0
         }
@@ -226457,8 +226462,8 @@
       "generator_id": "generator_b",
       "semantic_frame_id": "frame_00725",
       "semantic_profile": {
-        "narrative_tag": "koy_hekiminin_yayinda_anlatilmasi",
-        "event_type": "canli_yayin_anlatimi",
+        "narrative_tag": "koy_hekiminin_yayinda_sorulmasi",
+        "event_type": "canli_yayinda_soru",
         "participant_roles": [
           "agent",
           "theme",
@@ -226499,7 +226504,7 @@
           "event"
         ]
       },
-      "query": "Köy halkı dünkü canlı yayında köydeki tek hekimi anlattı.",
+      "query": "Köy halkı dünkü canlı yayında köydeki tek hekimi sordu.",
       "context_sentences": [
         "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı.",
         "Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti.",
@@ -226508,23 +226513,23 @@
       "candidates": [
         {
           "candidate_slot": "hard_03",
-          "critical_sentence": "Dünkü canlı yayında köydeki doktorları köylüler tek tek anlattı.",
+          "critical_sentence": "Dünkü canlı yayında köydeki doktorları köylüler tek tek sordu.",
           "critical_word": "doktorları",
           "role": "hard_negative",
           "subtype": "related_feature_negative",
           "morph_relation": "feature_changed",
-          "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köydeki doktorları köylüler tek tek anlattı. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+          "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köydeki doktorları köylüler tek tek sordu. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
           "id": "family_raw_00725_9df62abdda_c01",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_06",
-          "critical_sentence": "Dünkü canlı yayında köydeki tek doktor köylüleri anlattı.",
+          "critical_sentence": "Dünkü canlı yayında köydeki tek doktor köylüleri sordu.",
           "critical_word": "köylüleri",
           "role": "hard_negative",
           "subtype": "close_paraphrase_wrong_meaning",
           "morph_relation": "target_preserved",
-          "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köydeki tek doktor köylüleri anlattı. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+          "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köydeki tek doktor köylüleri sordu. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
           "id": "family_raw_00725_9df62abdda_c02",
           "relevance": 0
         },
@@ -226552,78 +226557,78 @@
         },
         {
           "candidate_slot": "hard_02",
-          "critical_sentence": "Dünkü canlı yayında köydeki tek doktorla köylüler anlattı.",
-          "critical_word": "doktorla",
+          "critical_sentence": "Dünkü canlı yayında köy halkı köydeki tek doktorun adını sordu.",
+          "critical_word": "doktorun",
           "role": "hard_negative",
           "subtype": "same_lemma_wrong_inflection",
           "morph_relation": "wrong_inflection",
-          "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köydeki tek doktorla köylüler anlattı. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+          "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köy halkı köydeki tek doktorun adını sordu. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
           "id": "family_raw_00725_9df62abdda_c05",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_01",
-          "critical_sentence": "Dünkü canlı yayında köydeki tek doktora köylüler anlattı.",
+          "critical_sentence": "Dünkü canlı yayında köydeki tek doktora köylüler sordu.",
           "critical_word": "doktora",
           "role": "hard_negative",
           "subtype": "minimal_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köydeki tek doktora köylüler anlattı. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+          "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köydeki tek doktora köylüler sordu. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
           "id": "family_raw_00725_9df62abdda_c06",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_08",
-          "critical_sentence": "Dünkü canlı yayında köylüler köydeki tek doktorun gittiği yolu anlattı.",
+          "critical_sentence": "Dünkü canlı yayında köylüler köydeki tek doktorun gittiği yolu sordu.",
           "critical_word": "yolu",
           "role": "hard_negative",
           "subtype": "morph_distractor",
           "morph_relation": "target_preserved",
-          "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köylüler köydeki tek doktorun gittiği yolu anlattı. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+          "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köylüler köydeki tek doktorun gittiği yolu sordu. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
           "id": "family_raw_00725_9df62abdda_c07",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_07",
-          "critical_sentence": "Dünkü canlı yayında köylülerin tek doktoru yaşadıklarını anlattı.",
+          "critical_sentence": "Dünkü canlı yayında köylülerin tek doktoru yaşadıklarını sordu.",
           "critical_word": "doktoru",
           "role": "hard_negative",
           "subtype": "allomorph_form_function_trap",
           "morph_relation": "feature_changed",
-          "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köylülerin tek doktoru yaşadıklarını anlattı. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+          "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köylülerin tek doktoru yaşadıklarını sordu. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
           "id": "family_raw_00725_9df62abdda_c08",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_05",
-          "critical_sentence": "Dünkü canlı yayında köydeki tek doktoru muhtar anlattı.",
+          "critical_sentence": "Dünkü canlı yayında köydeki tek doktoru muhtar sordu.",
           "critical_word": "muhtar",
           "role": "hard_negative",
           "subtype": "state_participant_time_trap",
           "morph_relation": "target_preserved",
-          "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köydeki tek doktoru muhtar anlattı. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+          "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köydeki tek doktoru muhtar sordu. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
           "id": "family_raw_00725_9df62abdda_c09",
           "relevance": 0
         },
         {
           "candidate_slot": "positive_01",
-          "critical_sentence": "Dünkü canlı yayında köydeki tek doktoru köylüler anlattı.",
+          "critical_sentence": "Dünkü canlı yayında köydeki tek doktoru köylüler sordu.",
           "critical_word": "doktoru",
           "role": "positive",
           "subtype": "equivalence_positive",
           "morph_relation": "allomorph_equivalent",
-          "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köydeki tek doktoru köylüler anlattı. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+          "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köydeki tek doktoru köylüler sordu. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
           "id": "family_raw_00725_9df62abdda_c10",
           "relevance": 1
         },
         {
           "candidate_slot": "hard_04",
-          "critical_sentence": "Dünkü canlı yayında köydeki tek eczacıyı köylüler anlattı.",
+          "critical_sentence": "Dünkü canlı yayında köydeki tek eczacıyı köylüler sordu.",
           "critical_word": "eczacıyı",
           "role": "hard_negative",
           "subtype": "same_morph_wrong_content",
           "morph_relation": "same_feature_wrong_content",
-          "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köydeki tek eczacıyı köylüler anlattı. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+          "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köydeki tek eczacıyı köylüler sordu. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
           "id": "family_raw_00725_9df62abdda_c11",
           "relevance": 0
         }
@@ -226723,7 +226728,7 @@
         "hard_query_content_recalls": [
           0.714286,
           0.714286,
-          0.714286,
+          0.857143,
           0.714286,
           0.714286,
           0.571429,
@@ -226731,7 +226736,7 @@
           0.714286
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.125,
+          "word_overlap": 0.0,
           "character_3gram": 0.0,
           "bm25": 0.0
         },
@@ -274701,7 +274706,7 @@
       "context_sentences": [
         "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır.",
         "Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir.",
-        "Servis uygulamasına göre çocuklara verilen notlarda doğrudan sen diliyle hitap edilir."
+        "Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir."
       ],
       "candidates": [
         {
@@ -274711,7 +274716,7 @@
           "role": "hard_negative",
           "subtype": "noun_possessor_number_trap",
           "morph_relation": "feature_changed",
-          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Servis uygulamasına göre çocuklara verilen notlarda doğrudan sen diliyle hitap edilir. Serum, ateşleri düştükten sonra çıkarılacak.",
+          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşleri düştükten sonra çıkarılacak.",
           "id": "family_raw_00866_eed470557c_c01",
           "relevance": 0
         },
@@ -274722,7 +274727,7 @@
           "role": "hard_negative",
           "subtype": "morph_distractor",
           "morph_relation": "target_preserved",
-          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Servis uygulamasına göre çocuklara verilen notlarda doğrudan sen diliyle hitap edilir. Ateş düştükten sonra serum değil, bandajın çıkarılacak.",
+          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Ateş düştükten sonra serum değil, bandajın çıkarılacak.",
           "id": "family_raw_00866_eed470557c_c02",
           "relevance": 0
         },
@@ -274733,7 +274738,7 @@
           "role": "hard_negative",
           "subtype": "minimal_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Servis uygulamasına göre çocuklara verilen notlarda doğrudan sen diliyle hitap edilir. Serum, ateşi düştükten sonra çıkarılacak.",
+          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşi düştükten sonra çıkarılacak.",
           "id": "family_raw_00866_eed470557c_c03",
           "relevance": 0
         },
@@ -274744,7 +274749,7 @@
           "role": "hard_negative",
           "subtype": "related_feature_negative",
           "morph_relation": "feature_changed",
-          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Servis uygulamasına göre çocuklara verilen notlarda doğrudan sen diliyle hitap edilir. Serum, ateşiniz düştükten sonra çıkarılacak.",
+          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşiniz düştükten sonra çıkarılacak.",
           "id": "family_raw_00866_eed470557c_c04",
           "relevance": 0
         },
@@ -274755,7 +274760,7 @@
           "role": "easy_negative",
           "subtype": "easy_negative",
           "morph_relation": "same_domain_off_intent",
-          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Servis uygulamasına göre çocuklara verilen notlarda doğrudan sen diliyle hitap edilir. Deniz'in kahvaltısında süt yerine ayran verilecek.",
+          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Deniz'in kahvaltısında süt yerine ayran verilecek.",
           "id": "family_raw_00866_eed470557c_c05",
           "relevance": 0
         },
@@ -274766,7 +274771,7 @@
           "role": "hard_negative",
           "subtype": "same_lemma_wrong_inflection",
           "morph_relation": "wrong_inflection",
-          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Servis uygulamasına göre çocuklara verilen notlarda doğrudan sen diliyle hitap edilir. Serum, ateşim düştükten sonra çıkarılacak.",
+          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşim düştükten sonra çıkarılacak.",
           "id": "family_raw_00866_eed470557c_c06",
           "relevance": 0
         },
@@ -274777,7 +274782,7 @@
           "role": "positive",
           "subtype": "equivalence_positive",
           "morph_relation": "target_preserved",
-          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Servis uygulamasına göre çocuklara verilen notlarda doğrudan sen diliyle hitap edilir. Serum, ateşin düştükten sonra çıkarılacak.",
+          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşin düştükten sonra çıkarılacak.",
           "id": "family_raw_00866_eed470557c_c07",
           "relevance": 1
         },
@@ -274788,7 +274793,7 @@
           "role": "easy_negative",
           "subtype": "easy_negative",
           "morph_relation": "same_domain_off_intent",
-          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Servis uygulamasına göre çocuklara verilen notlarda doğrudan sen diliyle hitap edilir. Kan alma için Deniz'in annesi sabah servise çağrıldı.",
+          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Kan alma için Deniz'in annesi sabah servise çağrıldı.",
           "id": "family_raw_00866_eed470557c_c08",
           "relevance": 0
         },
@@ -274799,7 +274804,7 @@
           "role": "hard_negative",
           "subtype": "close_paraphrase_wrong_meaning",
           "morph_relation": "target_preserved",
-          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Servis uygulamasına göre çocuklara verilen notlarda doğrudan sen diliyle hitap edilir. Serum, ateşin düştükten sonra da çıkarılmayacak.",
+          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşin düştükten sonra da çıkarılmayacak.",
           "id": "family_raw_00866_eed470557c_c09",
           "relevance": 0
         },
@@ -274810,7 +274815,7 @@
           "role": "hard_negative",
           "subtype": "state_participant_time_trap",
           "morph_relation": "target_preserved",
-          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Servis uygulamasına göre çocuklara verilen notlarda doğrudan sen diliyle hitap edilir. Serum, ateşin düşmeden önce çıkarılacak.",
+          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşin düşmeden önce çıkarılacak.",
           "id": "family_raw_00866_eed470557c_c10",
           "relevance": 0
         },
@@ -274821,7 +274826,7 @@
           "role": "hard_negative",
           "subtype": "same_morph_wrong_content",
           "morph_relation": "same_feature_wrong_content",
-          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Servis uygulamasına göre çocuklara verilen notlarda doğrudan sen diliyle hitap edilir. Serum, öksürüğün geçtikten sonra çıkarılacak.",
+          "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, öksürüğün geçtikten sonra çıkarılacak.",
           "id": "family_raw_00866_eed470557c_c11",
           "relevance": 0
         }
@@ -280893,61 +280898,61 @@
       },
       "query": "Geçen yaz plajda güneş kremi sürseydim omuzlarım öyle yanmazdı. Kremi o gün otelde unutmuştum.",
       "context_sentences": [
-        "Sonraki hafta eczacının önerdiği nemlendiriciyi kullanınca acısı biraz hafifledi."
+        "O yaz ailemle birlikte otelde bir hafta tatil yapmıştık."
       ],
       "candidates": [
         {
           "candidate_slot": "easy_01",
-          "critical_sentence": "Geçen yaz plajdayken kızımın kulağı ağrıyınca otelin yakınındaki sağlık ocağına gitmiştik.",
+          "critical_sentence": "Geçen yaz plajdayken kızımın kulağı ağrımıştı; otelin yakınındaki sağlık ocağına gitmiştik.",
           "critical_word": "kulağı",
           "role": "easy_negative",
           "subtype": "easy_negative",
           "morph_relation": "same_domain_off_intent",
-          "text": "Geçen yaz plajdayken kızımın kulağı ağrıyınca otelin yakınındaki sağlık ocağına gitmiştik. Sonraki hafta eczacının önerdiği nemlendiriciyi kullanınca acısı biraz hafifledi.",
+          "text": "Geçen yaz plajdayken kızımın kulağı ağrımıştı; otelin yakınındaki sağlık ocağına gitmiştik. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
           "id": "family_raw_00883_9816717940_c01",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_06",
-          "critical_sentence": "Kremi o gün otelde unutmuştum ama geçen yaz plajda güneş kremi sürseydim bile omuzlarım öyle yanardı.",
+          "critical_sentence": "Geçen yaz plajda güneş kremi sürseydim bile omuzlarım öyle yanardı; kremi o gün otelde unutmuştum.",
           "critical_word": "sürseydim",
           "role": "hard_negative",
           "subtype": "close_paraphrase_wrong_meaning",
           "morph_relation": "target_preserved",
-          "text": "Kremi o gün otelde unutmuştum ama geçen yaz plajda güneş kremi sürseydim bile omuzlarım öyle yanardı. Sonraki hafta eczacının önerdiği nemlendiriciyi kullanınca acısı biraz hafifledi.",
+          "text": "Geçen yaz plajda güneş kremi sürseydim bile omuzlarım öyle yanardı; kremi o gün otelde unutmuştum. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
           "id": "family_raw_00883_9816717940_c02",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_03",
-          "critical_sentence": "Kremi o gün otelde unutmuştum sandım ama geçen yaz plajda güneş kremi sürmüşüm, omuzlarım yine öyle yandı.",
+          "critical_sentence": "Geçen yaz plajda güneş kremi sürmüşüm, yine de omuzlarım öyle yandı.",
           "critical_word": "sürmüşüm",
           "role": "hard_negative",
           "subtype": "related_feature_negative",
           "morph_relation": "feature_changed",
-          "text": "Kremi o gün otelde unutmuştum sandım ama geçen yaz plajda güneş kremi sürmüşüm, omuzlarım yine öyle yandı. Sonraki hafta eczacının önerdiği nemlendiriciyi kullanınca acısı biraz hafifledi.",
+          "text": "Geçen yaz plajda güneş kremi sürmüşüm, yine de omuzlarım öyle yandı. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
           "id": "family_raw_00883_9816717940_c03",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_08",
-          "critical_sentence": "Geçen yaz plajda güneş kremi sürmeseydim omuzlarım öyle yanardı; kremi o gün otelde unutmamıştım.",
+          "critical_sentence": "Kremi o gün otelde unutmamıştım; plajda güneş kremi sürmeseydim omuzlarım öyle yanmazdı.",
           "critical_word": "sürmeseydim",
           "role": "hard_negative",
           "subtype": "scope_attachment_trap",
           "morph_relation": "scope_changed",
-          "text": "Geçen yaz plajda güneş kremi sürmeseydim omuzlarım öyle yanardı; kremi o gün otelde unutmamıştım. Sonraki hafta eczacının önerdiği nemlendiriciyi kullanınca acısı biraz hafifledi.",
+          "text": "Kremi o gün otelde unutmamıştım; plajda güneş kremi sürmeseydim omuzlarım öyle yanmazdı. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
           "id": "family_raw_00883_9816717940_c04",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_01",
-          "critical_sentence": "Geçen yaz o gün otelde güneş kremi sürdüm ama plajda omuzlarım öyle yandı.",
+          "critical_sentence": "Geçen yaz plajda güneş kremi sürdüm ama omuzlarım yine de öyle yandı.",
           "critical_word": "sürdüm",
           "role": "hard_negative",
           "subtype": "controlled_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "Geçen yaz o gün otelde güneş kremi sürdüm ama plajda omuzlarım öyle yandı. Sonraki hafta eczacının önerdiği nemlendiriciyi kullanınca acısı biraz hafifledi.",
+          "text": "Geçen yaz plajda güneş kremi sürdüm ama omuzlarım yine de öyle yandı. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
           "id": "family_raw_00883_9816717940_c05",
           "relevance": 0
         },
@@ -280958,40 +280963,40 @@
           "role": "hard_negative",
           "subtype": "state_participant_time_trap",
           "morph_relation": "target_preserved",
-          "text": "Geçen yaz plajda kızım güneş kremi sürseydi omuzları öyle yanmazdı; kremi o gün otelde unutmuştum. Sonraki hafta eczacının önerdiği nemlendiriciyi kullanınca acısı biraz hafifledi.",
+          "text": "Geçen yaz plajda kızım güneş kremi sürseydi omuzları öyle yanmazdı; kremi o gün otelde unutmuştum. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
           "id": "family_raw_00883_9816717940_c06",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_04",
-          "critical_sentence": "Geçen yaz plajda güneş kremi yanımdaydı ama tişört giyseydim omuzlarım öyle yanmazdı; tişörtü o gün otelde unutmuştum.",
+          "critical_sentence": "Geçen yaz plajda tişört giyseydim omuzlarım öyle yanmazdı; ama o gün tişörtüm yanımda değildi.",
           "critical_word": "giyseydim",
           "role": "hard_negative",
           "subtype": "same_morph_wrong_content",
           "morph_relation": "same_feature_wrong_content",
-          "text": "Geçen yaz plajda güneş kremi yanımdaydı ama tişört giyseydim omuzlarım öyle yanmazdı; tişörtü o gün otelde unutmuştum. Sonraki hafta eczacının önerdiği nemlendiriciyi kullanınca acısı biraz hafifledi.",
+          "text": "Geçen yaz plajda tişört giyseydim omuzlarım öyle yanmazdı; ama o gün tişörtüm yanımda değildi. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
           "id": "family_raw_00883_9816717940_c07",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_02",
-          "critical_sentence": "Bu yaz plajda güneş kremi sürersem omuzlarım öyle yanmaz; geçen yaz kremi o gün otelde unutmuştum.",
+          "critical_sentence": "Normalde plajda güneş kremi sürersem omuzlarım öyle yanmaz; geçen yaz kremi otelde unuttuğum için yandı.",
           "critical_word": "sürersem",
           "role": "hard_negative",
           "subtype": "same_lemma_wrong_inflection",
           "morph_relation": "wrong_inflection",
-          "text": "Bu yaz plajda güneş kremi sürersem omuzlarım öyle yanmaz; geçen yaz kremi o gün otelde unutmuştum. Sonraki hafta eczacının önerdiği nemlendiriciyi kullanınca acısı biraz hafifledi.",
+          "text": "Normalde plajda güneş kremi sürersem omuzlarım öyle yanmaz; geçen yaz kremi otelde unuttuğum için yandı. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
           "id": "family_raw_00883_9816717940_c08",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_07",
-          "critical_sentence": "Geçen yaz plajda omuzlarım öyle yanarken güneş kremi sürsem geçer sanmıştım; kremi o gün otelde unutmuştum.",
+          "critical_sentence": "Geçen yaz plajda omuzlarım yanarken güneş kremi sürsem geçer diye düşünmüştüm; oysa kremi otelde unutmuştum.",
           "critical_word": "sürsem",
           "role": "hard_negative",
           "subtype": "partial_chain_negative",
           "morph_relation": "chain_partial",
-          "text": "Geçen yaz plajda omuzlarım öyle yanarken güneş kremi sürsem geçer sanmıştım; kremi o gün otelde unutmuştum. Sonraki hafta eczacının önerdiği nemlendiriciyi kullanınca acısı biraz hafifledi.",
+          "text": "Geçen yaz plajda omuzlarım yanarken güneş kremi sürsem geçer diye düşünmüştüm; oysa kremi otelde unutmuştum. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
           "id": "family_raw_00883_9816717940_c09",
           "relevance": 0
         },
@@ -281002,18 +281007,18 @@
           "role": "positive",
           "subtype": "equivalence_positive",
           "morph_relation": "target_preserved",
-          "text": "Geçen yaz kremi o gün otelde unuttuğumdan plajda süremedim; sürseydim omuzlarım bu kadar yanmazdı. Sonraki hafta eczacının önerdiği nemlendiriciyi kullanınca acısı biraz hafifledi.",
+          "text": "Geçen yaz kremi o gün otelde unuttuğumdan plajda süremedim; sürseydim omuzlarım bu kadar yanmazdı. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
           "id": "family_raw_00883_9816717940_c10",
           "relevance": 1
         },
         {
           "candidate_slot": "easy_02",
-          "critical_sentence": "O tatilde otelin havuzunda kaydığım için dizimi bir hafta boyunca sargıyla taşımıştım.",
+          "critical_sentence": "O tatilde otelin havuzunda kayıp dizimi incitmiştim; bir hafta boyunca sargıyla dolaştım.",
           "critical_word": "dizimi",
           "role": "easy_negative",
           "subtype": "easy_negative",
           "morph_relation": "same_domain_off_intent",
-          "text": "O tatilde otelin havuzunda kaydığım için dizimi bir hafta boyunca sargıyla taşımıştım. Sonraki hafta eczacının önerdiği nemlendiriciyi kullanınca acısı biraz hafifledi.",
+          "text": "O tatilde otelin havuzunda kayıp dizimi incitmiştim; bir hafta boyunca sargıyla dolaştım. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
           "id": "family_raw_00883_9816717940_c11",
           "relevance": 0
         }
@@ -281106,16 +281111,16 @@
         "gold_word_overlap": 0.777778,
         "hard_word_overlap_median": 0.777778,
         "gold_hard_median_gap": 0.0,
-        "hards_at_or_above_gold": 8,
+        "hards_at_or_above_gold": 5,
         "hard_query_content_recalls": [
           0.875,
           0.75,
           0.75,
           0.75,
           1.0,
+          0.625,
           0.875,
-          0.875,
-          0.875
+          0.75
         ],
         "tie_aware_gold_top_probability": {
           "word_overlap": 0.0,
@@ -306344,7 +306349,7 @@
         "changed_feature": "",
         "invariants": []
       },
-      "query": "Aile sağlığı merkezindeki stajımın ilk gününde sorumlu hemşire tarafından gripe karşı aşılanmıştım.",
+      "query": "Aile sağlığı merkezindeki stajımın ilk gününde sorumlu hemşire tarafından gribe karşı aşılanmıştım.",
       "context_sentences": [
         "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım.",
         "O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu."
@@ -306352,23 +306357,23 @@
       "candidates": [
         {
           "candidate_slot": "hard_05",
-          "critical_sentence": "Aile sağlığı merkezinde stajımın son gününde gripe karşı aşılandım, iğneyi de sorumlu hemşire yaptı.",
+          "critical_sentence": "Aile sağlığı merkezinde stajımın son gününde gribe karşı aşılandım, iğneyi de sorumlu hemşire yaptı.",
           "critical_word": "aşılandım",
           "role": "hard_negative",
           "subtype": "state_participant_time_trap",
           "morph_relation": "target_preserved",
-          "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın son gününde gripe karşı aşılandım, iğneyi de sorumlu hemşire yaptı.",
+          "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın son gününde gribe karşı aşılandım, iğneyi de sorumlu hemşire yaptı.",
           "id": "family_raw_00958_682cb84441_c01",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_07",
-          "critical_sentence": "Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire benim tarafımdan gripe karşı aşılanmıştı.",
-          "critical_word": "aşılanmıştı",
+          "critical_sentence": "Aile sağlığı merkezinde stajımın ilk gününde gribe karşı aşılanan sorumlu hemşireydi; iğneyi ben yapmıştım.",
+          "critical_word": "aşılanan",
           "role": "hard_negative",
           "subtype": "argument_role_reversal",
           "morph_relation": "target_preserved",
-          "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire benim tarafımdan gripe karşı aşılanmıştı.",
+          "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın ilk gününde gribe karşı aşılanan sorumlu hemşireydi; iğneyi ben yapmıştım.",
           "id": "family_raw_00958_682cb84441_c02",
           "relevance": 0
         },
@@ -306385,34 +306390,34 @@
         },
         {
           "candidate_slot": "hard_02",
-          "critical_sentence": "Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire bana gripe karşı aşılamayı öğretmişti.",
+          "critical_sentence": "Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire bana gribe karşı aşılamayı öğretmişti.",
           "critical_word": "aşılamayı",
           "role": "hard_negative",
           "subtype": "same_lemma_wrong_inflection",
           "morph_relation": "wrong_inflection",
-          "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire bana gripe karşı aşılamayı öğretmişti.",
+          "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire bana gribe karşı aşılamayı öğretmişti.",
           "id": "family_raw_00958_682cb84441_c04",
           "relevance": 0
         },
         {
           "candidate_slot": "hard_03",
-          "critical_sentence": "Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire bekleyen yaşlıları gripe karşı bana aşılatmıştı.",
+          "critical_sentence": "Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire gribe karşı bekleyen yaşlıları bana aşılatmıştı.",
           "critical_word": "aşılatmıştı",
           "role": "hard_negative",
           "subtype": "related_feature_negative",
           "morph_relation": "feature_changed",
-          "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire bekleyen yaşlıları gripe karşı bana aşılatmıştı.",
+          "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire gribe karşı bekleyen yaşlıları bana aşılatmıştı.",
           "id": "family_raw_00958_682cb84441_c05",
           "relevance": 0
         },
         {
           "candidate_slot": "positive_01",
-          "critical_sentence": "Aile sağlığı merkezinde stajımın ilk gününde gripe karşı aşılandım, iğneyi de sorumlu hemşire yaptı.",
+          "critical_sentence": "Aile sağlığı merkezinde stajımın ilk gününde gribe karşı aşılandım, iğneyi de sorumlu hemşire yaptı.",
           "critical_word": "aşılandım",
           "role": "positive",
           "subtype": "equivalence_positive",
           "morph_relation": "target_preserved",
-          "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın ilk gününde gripe karşı aşılandım, iğneyi de sorumlu hemşire yaptı.",
+          "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın ilk gününde gribe karşı aşılandım, iğneyi de sorumlu hemşire yaptı.",
           "id": "family_raw_00958_682cb84441_c06",
           "relevance": 1
         },
@@ -306429,12 +306434,12 @@
         },
         {
           "candidate_slot": "hard_06",
-          "critical_sentence": "Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire gripe karşı aşılanmamı ertelemişti.",
+          "critical_sentence": "Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire gribe karşı aşılanmamı ertelemişti.",
           "critical_word": "aşılanmamı",
           "role": "hard_negative",
           "subtype": "close_paraphrase_wrong_meaning",
           "morph_relation": "target_preserved",
-          "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire gripe karşı aşılanmamı ertelemişti.",
+          "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire gribe karşı aşılanmamı ertelemişti.",
           "id": "family_raw_00958_682cb84441_c08",
           "relevance": 0
         },
@@ -306462,12 +306467,12 @@
         },
         {
           "candidate_slot": "hard_01",
-          "critical_sentence": "Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşireyi gripe karşı ben aşılamıştım.",
+          "critical_sentence": "Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşireyi gribe karşı ben aşılamıştım.",
           "critical_word": "aşılamıştım",
           "role": "hard_negative",
           "subtype": "controlled_morph_negative",
           "morph_relation": "feature_changed",
-          "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşireyi gripe karşı ben aşılamıştım.",
+          "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşireyi gribe karşı ben aşılamıştım.",
           "id": "family_raw_00958_682cb84441_c11",
           "relevance": 0
         }
@@ -306560,12 +306565,12 @@
       },
       "lexical_audit": {
         "gold_word_overlap": 0.75,
-        "hard_word_overlap_median": 0.75,
-        "gold_hard_median_gap": 0.0,
-        "hards_at_or_above_gold": 5,
+        "hard_word_overlap_median": 0.708333,
+        "gold_hard_median_gap": 0.041667,
+        "hards_at_or_above_gold": 4,
         "hard_query_content_recalls": [
           0.909091,
-          1.0,
+          0.909091,
           0.818182,
           0.909091,
           0.909091,
@@ -306574,7 +306579,7 @@
           0.909091
         ],
         "tie_aware_gold_top_probability": {
-          "word_overlap": 0.166667,
+          "word_overlap": 0.2,
           "character_3gram": 0.0,
           "bm25": 0.0
         },
@@ -306944,7 +306949,7 @@
                 "authoritative": false,
                 "relevance_authoritative": false,
                 "quality_authoritative": false,
-                "notes": "Sorgu, stajın ilk gününde sorumlu hemşirenin beni gripe karşı aşıladığını söylüyor. c06 bu olayı doğal Türkçeyle birebir karşılıyor. c02, c05 ve c11'de katılımcı rolleri ters çevrilmiş ve bu ifadeler doğal Türkçe değil. Diğer adaylar ya aşı türünü, zamanı, olayı ya da aşılamayı değiştiriyor; tam karşılamıyor."
+                "notes": "Sorgu, stajın ilk gününde sorumlu hemşirenin beni gribe karşı aşıladığını söylüyor. c06 bu olayı doğal Türkçeyle birebir karşılıyor. c02, c05 ve c11'de katılımcı rolleri ters çevrilmiş ve bu ifadeler doğal Türkçe değil. Diğer adaylar ya aşı türünü, zamanı, olayı ya da aşılamayı değiştiriyor; tam karşılamıyor."
               }
             ],
             "family_naturalness": 3,

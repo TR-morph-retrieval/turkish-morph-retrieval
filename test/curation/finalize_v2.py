@@ -192,6 +192,17 @@ def main():
             items.append((pos, row))
     items.sort()
     assert [p for p, _ in items] == list(range(601, 1201))
+    naturalness = json.loads(Path(__file__).with_name("v2_naturalness_fixes.json").read_text(encoding="utf-8"))
+    for index, (pos, prior) in enumerate(items):
+        if str(pos) not in naturalness:
+            continue
+        revised = naturalness[str(pos)]
+        for key in ("slot_id", "family_id", "target_feature", "target_split", "generator_id", "gold_id", "qrels"):
+            assert revised[key] == prior[key], (pos, key)
+        validation.pop(pos, None)
+        if problems := validate_family(revised, slots[revised["slot_id"]], cfg):
+            validation[pos] = problems
+        items[index] = (pos, revised)
     rows = [r for _, r in items]
     for key in ("slot_id", "family_id"):
         assert len({r[key] for r in rows}) == 600
@@ -199,7 +210,7 @@ def main():
                  total_families=600, split="sealed_test",
                  curation={"scope": "V2 only; V1 unchanged", "reviewers": ["arda", "emir", "kuzey", "burak"],
                            "repaired_reject_positions": [968, 1038, 1175],
-                           "additional_curated_positions": sorted(PATCHES),
+                           "additional_curated_positions": sorted(set(PATCHES) | set(map(int, naturalness))),
                            "original_automatic_judge_results_not_rerun": True},
                  items=rows)
     if validation:

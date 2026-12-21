@@ -1,0 +1,3694 @@
+{
+  "855": {
+    "family_id": "family_raw_01109_33b44102ee",
+    "slot_id": "raw_01109_33b44102ee",
+    "target_split": "sealed_test",
+    "generalization_bucket": "standard",
+    "generalization_tags": [
+      "standard"
+    ],
+    "objective": "composition",
+    "macro_phenomenon": "suffix_chain_composition",
+    "target_feature": "CAUS.PASS.NEG",
+    "target_feature_label": "ettirgen + edilgen + olumsuzluk",
+    "surface_forms": [],
+    "layer": "chain",
+    "domain": "culture_technology",
+    "register": "conversational",
+    "query_sentence_count": 1,
+    "passage_sentence_count": 1,
+    "critical_sentence_position": 1,
+    "family_mode": "strict_minimal",
+    "query_expression": "semantic_paraphrase",
+    "query_gold_lexical_band": "medium",
+    "hard_profile": [
+      {
+        "slot": "hard_01",
+        "subtype": "minimal_morph_negative",
+        "focus": "yalnız hedef morfolojik karşıtlık"
+      },
+      {
+        "slot": "hard_02",
+        "subtype": "same_lemma_wrong_inflection",
+        "focus": "aynı kritik lemma, yanlış çekim"
+      },
+      {
+        "slot": "hard_03",
+        "subtype": "related_feature_negative",
+        "focus": "hedefe komşu ikinci morfolojik özellik yanlış"
+      },
+      {
+        "slot": "hard_04",
+        "subtype": "same_morph_wrong_content",
+        "focus": "hedef morfoloji doğru, önerme içeriği yanlış"
+      },
+      {
+        "slot": "hard_05",
+        "subtype": "state_participant_time_trap",
+        "focus": "durum, katılımcı, kişi veya zaman yanlış"
+      },
+      {
+        "slot": "hard_06",
+        "subtype": "close_paraphrase_wrong_meaning",
+        "focus": "yakın paraphrase, temel önerme yanlış"
+      },
+      {
+        "slot": "hard_07",
+        "subtype": "partial_chain_negative",
+        "focus": "ek zincirinin yalnız bir parçası doğru"
+      },
+      {
+        "slot": "hard_08",
+        "subtype": "scope_attachment_trap",
+        "focus": "ek zincirinin kapsamı veya bağlanması yanlış"
+      }
+    ],
+    "strict_minimal_pair": true,
+    "generator_id": "generator_a",
+    "semantic_frame_id": "frame_01109",
+    "semantic_profile": {
+      "narrative_tag": "festival_kaydi_yapay_zeka_islemi",
+      "event_type": "kaydi_kisalttirmama",
+      "participant_roles": [
+        "causer",
+        "agent",
+        "patient"
+      ],
+      "participant_bindings": [
+        {
+          "role": "causer",
+          "participant": "arşiv sorumlusu"
+        },
+        {
+          "role": "agent",
+          "participant": "bir yapay zekâ aracı"
+        },
+        {
+          "role": "patient",
+          "participant": "festival kaydı"
+        }
+      ],
+      "polarity": "negative",
+      "temporal_frame": "past",
+      "scope_target": "predicate"
+    },
+    "template_id": "event_report",
+    "critical_lemma": "kısalt",
+    "critical_word_query": "kısaltmasını sağlamadı",
+    "critical_word_positive": "kısalttırılmadı",
+    "feature_delta": "yaptıran, maruz kalan ve olumsuzluk kapsamı",
+    "edit_script": {
+      "applies": true,
+      "positive_form": "kısalttırılmadı",
+      "minimal_negative_form": "kısalttırıldı",
+      "operation": "yalnız CAUS.PASS.NEG biçimini değiştir",
+      "changed_feature": "CAUS.PASS.NEG",
+      "invariants": [
+        "lemma",
+        "token_order",
+        "event"
+      ]
+    },
+    "query": "Arşiv sorumlusu, bir yapay zekâ aracının festival kaydını kısaltmasını sağlamadı.",
+    "context_sentences": [],
+    "candidates": [
+      {
+        "candidate_slot": "positive_01",
+        "critical_sentence": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırılmadı.",
+        "critical_word": "kısalttırılmadı",
+        "role": "positive",
+        "subtype": "equivalence_positive",
+        "morph_relation": "target_preserved",
+        "text": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırılmadı.",
+        "id": "family_raw_01109_33b44102ee_c01",
+        "relevance": 1
+      },
+      {
+        "candidate_slot": "easy_01",
+        "critical_sentence": "Arşiv sorumlusu, festival kaydının çevrim içi gösterim tarihini ekibe bildirdi.",
+        "critical_word": "bildirdi",
+        "role": "easy_negative",
+        "subtype": "easy_negative",
+        "morph_relation": "same_domain_off_intent",
+        "text": "Arşiv sorumlusu, festival kaydının çevrim içi gösterim tarihini ekibe bildirdi.",
+        "id": "family_raw_01109_33b44102ee_c02",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "easy_02",
+        "critical_sentence": "Festival kaydının altyazı dosyası, arşiv sorumlusunun hesabına dün yüklendi.",
+        "critical_word": "yüklendi",
+        "role": "easy_negative",
+        "subtype": "easy_negative",
+        "morph_relation": "same_domain_off_intent",
+        "text": "Festival kaydının altyazı dosyası, arşiv sorumlusunun hesabına dün yüklendi.",
+        "id": "family_raw_01109_33b44102ee_c03",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_02",
+        "critical_sentence": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırılmıştı.",
+        "critical_word": "kısalttırılmıştı",
+        "role": "hard_negative",
+        "subtype": "same_lemma_wrong_inflection",
+        "morph_relation": "wrong_inflection",
+        "text": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırılmıştı.",
+        "id": "family_raw_01109_33b44102ee_c04",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_06",
+        "critical_sentence": "Arşiv sorumlusu, bir yapay zekâ aracının festival kaydını kısaltmasını sağladı.",
+        "critical_word": "sağladı",
+        "role": "hard_negative",
+        "subtype": "close_paraphrase_wrong_meaning",
+        "morph_relation": "target_preserved",
+        "text": "Arşiv sorumlusu, bir yapay zekâ aracının festival kaydını kısaltmasını sağladı.",
+        "id": "family_raw_01109_33b44102ee_c05",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_07",
+        "critical_sentence": "Arşiv sorumlusu festival kaydını kendisi kısaltmadı; kısaltma işini bir yapay zekâ aracına yaptırdı.",
+        "critical_word": "kısaltmadı",
+        "role": "hard_negative",
+        "subtype": "partial_chain_negative",
+        "morph_relation": "chain_partial",
+        "text": "Arşiv sorumlusu festival kaydını kendisi kısaltmadı; kısaltma işini bir yapay zekâ aracına yaptırdı.",
+        "id": "family_raw_01109_33b44102ee_c06",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_08",
+        "critical_sentence": "Arşiv sorumlusu, festival kaydını kısalttırmak için bir yapay zekâ aracı seçmedi.",
+        "critical_word": "seçmedi",
+        "role": "hard_negative",
+        "subtype": "scope_attachment_trap",
+        "morph_relation": "scope_changed",
+        "text": "Arşiv sorumlusu, festival kaydını kısalttırmak için bir yapay zekâ aracı seçmedi.",
+        "id": "family_raw_01109_33b44102ee_c07",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_03",
+        "critical_sentence": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırılmayacak.",
+        "critical_word": "kısalttırılmayacak",
+        "role": "hard_negative",
+        "subtype": "related_feature_negative",
+        "morph_relation": "feature_changed",
+        "text": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırılmayacak.",
+        "id": "family_raw_01109_33b44102ee_c08",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_04",
+        "critical_sentence": "Festival tanıtımı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırılmadı.",
+        "critical_word": "kısalttırılmadı",
+        "role": "hard_negative",
+        "subtype": "same_morph_wrong_content",
+        "morph_relation": "same_feature_wrong_content",
+        "text": "Festival tanıtımı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırılmadı.",
+        "id": "family_raw_01109_33b44102ee_c09",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_05",
+        "critical_sentence": "Festival kaydı, yayın koordinatörü tarafından bir yapay zekâ aracıyla kısalttırılmadı.",
+        "critical_word": "kısalttırılmadı",
+        "role": "hard_negative",
+        "subtype": "state_participant_time_trap",
+        "morph_relation": "target_preserved",
+        "text": "Festival kaydı, yayın koordinatörü tarafından bir yapay zekâ aracıyla kısalttırılmadı.",
+        "id": "family_raw_01109_33b44102ee_c10",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_01",
+        "critical_sentence": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırıldı.",
+        "critical_word": "kısalttırıldı",
+        "role": "hard_negative",
+        "subtype": "minimal_morph_negative",
+        "morph_relation": "feature_changed",
+        "text": "Festival kaydı, arşiv sorumlusu tarafından bir yapay zekâ aracıyla kısalttırıldı.",
+        "id": "family_raw_01109_33b44102ee_c11",
+        "relevance": 0
+      }
+    ],
+    "gold_id": "family_raw_01109_33b44102ee_c01",
+    "qrels": {
+      "family_raw_01109_33b44102ee_c01": 1,
+      "family_raw_01109_33b44102ee_c02": 0,
+      "family_raw_01109_33b44102ee_c03": 0,
+      "family_raw_01109_33b44102ee_c04": 0,
+      "family_raw_01109_33b44102ee_c05": 0,
+      "family_raw_01109_33b44102ee_c06": 0,
+      "family_raw_01109_33b44102ee_c07": 0,
+      "family_raw_01109_33b44102ee_c08": 0,
+      "family_raw_01109_33b44102ee_c09": 0,
+      "family_raw_01109_33b44102ee_c10": 0,
+      "family_raw_01109_33b44102ee_c11": 0
+    },
+    "source_type": "llm_generated_cascade_judged",
+    "memory_tags": {
+      "morphology": {
+        "phenomenon": "CAUS.PASS.NEG",
+        "macro": "suffix_chain_composition",
+        "objective": "composition",
+        "layer": "chain",
+        "feature_components": [
+          "CAUS",
+          "PASS",
+          "NEG"
+        ],
+        "surface_forms": [],
+        "critical_lemma": "kısalt",
+        "contrast_delta": "yaptıran, maruz kalan ve olumsuzluk kapsamı"
+      },
+      "semantics": {
+        "frame_id": "frame_01109",
+        "narrative_tag": "festival_kaydi_yapay_zeka_islemi",
+        "event_type": "kaydi_kisalttirmama",
+        "participant_roles": [
+          "causer",
+          "agent",
+          "patient"
+        ],
+        "participant_bindings": [
+          {
+            "role": "causer",
+            "participant": "arşiv sorumlusu"
+          },
+          {
+            "role": "agent",
+            "participant": "bir yapay zekâ aracı"
+          },
+          {
+            "role": "patient",
+            "participant": "festival kaydı"
+          }
+        ],
+        "polarity": "negative",
+        "temporal_frame": "past",
+        "scope_target": "predicate"
+      },
+      "generalization": {
+        "split": "sealed_test",
+        "bucket": "standard",
+        "tags": [
+          "standard"
+        ],
+        "domain": "culture_technology",
+        "register": "conversational",
+        "template_id": "event_report",
+        "family_mode": "strict_minimal"
+      },
+      "controls": {
+        "delta": "yaptıran, maruz kalan ve olumsuzluk kapsamı",
+        "invariants": [
+          "lemma",
+          "token_order",
+          "event"
+        ]
+      },
+      "provenance": {
+        "generator_id": "generator_a",
+        "source_type": "llm_generated_pending_cascade_judge"
+      }
+    },
+    "lexical_audit": {
+      "gold_word_overlap": 0.6,
+      "hard_word_overlap_median": 0.6,
+      "gold_hard_median_gap": 0,
+      "hards_at_or_above_gold": 7,
+      "hard_query_content_recalls": [
+        0.875,
+        1,
+        0.875,
+        0.875,
+        0.875,
+        0.75,
+        0.625,
+        0.875
+      ],
+      "tie_aware_gold_top_probability": {
+        "word_overlap": 0,
+        "character_3gram": 0,
+        "bm25": 0
+      },
+      "query_gold_token_edits": 8,
+      "query_gold_token_sequence_ratio": 0.5,
+      "query_gold_word_jaccard": 0.428571,
+      "query_gold_lexical_band_ok": true,
+      "content_preserving_hards": 8
+    },
+    "provenance": {
+      "generator_id": "generator_a",
+      "refill_round": 0,
+      "rejected_replacements": [],
+      "generator_attempts": [
+        {
+          "execution_source_sha256": {
+            "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+            "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+            "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+            "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+            "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+            "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+            "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+            "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+            "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+            "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+            "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+            "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+          },
+          "provider": "codex_cli",
+          "model": "gpt-5.6-sol",
+          "request_hash": "b25f0932d94b8766b12feecb838cd2dc34ca1d0928c346ae3a89d767631f35a1",
+          "cache_hit": false,
+          "usage": {
+            "wall_seconds": 54.035,
+            "cli_stdout_tail": "ecektim\"},{\"candidate_slot\":\"hard_04\",\"critical_sentence\":\"Ben sabah vardiyası bittikten sonra soyunma odasında giyindim.\",\"critical_word\":\"giyindim\"},{\"candidate_slot\":\"hard_05\",\"critical_sentence\":\"Ben öğle vardiyası başlamadan soyunma odasında giyindim.\",\"critical_word\":\"giyindim\"},{\"candidate_slot\":\"hard_06\",\"critical_sentence\":\"Ben sabah vardiyası başlamadan iş kıyafetlerimi dolaba astım.\",\"critical_word\":\"astım\"},{\"candidate_slot\":\"hard_07\",\"critical_sentence\":\"Ben sabah vardiyası başlamadan yeni çalışana iş kıyafetlerini giydirdim.\",\"critical_word\":\"giydirdim\"},{\"candidate_slot\":\"hard_08\",\"critical_sentence\":\"Ben sabah vardiyası başlamadan soyunma odasında yıkandım.\",\"critical_word\":\"yıkandım\"},{\"candidate_slot\":\"easy_01\",\"critical_sentence\":\"Ben sabah vardiyasının görev listesini soyunma odasındaki panoda okudum.\",\"critical_word\":\"okudum\"},{\"candidate_slot\":\"easy_02\",\"critical_sentence\":\"İş kıyafetlerimin yedek düğmesini o sabah dolabımda buldum.\",\"critical_word\":\"buldum\"}]}]}\n"
+          },
+          "actual_model": "gpt-5.6-sol",
+          "route_provider": "codex_cli",
+          "shared_batch_request": true,
+          "batch_size": 2,
+          "batch_member_index": 0
+        }
+      ],
+      "judges": {
+        "semantic": [
+          {
+            "execution_source_sha256": {
+              "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+              "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+              "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+              "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+              "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+              "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+              "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+              "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+              "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+              "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+              "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+              "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+            },
+            "provider": "openrouter",
+            "model": "deepseek/deepseek-v4-flash-0731",
+            "request_hash": "7c7bb376a8aa43a3fa8861f903b691d39b9d17b09f53a7e7533c494523774498",
+            "cache_hit": false,
+            "usage": {
+              "prompt_tokens": 1581,
+              "completion_tokens": 441,
+              "total_tokens": 2022,
+              "cost": 0.00032277,
+              "is_byok": false,
+              "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+              },
+              "cost_details": {
+                "upstream_inference_cost": 0.00032277,
+                "upstream_inference_prompt_cost": 0.00022134,
+                "upstream_inference_completions_cost": 0.00010143
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0,
+                "image_tokens": 0,
+                "audio_tokens": 0
+              },
+              "transport_attempts": [
+                {
+                  "max_tokens": 2600,
+                  "finish_reason": "stop",
+                  "content_chars": 1068,
+                  "provider": "Wafer",
+                  "model": "deepseek/deepseek-v4-flash-0731",
+                  "usage": {
+                    "prompt_tokens": 1581,
+                    "completion_tokens": 441,
+                    "total_tokens": 2022,
+                    "cost": 0.00032277,
+                    "is_byok": false,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "audio_tokens": 0,
+                      "video_tokens": 0
+                    },
+                    "cost_details": {
+                      "upstream_inference_cost": 0.00032277,
+                      "upstream_inference_prompt_cost": 0.00022134,
+                      "upstream_inference_completions_cost": 0.00010143
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 0,
+                      "image_tokens": 0,
+                      "audio_tokens": 0
+                    }
+                  }
+                }
+              ],
+              "effective_max_tokens": 2600,
+              "transport_policy": "length-budget-retry-v1"
+            },
+            "actual_model": "deepseek/deepseek-v4-flash-0731",
+            "route_provider": "Wafer"
+          }
+        ],
+        "morphology": {
+          "execution_source_sha256": {
+            "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+            "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+            "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+            "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+            "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+            "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+            "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+            "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+            "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+            "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+            "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+            "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+          },
+          "provider": "openrouter",
+          "model": "z-ai/glm-5.3-flash",
+          "request_hash": "3fb32787f1b29df3d0dedafc89693207471dc795a16248c34ca13a44917f46af",
+          "cache_hit": false,
+          "usage": {
+            "prompt_tokens": 1949,
+            "completion_tokens": 572,
+            "total_tokens": 2521,
+            "cost": 0.00057835,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.00057835,
+              "upstream_inference_prompt_cost": 0.00029235,
+              "upstream_inference_completions_cost": 0.000286
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 227,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            },
+            "transport_attempts": [
+              {
+                "max_tokens": 2600,
+                "finish_reason": "stop",
+                "content_chars": 939,
+                "provider": "BaseTen",
+                "model": "z-ai/glm-5.3-flash",
+                "usage": {
+                  "prompt_tokens": 1949,
+                  "completion_tokens": 572,
+                  "total_tokens": 2521,
+                  "cost": 0.00057835,
+                  "is_byok": false,
+                  "prompt_tokens_details": {
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 0,
+                    "audio_tokens": 0,
+                    "video_tokens": 0
+                  },
+                  "cost_details": {
+                    "upstream_inference_cost": 0.00057835,
+                    "upstream_inference_prompt_cost": 0.00029235,
+                    "upstream_inference_completions_cost": 0.000286
+                  },
+                  "completion_tokens_details": {
+                    "reasoning_tokens": 227,
+                    "image_tokens": 0,
+                    "audio_tokens": 0
+                  }
+                }
+              }
+            ],
+            "effective_max_tokens": 2600,
+            "transport_policy": "length-budget-retry-v1"
+          },
+          "actual_model": "z-ai/glm-5.3-flash",
+          "route_provider": "BaseTen"
+        }
+      },
+      "prompt_version": "test-prompts-3.9.6-glm53-possessive-calibration"
+    },
+    "qc": {
+      "deterministic": "pass",
+      "judging": {
+        "semantic": {
+          "order_stable": true,
+          "passes": [
+            {
+              "answers_query": [
+                "family_raw_01109_33b44102ee_c01"
+              ],
+              "confidence": 82,
+              "abstain": false,
+              "family_naturalness": 3,
+              "candidate_naturalness_min": 1,
+              "support_mismatches": [],
+              "unnatural_candidate_ids": [
+                "family_raw_01109_33b44102ee_c04",
+                "family_raw_01109_33b44102ee_c08",
+                "family_raw_01109_33b44102ee_c09",
+                "family_raw_01109_33b44102ee_c10",
+                "family_raw_01109_33b44102ee_c11"
+              ],
+              "internally_inconsistent_candidates": [],
+              "length_or_style_artifact": false,
+              "authoritative": false,
+              "relevance_authoritative": false,
+              "quality_authoritative": false,
+              "notes": "Sorgu, arşiv sorumlusunun yapay zekâ aracının festival kaydını kısaltmasını sağlamadığını bildiriyor. c01, edilgen yapıyla aynı olumsuz önermeyi birebir karşılıyor. c06 'kısaltmadı' ile aracıyı doğrudan kullanmama anlamına kayıyor; c07 ise araç seçmeme ifadesiyle sorgudaki sağlamama olgusunu karşılamıyor. c04, c08, c09, c10, c11'deki 'kısalttırılmıştı/kısalttırılmayacak/kısalttırılmadı/kısalttırıldı' biçimleri Türkçede ettirgen-edilgen zincirinin doğal kullanımı değil; c04 ayrıca sorgunun olumsuzluğuyla çelişiyor. c03 ve c02 konuyla ilgisiz. Family genelinde bu ettirgen-edilgen yapılar belirgin yapaylık oluşturuyor."
+            }
+          ],
+          "family_naturalness": 3,
+          "candidate_naturalness_min": 1,
+          "confidence_min": 82
+        },
+        "morphology": {
+          "confidence": 88,
+          "abstain": false,
+          "authoritative": true,
+          "morphology_failures": [],
+          "unclear_candidate_ids": [],
+          "gold_target_status": "matches_target",
+          "target_matching_candidate_ids": [
+            "family_raw_01109_33b44102ee_c01",
+            "family_raw_01109_33b44102ee_c08",
+            "family_raw_01109_33b44102ee_c09",
+            "family_raw_01109_33b44102ee_c10"
+          ],
+          "allomorph_treated_as_wrong": false,
+          "notes": "Hedef zincir kısalttırıl-ma-dı: -tT (CAUS) + -ıl (PASS) + -mA (NEG). c01, c09, c10 bu zinciri geçmiş zamanda tam taşıyor; c10'da özne farklı olsa da morfoloji eşleşiyor. c08 aynı zinciri gelecek zamanda (kısalttırılmayacak) taşıyor; CAUS+PASS+NEG işlevi kapsamla birlikte mevcut. c04 (kısalttırılmıştı) ve c11 (kısalttırıldı) CAUS+PASS taşıyor ama NEG yok. c05 analitik nedensel ('sağladı'), PASS ve NEG yok. c07'de CAUS mastar var ama olumsuzluk 'seçmedi' üzerinde, hedef zinciri değil. c06 ve c02 hedef çatısını hiç taşımıyor. Tüm adaylar dilbilgisel olarak geçerli."
+        }
+      },
+      "human_review_priority": true,
+      "human_review_priority_reasons": [
+        "semantic_1:advisory_quality_finding",
+        "semantic_1:low_confidence_with_finding:82"
+      ],
+      "quality_score": 8.13568
+    }
+  },
+  "963": {
+    "family_id": "family_raw_00725_9df62abdda",
+    "slot_id": "raw_00725_9df62abdda",
+    "target_split": "sealed_test",
+    "generalization_bucket": "lemma_holdout",
+    "generalization_tags": [
+      "lemma_holdout"
+    ],
+    "objective": "allomorph_invariance",
+    "macro_phenomenon": "derivation_nonfinite_allomorphy",
+    "target_feature": "ALLO.ACC",
+    "target_feature_label": "belirtme hâli allomorfları",
+    "surface_forms": [
+      "-ı",
+      "-i",
+      "-u",
+      "-ü",
+      "-yı",
+      "-yi"
+    ],
+    "layer": "single",
+    "domain": "news",
+    "register": "conversational",
+    "query_sentence_count": 1,
+    "passage_sentence_count": 4,
+    "critical_sentence_position": 3,
+    "family_mode": "strict_minimal",
+    "query_expression": "morph_explicit",
+    "query_gold_lexical_band": "medium",
+    "hard_profile": [
+      {
+        "slot": "hard_01",
+        "subtype": "minimal_morph_negative",
+        "focus": "yalnız hedef morfolojik karşıtlık"
+      },
+      {
+        "slot": "hard_02",
+        "subtype": "same_lemma_wrong_inflection",
+        "focus": "aynı kritik lemma, yanlış çekim"
+      },
+      {
+        "slot": "hard_03",
+        "subtype": "related_feature_negative",
+        "focus": "hedefe komşu ikinci morfolojik özellik yanlış"
+      },
+      {
+        "slot": "hard_04",
+        "subtype": "same_morph_wrong_content",
+        "focus": "hedef morfoloji doğru, önerme içeriği yanlış"
+      },
+      {
+        "slot": "hard_05",
+        "subtype": "state_participant_time_trap",
+        "focus": "durum, katılımcı, kişi veya zaman yanlış"
+      },
+      {
+        "slot": "hard_06",
+        "subtype": "close_paraphrase_wrong_meaning",
+        "focus": "yakın paraphrase, temel önerme yanlış"
+      },
+      {
+        "slot": "hard_07",
+        "subtype": "allomorph_form_function_trap",
+        "focus": "benzer yüzey, fakat farklı gramatik işlev"
+      },
+      {
+        "slot": "hard_08",
+        "subtype": "morph_distractor",
+        "focus": "geçerli hedef biçim yanlış olay veya sözcüğe bağlı"
+      }
+    ],
+    "strict_minimal_pair": true,
+    "generator_id": "generator_b",
+    "semantic_frame_id": "frame_00725",
+    "semantic_profile": {
+      "narrative_tag": "koy_hekiminin_yayinda_sorulmasi",
+      "event_type": "canli_yayinda_soru",
+      "participant_roles": [
+        "agent",
+        "theme",
+        "location"
+      ],
+      "participant_bindings": [
+        {
+          "role": "agent",
+          "participant": "köy halkı / köylüler"
+        },
+        {
+          "role": "theme",
+          "participant": "köydeki tek hekim / doktor"
+        },
+        {
+          "role": "location",
+          "participant": "dünkü canlı yayın"
+        }
+      ],
+      "polarity": "affirmative",
+      "temporal_frame": "past",
+      "scope_target": "argument"
+    },
+    "template_id": "event_report",
+    "critical_lemma": "doktor",
+    "critical_word_query": "hekimi",
+    "critical_word_positive": "doktoru",
+    "feature_delta": "aynı belirtme işlevi, ünlü uyumlu yüzey",
+    "edit_script": {
+      "applies": true,
+      "positive_form": "doktoru",
+      "minimal_negative_form": "doktora",
+      "operation": "yalnız ALLO.ACC biçimini değiştir",
+      "changed_feature": "ALLO.ACC",
+      "invariants": [
+        "lemma",
+        "token_order",
+        "event"
+      ]
+    },
+    "query": "Köy halkı dünkü canlı yayında köydeki tek hekimi sordu.",
+    "context_sentences": [
+      "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı.",
+      "Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti.",
+      "Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek."
+    ],
+    "candidates": [
+      {
+        "candidate_slot": "hard_03",
+        "critical_sentence": "Dünkü canlı yayında köydeki doktorları köylüler tek tek sordu.",
+        "critical_word": "doktorları",
+        "role": "hard_negative",
+        "subtype": "related_feature_negative",
+        "morph_relation": "feature_changed",
+        "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köydeki doktorları köylüler tek tek sordu. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+        "id": "family_raw_00725_9df62abdda_c01",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_06",
+        "critical_sentence": "Dünkü canlı yayında köydeki tek doktor köylüleri sordu.",
+        "critical_word": "köylüleri",
+        "role": "hard_negative",
+        "subtype": "close_paraphrase_wrong_meaning",
+        "morph_relation": "target_preserved",
+        "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köydeki tek doktor köylüleri sordu. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+        "id": "family_raw_00725_9df62abdda_c02",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "easy_02",
+        "critical_sentence": "Köydeki sağlık ocağının dış cephesi bu hafta belediye ekiplerince boyandı.",
+        "critical_word": "cephesi",
+        "role": "easy_negative",
+        "subtype": "easy_negative",
+        "morph_relation": "same_domain_off_intent",
+        "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Köydeki sağlık ocağının dış cephesi bu hafta belediye ekiplerince boyandı. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+        "id": "family_raw_00725_9df62abdda_c03",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "easy_01",
+        "critical_sentence": "Dünkü canlı yayında muhabir köy okulunun yeni çatısını izleyicilere gösterdi.",
+        "critical_word": "çatısını",
+        "role": "easy_negative",
+        "subtype": "easy_negative",
+        "morph_relation": "same_domain_off_intent",
+        "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında muhabir köy okulunun yeni çatısını izleyicilere gösterdi. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+        "id": "family_raw_00725_9df62abdda_c04",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_02",
+        "critical_sentence": "Dünkü canlı yayında köy halkı köydeki tek doktorun adını sordu.",
+        "critical_word": "doktorun",
+        "role": "hard_negative",
+        "subtype": "same_lemma_wrong_inflection",
+        "morph_relation": "wrong_inflection",
+        "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köy halkı köydeki tek doktorun adını sordu. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+        "id": "family_raw_00725_9df62abdda_c05",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_01",
+        "critical_sentence": "Dünkü canlı yayında köydeki tek doktora köylüler sordu.",
+        "critical_word": "doktora",
+        "role": "hard_negative",
+        "subtype": "minimal_morph_negative",
+        "morph_relation": "feature_changed",
+        "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köydeki tek doktora köylüler sordu. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+        "id": "family_raw_00725_9df62abdda_c06",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_08",
+        "critical_sentence": "Dünkü canlı yayında köylüler köydeki tek doktorun gittiği yolu sordu.",
+        "critical_word": "yolu",
+        "role": "hard_negative",
+        "subtype": "morph_distractor",
+        "morph_relation": "target_preserved",
+        "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köylüler köydeki tek doktorun gittiği yolu sordu. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+        "id": "family_raw_00725_9df62abdda_c07",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_07",
+        "critical_sentence": "Dünkü canlı yayında köylülerin tek doktoru yaşadıklarını sordu.",
+        "critical_word": "doktoru",
+        "role": "hard_negative",
+        "subtype": "allomorph_form_function_trap",
+        "morph_relation": "feature_changed",
+        "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köylülerin tek doktoru yaşadıklarını sordu. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+        "id": "family_raw_00725_9df62abdda_c08",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_05",
+        "critical_sentence": "Dünkü canlı yayında köydeki tek doktoru muhtar sordu.",
+        "critical_word": "muhtar",
+        "role": "hard_negative",
+        "subtype": "state_participant_time_trap",
+        "morph_relation": "target_preserved",
+        "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köydeki tek doktoru muhtar sordu. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+        "id": "family_raw_00725_9df62abdda_c09",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "positive_01",
+        "critical_sentence": "Dünkü canlı yayında köydeki tek doktoru köylüler sordu.",
+        "critical_word": "doktoru",
+        "role": "positive",
+        "subtype": "equivalence_positive",
+        "morph_relation": "allomorph_equivalent",
+        "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köydeki tek doktoru köylüler sordu. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+        "id": "family_raw_00725_9df62abdda_c10",
+        "relevance": 1
+      },
+      {
+        "candidate_slot": "hard_04",
+        "critical_sentence": "Dünkü canlı yayında köydeki tek eczacıyı köylüler sordu.",
+        "critical_word": "eczacıyı",
+        "role": "hard_negative",
+        "subtype": "same_morph_wrong_content",
+        "morph_relation": "same_feature_wrong_content",
+        "text": "Yerel kanal dün akşam dağ köylerindeki sağlık hizmetleri üzerine bir program yaptı. Program boyunca muhabir, köy meydanına kurulan masada konuklarla sohbet etti. Dünkü canlı yayında köydeki tek eczacıyı köylüler sordu. Yayının tekrarı hafta sonu öğle saatlerinde yeniden ekrana gelecek.",
+        "id": "family_raw_00725_9df62abdda_c11",
+        "relevance": 0
+      }
+    ],
+    "gold_id": "family_raw_00725_9df62abdda_c10",
+    "qrels": {
+      "family_raw_00725_9df62abdda_c01": 0,
+      "family_raw_00725_9df62abdda_c02": 0,
+      "family_raw_00725_9df62abdda_c03": 0,
+      "family_raw_00725_9df62abdda_c04": 0,
+      "family_raw_00725_9df62abdda_c05": 0,
+      "family_raw_00725_9df62abdda_c06": 0,
+      "family_raw_00725_9df62abdda_c07": 0,
+      "family_raw_00725_9df62abdda_c08": 0,
+      "family_raw_00725_9df62abdda_c09": 0,
+      "family_raw_00725_9df62abdda_c10": 1,
+      "family_raw_00725_9df62abdda_c11": 0
+    },
+    "source_type": "llm_generated_cascade_judged",
+    "memory_tags": {
+      "morphology": {
+        "phenomenon": "ALLO.ACC",
+        "macro": "derivation_nonfinite_allomorphy",
+        "objective": "allomorph_invariance",
+        "layer": "single",
+        "feature_components": [
+          "ALLO",
+          "ACC"
+        ],
+        "surface_forms": [
+          "-ı",
+          "-i",
+          "-u",
+          "-ü",
+          "-yı",
+          "-yi"
+        ],
+        "critical_lemma": "doktor",
+        "contrast_delta": "aynı belirtme işlevi, ünlü uyumlu yüzey"
+      },
+      "semantics": {
+        "frame_id": "frame_00725",
+        "narrative_tag": "koy_hekiminin_yayinda_anlatilmasi",
+        "event_type": "canli_yayin_anlatimi",
+        "participant_roles": [
+          "agent",
+          "theme",
+          "location"
+        ],
+        "participant_bindings": [
+          {
+            "role": "agent",
+            "participant": "köy halkı / köylüler"
+          },
+          {
+            "role": "theme",
+            "participant": "köydeki tek hekim / doktor"
+          },
+          {
+            "role": "location",
+            "participant": "dünkü canlı yayın"
+          }
+        ],
+        "polarity": "affirmative",
+        "temporal_frame": "past",
+        "scope_target": "argument"
+      },
+      "generalization": {
+        "split": "sealed_test",
+        "bucket": "lemma_holdout",
+        "tags": [
+          "lemma_holdout"
+        ],
+        "domain": "news",
+        "register": "conversational",
+        "template_id": "event_report",
+        "family_mode": "strict_minimal"
+      },
+      "controls": {
+        "delta": "aynı belirtme işlevi, ünlü uyumlu yüzey",
+        "invariants": [
+          "lemma",
+          "token_order",
+          "event"
+        ]
+      },
+      "provenance": {
+        "generator_id": "generator_b",
+        "source_type": "llm_generated_pending_cascade_judge"
+      }
+    },
+    "lexical_audit": {
+      "gold_word_overlap": 0.666667,
+      "hard_word_overlap_median": 0.666667,
+      "gold_hard_median_gap": 0,
+      "hards_at_or_above_gold": 7,
+      "hard_query_content_recalls": [
+        0.714286,
+        0.714286,
+        0.857143,
+        0.714286,
+        0.714286,
+        0.571429,
+        0.714286,
+        0.714286
+      ],
+      "tie_aware_gold_top_probability": {
+        "word_overlap": 0,
+        "character_3gram": 0,
+        "bm25": 0
+      },
+      "query_gold_token_edits": 4,
+      "query_gold_token_sequence_ratio": 0.705882,
+      "query_gold_word_jaccard": 0.545455,
+      "query_gold_lexical_band_ok": true,
+      "content_preserving_hards": 7
+    },
+    "provenance": {
+      "generator_id": "generator_b",
+      "refill_round": 3,
+      "rejected_replacements": [],
+      "generator_attempts": [
+        {
+          "execution_source_sha256": {
+            "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+            "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+            "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+            "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+            "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+            "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+            "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+            "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+            "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+            "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+            "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+            "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+          },
+          "provider": "claude_cli",
+          "model": "claude-opus-5-5",
+          "request_hash": "a880867f043534a18e4d2aad45d9e558096162ccadc68f1e76be3e4b9ba8f611",
+          "cache_hit": false,
+          "usage": {
+            "total_cost_usd": 0.20300079999999998,
+            "duration_ms": 68662,
+            "duration_api_ms": 68292,
+            "num_turns": 2,
+            "usage": {
+              "input_tokens": 2,
+              "cache_creation_input_tokens": 8799,
+              "cache_read_input_tokens": 1704,
+              "output_tokens": 6613,
+              "output_tokens_details": {
+                "thinking_tokens": 5400
+              },
+              "server_tool_use": {
+                "web_search_requests": 0,
+                "web_fetch_requests": 0
+              },
+              "service_tier": "standard",
+              "cache_creation": {
+                "ephemeral_1h_input_tokens": 8799,
+                "ephemeral_5m_input_tokens": 0
+              },
+              "inference_geo": "global",
+              "iterations": [
+                {
+                  "input_tokens": 2,
+                  "output_tokens": 6613,
+                  "cache_read_input_tokens": 1704,
+                  "cache_creation_input_tokens": 8799,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 8799
+                  },
+                  "type": "message"
+                }
+              ],
+              "speed": "standard",
+              "fallback_credit": null
+            },
+            "wall_seconds": 70.656,
+            "model_usage": {
+              "claude-opus-5-5": {
+                "inputTokens": 2,
+                "outputTokens": 6613,
+                "cacheReadInputTokens": 1704,
+                "cacheCreationInputTokens": 8799,
+                "webSearchRequests": 0,
+                "costUSD": 0.20300079999999998,
+                "contextWindow": 1000000,
+                "maxOutputTokens": 128000,
+                "thinkingTokens": 5400,
+                "cacheCreationEphemeral5mInputTokens": 0,
+                "cacheCreationEphemeral1hInputTokens": 8799,
+                "canonicalModel": "claude-opus-5-5",
+                "provider": "firstParty",
+                "costBasis": "list"
+              }
+            }
+          },
+          "actual_model": "claude-opus-5-5",
+          "route_provider": "claude_cli",
+          "shared_batch_request": true,
+          "batch_size": 1,
+          "batch_member_index": 0
+        }
+      ],
+      "judges": {
+        "semantic": [
+          {
+            "execution_source_sha256": {
+              "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+              "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+              "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+              "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+              "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+              "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+              "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+              "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+              "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+              "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+              "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+              "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+            },
+            "provider": "openrouter",
+            "model": "deepseek/deepseek-v4-flash-0731",
+            "request_hash": "1b0ad6a9dadec1a77a5f9bd01ed782e7322e836f996315d8a9b1e01401fb31d6",
+            "cache_hit": false,
+            "usage": {
+              "prompt_tokens": 2449,
+              "completion_tokens": 453,
+              "total_tokens": 2902,
+              "cost": 0.00044705,
+              "is_byok": false,
+              "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+              },
+              "cost_details": {
+                "upstream_inference_cost": 0.00044705,
+                "upstream_inference_prompt_cost": 0.00034286,
+                "upstream_inference_completions_cost": 0.00010419
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0,
+                "image_tokens": 0,
+                "audio_tokens": 0
+              },
+              "transport_attempts": [
+                {
+                  "max_tokens": 2600,
+                  "finish_reason": "stop",
+                  "content_chars": 1090,
+                  "provider": "Wafer",
+                  "model": "deepseek/deepseek-v4-flash-0731",
+                  "usage": {
+                    "prompt_tokens": 2449,
+                    "completion_tokens": 453,
+                    "total_tokens": 2902,
+                    "cost": 0.00044705,
+                    "is_byok": false,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "audio_tokens": 0,
+                      "video_tokens": 0
+                    },
+                    "cost_details": {
+                      "upstream_inference_cost": 0.00044705,
+                      "upstream_inference_prompt_cost": 0.00034286,
+                      "upstream_inference_completions_cost": 0.00010419
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 0,
+                      "image_tokens": 0,
+                      "audio_tokens": 0
+                    }
+                  }
+                }
+              ],
+              "effective_max_tokens": 2600,
+              "transport_policy": "length-budget-retry-v1"
+            },
+            "actual_model": "deepseek/deepseek-v4-flash-0731",
+            "route_provider": "Wafer"
+          }
+        ],
+        "morphology": {
+          "execution_source_sha256": {
+            "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+            "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+            "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+            "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+            "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+            "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+            "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+            "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+            "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+            "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+            "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+            "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+          },
+          "provider": "openrouter",
+          "model": "z-ai/glm-5.3-flash",
+          "request_hash": "3070108a18b70e8228f9fbb074793c724a94faf4b16a0c49e2d8627ac411711a",
+          "cache_hit": false,
+          "usage": {
+            "prompt_tokens": 2626,
+            "completion_tokens": 848,
+            "total_tokens": 3474,
+            "cost": 0.00037421,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.00037421,
+              "upstream_inference_prompt_cost": 0.00017069,
+              "upstream_inference_completions_cost": 0.00020352
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 512,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            },
+            "transport_attempts": [
+              {
+                "max_tokens": 2600,
+                "finish_reason": "stop",
+                "content_chars": 839,
+                "provider": "Wafer",
+                "model": "z-ai/glm-5.3-flash",
+                "usage": {
+                  "prompt_tokens": 2626,
+                  "completion_tokens": 848,
+                  "total_tokens": 3474,
+                  "cost": 0.00037421,
+                  "is_byok": false,
+                  "prompt_tokens_details": {
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 0,
+                    "audio_tokens": 0,
+                    "video_tokens": 0
+                  },
+                  "cost_details": {
+                    "upstream_inference_cost": 0.00037421,
+                    "upstream_inference_prompt_cost": 0.00017069,
+                    "upstream_inference_completions_cost": 0.00020352
+                  },
+                  "completion_tokens_details": {
+                    "reasoning_tokens": 512,
+                    "image_tokens": 0,
+                    "audio_tokens": 0
+                  }
+                }
+              }
+            ],
+            "effective_max_tokens": 2600,
+            "transport_policy": "length-budget-retry-v1"
+          },
+          "actual_model": "z-ai/glm-5.3-flash",
+          "route_provider": "Wafer"
+        }
+      },
+      "prompt_version": "test-prompts-3.9.6-glm53-possessive-calibration"
+    },
+    "qc": {
+      "deterministic": "pass",
+      "judging": {
+        "semantic": {
+          "order_stable": true,
+          "passes": [
+            {
+              "answers_query": [
+                "family_raw_00725_9df62abdda_c10"
+              ],
+              "confidence": 80,
+              "abstain": false,
+              "family_naturalness": 4,
+              "candidate_naturalness_min": 1,
+              "support_mismatches": [],
+              "unnatural_candidate_ids": [
+                "family_raw_00725_9df62abdda_c06",
+                "family_raw_00725_9df62abdda_c05",
+                "family_raw_00725_9df62abdda_c02",
+                "family_raw_00725_9df62abdda_c08"
+              ],
+              "internally_inconsistent_candidates": [],
+              "length_or_style_artifact": false,
+              "authoritative": false,
+              "relevance_authoritative": false,
+              "quality_authoritative": false,
+              "notes": "Sorgu, köy halkının dünkü canlı yayında köydeki tek hekimi anlattığını söylüyor. c10, 'köydeki tek doktoru köylüler anlattı' ile birebir karşılıyor. c09'da anlatan 'muhtar' olarak daraltılmış; c11'de 'eczacı' farklı varlık; c04 ve c03 konu dışı; c07'de 'doktorun gittiği yol' farklı içerik; c01'de 'doktorları tek tek' çoğul ve tek hekimle çelişiyor. c06, c05, c02 ve c08'de rol/yapı bozuklukları var: c06 'doktora köylüler anlattı' anlamsız, c05 'doktorla köylüler anlattı' eksik, c02 'doktor köylüleri anlattı' ters rol, c08 'köylülerin tek doktoru yaşadıklarını anlattı' özne-nesne uyumsuz. Family genel olarak doğal, ancak bu yapı bozuklukları nedeniyle 4."
+            }
+          ],
+          "family_naturalness": 4,
+          "candidate_naturalness_min": 1,
+          "confidence_min": 80
+        },
+        "morphology": {
+          "confidence": 82,
+          "abstain": false,
+          "authoritative": false,
+          "morphology_failures": [],
+          "unclear_candidate_ids": [],
+          "gold_target_status": "matches_target",
+          "target_matching_candidate_ids": [
+            "family_raw_00725_9df62abdda_c01",
+            "family_raw_00725_9df62abdda_c02",
+            "family_raw_00725_9df62abdda_c04",
+            "family_raw_00725_9df62abdda_c07",
+            "family_raw_00725_9df62abdda_c08",
+            "family_raw_00725_9df62abdda_c09",
+            "family_raw_00725_9df62abdda_c10",
+            "family_raw_00725_9df62abdda_c11"
+          ],
+          "allomorph_treated_as_wrong": false,
+          "notes": "Hedef ALLO.ACC: belirtme -I allomorfı. Accusative zinciri taşıyanlar: c09/c10 'doktoru' (aynı kök, ünlü uyumlu -ı), c01 'doktorları' (çoğul+acc), c02 'köylüleri', c04 'çatısını' (POSS+ACC), c07 'yolu', c08 'yaşadıklarını', c11 'eczacıyı'. c03'te acc yok; c05 komitativ -la, c06 datif -a: geçerli komşu özellikler, biçimbilimsel olarak bozuk değil."
+        }
+      },
+      "human_review_priority": true,
+      "human_review_priority_reasons": [
+        "semantic_1:advisory_quality_finding",
+        "semantic_1:low_confidence_with_finding:80"
+      ],
+      "quality_score": 9.16705
+    }
+  },
+  "1034": {
+    "family_id": "family_raw_00866_eed470557c",
+    "slot_id": "raw_00866_eed470557c",
+    "target_split": "sealed_test",
+    "generalization_bucket": "standard",
+    "generalization_tags": [
+      "standard"
+    ],
+    "objective": "morpheme_sensitivity",
+    "macro_phenomenon": "possession_person_number",
+    "target_feature": "POSS.2SG",
+    "target_feature_label": "2. tekil iyelik",
+    "surface_forms": [
+      "-ın",
+      "-in",
+      "-un",
+      "-ün",
+      "-n"
+    ],
+    "layer": "single",
+    "domain": "health",
+    "register": "formal_record",
+    "query_sentence_count": 1,
+    "passage_sentence_count": 4,
+    "critical_sentence_position": 4,
+    "family_mode": "strict_minimal",
+    "query_expression": "morph_explicit",
+    "query_gold_lexical_band": "low",
+    "hard_profile": [
+      {
+        "slot": "hard_01",
+        "subtype": "minimal_morph_negative",
+        "focus": "yalnız hedef morfolojik karşıtlık"
+      },
+      {
+        "slot": "hard_02",
+        "subtype": "same_lemma_wrong_inflection",
+        "focus": "aynı kritik lemma, yanlış çekim"
+      },
+      {
+        "slot": "hard_03",
+        "subtype": "related_feature_negative",
+        "focus": "hedefe komşu ikinci morfolojik özellik yanlış"
+      },
+      {
+        "slot": "hard_04",
+        "subtype": "same_morph_wrong_content",
+        "focus": "hedef morfoloji doğru, önerme içeriği yanlış"
+      },
+      {
+        "slot": "hard_05",
+        "subtype": "state_participant_time_trap",
+        "focus": "durum, katılımcı, kişi veya zaman yanlış"
+      },
+      {
+        "slot": "hard_06",
+        "subtype": "close_paraphrase_wrong_meaning",
+        "focus": "yakın paraphrase, temel önerme yanlış"
+      },
+      {
+        "slot": "hard_07",
+        "subtype": "noun_possessor_number_trap",
+        "focus": "nesnenin sayısı ile sahibin sayısı karıştırılmış"
+      },
+      {
+        "slot": "hard_08",
+        "subtype": "morph_distractor",
+        "focus": "hedef biçim yanlış olay veya sözcüğe bağlı"
+      }
+    ],
+    "strict_minimal_pair": true,
+    "generator_id": "generator_b",
+    "semantic_frame_id": "frame_00866",
+    "semantic_profile": {
+      "narrative_tag": "ates_dusunce_serum_cikarma",
+      "event_type": "serum_cikarma",
+      "participant_roles": [
+        "experiencer",
+        "theme"
+      ],
+      "participant_bindings": [
+        {
+          "role": "experiencer",
+          "participant": "Deniz"
+        },
+        {
+          "role": "theme",
+          "participant": "serum"
+        }
+      ],
+      "polarity": "affirmative",
+      "temporal_frame": "future",
+      "scope_target": "embedded_clause"
+    },
+    "template_id": "temporal_subordinate",
+    "critical_lemma": "ateş",
+    "critical_word_query": "ateşinin",
+    "critical_word_positive": "ateşin",
+    "feature_delta": "senin ↔ başkasının",
+    "edit_script": {
+      "applies": true,
+      "positive_form": "ateşin",
+      "minimal_negative_form": "ateşi",
+      "operation": "yalnız POSS.2SG biçimini değiştir",
+      "changed_feature": "POSS.2SG",
+      "invariants": [
+        "lemma",
+        "token_order",
+        "event"
+      ]
+    },
+    "query": "Senin ateşinin düşmesinin ardından serum çıkarılacak.",
+    "context_sentences": [
+      "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır.",
+      "Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir.",
+      "Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir."
+    ],
+    "candidates": [
+      {
+        "candidate_slot": "hard_07",
+        "critical_sentence": "Serum, ateşleri düştükten sonra çıkarılacak.",
+        "critical_word": "ateşleri",
+        "role": "hard_negative",
+        "subtype": "noun_possessor_number_trap",
+        "morph_relation": "feature_changed",
+        "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşleri düştükten sonra çıkarılacak.",
+        "id": "family_raw_00866_eed470557c_c01",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_08",
+        "critical_sentence": "Ateş düştükten sonra serum değil, bandajın çıkarılacak.",
+        "critical_word": "bandajın",
+        "role": "hard_negative",
+        "subtype": "morph_distractor",
+        "morph_relation": "target_preserved",
+        "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Ateş düştükten sonra serum değil, bandajın çıkarılacak.",
+        "id": "family_raw_00866_eed470557c_c02",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_01",
+        "critical_sentence": "Serum, ateşi düştükten sonra çıkarılacak.",
+        "critical_word": "ateşi",
+        "role": "hard_negative",
+        "subtype": "minimal_morph_negative",
+        "morph_relation": "feature_changed",
+        "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşi düştükten sonra çıkarılacak.",
+        "id": "family_raw_00866_eed470557c_c03",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_03",
+        "critical_sentence": "Serum, ateşiniz düştükten sonra çıkarılacak.",
+        "critical_word": "ateşiniz",
+        "role": "hard_negative",
+        "subtype": "related_feature_negative",
+        "morph_relation": "feature_changed",
+        "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşiniz düştükten sonra çıkarılacak.",
+        "id": "family_raw_00866_eed470557c_c04",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "easy_01",
+        "critical_sentence": "Deniz'in kahvaltısında süt yerine ayran verilecek.",
+        "critical_word": "kahvaltısında",
+        "role": "easy_negative",
+        "subtype": "easy_negative",
+        "morph_relation": "same_domain_off_intent",
+        "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Deniz'in kahvaltısında süt yerine ayran verilecek.",
+        "id": "family_raw_00866_eed470557c_c05",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_02",
+        "critical_sentence": "Serum, ateşim düştükten sonra çıkarılacak.",
+        "critical_word": "ateşim",
+        "role": "hard_negative",
+        "subtype": "same_lemma_wrong_inflection",
+        "morph_relation": "wrong_inflection",
+        "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşim düştükten sonra çıkarılacak.",
+        "id": "family_raw_00866_eed470557c_c06",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "positive_01",
+        "critical_sentence": "Serum, ateşin düştükten sonra çıkarılacak.",
+        "critical_word": "ateşin",
+        "role": "positive",
+        "subtype": "equivalence_positive",
+        "morph_relation": "target_preserved",
+        "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşin düştükten sonra çıkarılacak.",
+        "id": "family_raw_00866_eed470557c_c07",
+        "relevance": 1
+      },
+      {
+        "candidate_slot": "easy_02",
+        "critical_sentence": "Kan alma için Deniz'in annesi sabah servise çağrıldı.",
+        "critical_word": "annesi",
+        "role": "easy_negative",
+        "subtype": "easy_negative",
+        "morph_relation": "same_domain_off_intent",
+        "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Kan alma için Deniz'in annesi sabah servise çağrıldı.",
+        "id": "family_raw_00866_eed470557c_c08",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_06",
+        "critical_sentence": "Serum, ateşin düştükten sonra da çıkarılmayacak.",
+        "critical_word": "ateşin",
+        "role": "hard_negative",
+        "subtype": "close_paraphrase_wrong_meaning",
+        "morph_relation": "target_preserved",
+        "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşin düştükten sonra da çıkarılmayacak.",
+        "id": "family_raw_00866_eed470557c_c09",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_05",
+        "critical_sentence": "Serum, ateşin düşmeden önce çıkarılacak.",
+        "critical_word": "ateşin",
+        "role": "hard_negative",
+        "subtype": "state_participant_time_trap",
+        "morph_relation": "target_preserved",
+        "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, ateşin düşmeden önce çıkarılacak.",
+        "id": "family_raw_00866_eed470557c_c10",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_04",
+        "critical_sentence": "Serum, öksürüğün geçtikten sonra çıkarılacak.",
+        "critical_word": "öksürüğün",
+        "role": "hard_negative",
+        "subtype": "same_morph_wrong_content",
+        "morph_relation": "same_feature_wrong_content",
+        "text": "Bu bilgilendirme notu, çocuk servisinde yatan dokuz yaşındaki Deniz için sorumlu hemşire tarafından hazırlanmıştır. Deniz, aynı odada ağabeyi Efe ile birlikte takip edilmektedir. Bu not, taburcu öncesi hazırlanan bilgilendirme metnidir. Serum, öksürüğün geçtikten sonra çıkarılacak.",
+        "id": "family_raw_00866_eed470557c_c11",
+        "relevance": 0
+      }
+    ],
+    "gold_id": "family_raw_00866_eed470557c_c07",
+    "qrels": {
+      "family_raw_00866_eed470557c_c01": 0,
+      "family_raw_00866_eed470557c_c02": 0,
+      "family_raw_00866_eed470557c_c03": 0,
+      "family_raw_00866_eed470557c_c04": 0,
+      "family_raw_00866_eed470557c_c05": 0,
+      "family_raw_00866_eed470557c_c06": 0,
+      "family_raw_00866_eed470557c_c07": 1,
+      "family_raw_00866_eed470557c_c08": 0,
+      "family_raw_00866_eed470557c_c09": 0,
+      "family_raw_00866_eed470557c_c10": 0,
+      "family_raw_00866_eed470557c_c11": 0
+    },
+    "source_type": "llm_generated_cascade_judged",
+    "memory_tags": {
+      "morphology": {
+        "phenomenon": "POSS.2SG",
+        "macro": "possession_person_number",
+        "objective": "morpheme_sensitivity",
+        "layer": "single",
+        "feature_components": [
+          "POSS",
+          "2SG"
+        ],
+        "surface_forms": [
+          "-ın",
+          "-in",
+          "-un",
+          "-ün",
+          "-n"
+        ],
+        "critical_lemma": "ateş",
+        "contrast_delta": "senin ↔ başkasının"
+      },
+      "semantics": {
+        "frame_id": "frame_00866",
+        "narrative_tag": "ates_dusunce_serum_cikarma",
+        "event_type": "serum_cikarma",
+        "participant_roles": [
+          "experiencer",
+          "theme"
+        ],
+        "participant_bindings": [
+          {
+            "role": "experiencer",
+            "participant": "Deniz"
+          },
+          {
+            "role": "theme",
+            "participant": "serum"
+          }
+        ],
+        "polarity": "affirmative",
+        "temporal_frame": "future",
+        "scope_target": "embedded_clause"
+      },
+      "generalization": {
+        "split": "sealed_test",
+        "bucket": "standard",
+        "tags": [
+          "standard"
+        ],
+        "domain": "health",
+        "register": "formal_record",
+        "template_id": "temporal_subordinate",
+        "family_mode": "strict_minimal"
+      },
+      "controls": {
+        "delta": "senin ↔ başkasının",
+        "invariants": [
+          "lemma",
+          "token_order",
+          "event"
+        ]
+      },
+      "provenance": {
+        "generator_id": "generator_b",
+        "source_type": "llm_generated_pending_cascade_judge"
+      }
+    },
+    "lexical_audit": {
+      "gold_word_overlap": 0.333333,
+      "hard_word_overlap_median": 0.333333,
+      "gold_hard_median_gap": 0,
+      "hards_at_or_above_gold": 7,
+      "hard_query_content_recalls": [
+        0.333333,
+        0.333333,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.666667,
+        0.333333
+      ],
+      "tie_aware_gold_top_probability": {
+        "word_overlap": 0.125,
+        "character_3gram": 0,
+        "bm25": 0.142857
+      },
+      "query_gold_token_edits": 5,
+      "query_gold_token_sequence_ratio": 0.363636,
+      "query_gold_word_jaccard": 0.222222,
+      "query_gold_lexical_band_ok": true,
+      "content_preserving_hards": 1
+    },
+    "provenance": {
+      "generator_id": "generator_b",
+      "refill_round": 3,
+      "rejected_replacements": [],
+      "generator_attempts": [
+        {
+          "execution_source_sha256": {
+            "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+            "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+            "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+            "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+            "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+            "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+            "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+            "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+            "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+            "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+            "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+            "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+          },
+          "provider": "claude_cli",
+          "model": "claude-opus-5-5",
+          "request_hash": "4a7bd95efc89f7dad61f1d956e69692c882f4f7315889612d5b6aae15f5558e6",
+          "cache_hit": false,
+          "usage": {
+            "total_cost_usd": 0.15930879999999997,
+            "duration_ms": 45974,
+            "duration_api_ms": 45600,
+            "num_turns": 2,
+            "usage": {
+              "input_tokens": 2,
+              "cache_creation_input_tokens": 8745,
+              "cache_read_input_tokens": 1704,
+              "output_tokens": 4450,
+              "output_tokens_details": {
+                "thinking_tokens": 3309
+              },
+              "server_tool_use": {
+                "web_search_requests": 0,
+                "web_fetch_requests": 0
+              },
+              "service_tier": "standard",
+              "cache_creation": {
+                "ephemeral_1h_input_tokens": 8745,
+                "ephemeral_5m_input_tokens": 0
+              },
+              "inference_geo": "global",
+              "iterations": [
+                {
+                  "input_tokens": 2,
+                  "output_tokens": 4450,
+                  "cache_read_input_tokens": 1704,
+                  "cache_creation_input_tokens": 8745,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 8745
+                  },
+                  "type": "message"
+                }
+              ],
+              "speed": "standard",
+              "fallback_credit": null
+            },
+            "wall_seconds": 47.964,
+            "model_usage": {
+              "claude-opus-5-5": {
+                "inputTokens": 2,
+                "outputTokens": 4450,
+                "cacheReadInputTokens": 1704,
+                "cacheCreationInputTokens": 8745,
+                "webSearchRequests": 0,
+                "costUSD": 0.15930879999999997,
+                "contextWindow": 1000000,
+                "maxOutputTokens": 128000,
+                "thinkingTokens": 3309,
+                "cacheCreationEphemeral5mInputTokens": 0,
+                "cacheCreationEphemeral1hInputTokens": 8745,
+                "canonicalModel": "claude-opus-5-5",
+                "provider": "firstParty",
+                "costBasis": "list"
+              }
+            }
+          },
+          "actual_model": "claude-opus-5-5",
+          "route_provider": "claude_cli",
+          "shared_batch_request": true,
+          "batch_size": 1,
+          "batch_member_index": 0
+        },
+        {
+          "execution_source_sha256": {
+            "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+            "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+            "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+            "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+            "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+            "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+            "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+            "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+            "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+            "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+            "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+            "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+          },
+          "provider": "claude_cli",
+          "model": "claude-opus-5-5",
+          "request_hash": "60853b0d91367e2ea97ac16b13142a58861c7d1ea5af4537f9dca6ce0a2e67ae",
+          "cache_hit": false,
+          "usage": {
+            "total_cost_usd": 0.1501838,
+            "duration_ms": 31066,
+            "duration_api_ms": 30670,
+            "num_turns": 2,
+            "usage": {
+              "input_tokens": 2,
+              "cache_creation_input_tokens": 9931,
+              "cache_read_input_tokens": 1639,
+              "output_tokens": 3520,
+              "output_tokens_details": {
+                "thinking_tokens": 2327
+              },
+              "server_tool_use": {
+                "web_search_requests": 0,
+                "web_fetch_requests": 0
+              },
+              "service_tier": "standard",
+              "cache_creation": {
+                "ephemeral_1h_input_tokens": 9931,
+                "ephemeral_5m_input_tokens": 0
+              },
+              "inference_geo": "global",
+              "iterations": [
+                {
+                  "input_tokens": 2,
+                  "output_tokens": 3520,
+                  "cache_read_input_tokens": 1639,
+                  "cache_creation_input_tokens": 9931,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 9931
+                  },
+                  "type": "message"
+                }
+              ],
+              "speed": "standard",
+              "fallback_credit": null
+            },
+            "wall_seconds": 32.919,
+            "model_usage": {
+              "claude-opus-5-5": {
+                "inputTokens": 2,
+                "outputTokens": 3520,
+                "cacheReadInputTokens": 1639,
+                "cacheCreationInputTokens": 9931,
+                "webSearchRequests": 0,
+                "costUSD": 0.1501838,
+                "contextWindow": 1000000,
+                "maxOutputTokens": 128000,
+                "thinkingTokens": 2327,
+                "cacheCreationEphemeral5mInputTokens": 0,
+                "cacheCreationEphemeral1hInputTokens": 9931,
+                "canonicalModel": "claude-opus-5-5",
+                "provider": "firstParty",
+                "costBasis": "list"
+              }
+            }
+          },
+          "actual_model": "claude-opus-5-5",
+          "route_provider": "claude_cli"
+        }
+      ],
+      "judges": {
+        "semantic": [
+          {
+            "execution_source_sha256": {
+              "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+              "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+              "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+              "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+              "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+              "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+              "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+              "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+              "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+              "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+              "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+              "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+            },
+            "provider": "openrouter",
+            "model": "deepseek/deepseek-v4-flash-0731",
+            "request_hash": "ff9e1bfb8192e9ef805115c1f7585408400cbe3538b94934b27017bbb2954995",
+            "cache_hit": false,
+            "usage": {
+              "prompt_tokens": 2533,
+              "completion_tokens": 424,
+              "total_tokens": 2957,
+              "cost": 0.00045214,
+              "is_byok": false,
+              "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+              },
+              "cost_details": {
+                "upstream_inference_cost": 0.00045214,
+                "upstream_inference_prompt_cost": 0.00035462,
+                "upstream_inference_completions_cost": 0.00009752
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0,
+                "image_tokens": 0,
+                "audio_tokens": 0
+              },
+              "transport_attempts": [
+                {
+                  "max_tokens": 2600,
+                  "finish_reason": "stop",
+                  "content_chars": 1077,
+                  "provider": "Wafer",
+                  "model": "deepseek/deepseek-v4-flash-0731",
+                  "usage": {
+                    "prompt_tokens": 2533,
+                    "completion_tokens": 424,
+                    "total_tokens": 2957,
+                    "cost": 0.00045214,
+                    "is_byok": false,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "audio_tokens": 0,
+                      "video_tokens": 0
+                    },
+                    "cost_details": {
+                      "upstream_inference_cost": 0.00045214,
+                      "upstream_inference_prompt_cost": 0.00035462,
+                      "upstream_inference_completions_cost": 0.00009752
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 0,
+                      "image_tokens": 0,
+                      "audio_tokens": 0
+                    }
+                  }
+                }
+              ],
+              "effective_max_tokens": 2600,
+              "transport_policy": "length-budget-retry-v1"
+            },
+            "actual_model": "deepseek/deepseek-v4-flash-0731",
+            "route_provider": "Wafer"
+          }
+        ],
+        "morphology": {
+          "execution_source_sha256": {
+            "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+            "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+            "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+            "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+            "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+            "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+            "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+            "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+            "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+            "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+            "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+            "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+          },
+          "provider": "openrouter",
+          "model": "z-ai/glm-5.3-flash",
+          "request_hash": "5d55c701f795248907ef2e7d7b88f652eb827f67892d006f317e08fceaefacd4",
+          "cache_hit": false,
+          "usage": {
+            "prompt_tokens": 2647,
+            "completion_tokens": 505,
+            "total_tokens": 3152,
+            "cost": 0.00064955,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.00064955,
+              "upstream_inference_prompt_cost": 0.00039705,
+              "upstream_inference_completions_cost": 0.0002525
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 218,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            },
+            "transport_attempts": [
+              {
+                "max_tokens": 2600,
+                "finish_reason": "stop",
+                "content_chars": 717,
+                "provider": "Modal",
+                "model": "z-ai/glm-5.3-flash",
+                "usage": {
+                  "prompt_tokens": 2647,
+                  "completion_tokens": 505,
+                  "total_tokens": 3152,
+                  "cost": 0.00064955,
+                  "is_byok": false,
+                  "prompt_tokens_details": {
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 0,
+                    "audio_tokens": 0,
+                    "video_tokens": 0
+                  },
+                  "cost_details": {
+                    "upstream_inference_cost": 0.00064955,
+                    "upstream_inference_prompt_cost": 0.00039705,
+                    "upstream_inference_completions_cost": 0.0002525
+                  },
+                  "completion_tokens_details": {
+                    "reasoning_tokens": 218,
+                    "image_tokens": 0,
+                    "audio_tokens": 0
+                  }
+                }
+              }
+            ],
+            "effective_max_tokens": 2600,
+            "transport_policy": "length-budget-retry-v1"
+          },
+          "actual_model": "z-ai/glm-5.3-flash",
+          "route_provider": "Modal"
+        }
+      },
+      "prompt_version": "test-prompts-3.9.6-glm53-possessive-calibration"
+    },
+    "qc": {
+      "deterministic": "pass",
+      "judging": {
+        "semantic": {
+          "order_stable": true,
+          "passes": [
+            {
+              "answers_query": [
+                "family_raw_00866_eed470557c_c03",
+                "family_raw_00866_eed470557c_c07"
+              ],
+              "confidence": 80,
+              "abstain": false,
+              "family_naturalness": 3,
+              "candidate_naturalness_min": 1,
+              "support_mismatches": [
+                "family_raw_00866_eed470557c_c03"
+              ],
+              "unnatural_candidate_ids": [
+                "family_raw_00866_eed470557c_c10",
+                "family_raw_00866_eed470557c_c09",
+                "family_raw_00866_eed470557c_c06"
+              ],
+              "internally_inconsistent_candidates": [],
+              "length_or_style_artifact": false,
+              "authoritative": false,
+              "relevance_authoritative": false,
+              "quality_authoritative": false,
+              "notes": "Sorgu, ateş düştükten sonra serumun çıkarılacağını söylüyor. c03 ve c07 bu koşulu birebir karşılıyor. c01 'ateşleri' çoğul kullanımı ve c04 'ateşiniz' ikinci çoğul kişi kullanımı, sorgudaki tekil 'ateşinin' ve sen dili bağlamıyla tam örtüşmediği için tam relevant sayılmadı. c10 'düşmeden önce' ifadesiyle sorguyla çelişiyor; c09 'çıkarılmayacak' olumsuzu ve c06 'ateşim' birinci tekil kişi kullanımı doğal değil. c02 serum yerine bandajdan bahsediyor, c05 ayran, c08 kan alma, c11 öksürük konusuyla sorguyla ilgisiz. Family genelinde ortak giriş cümleleri tekrarlıyor; bu bir stil artefaktı değil, ancak bazı adaylardaki kişi/olumsuzluk sapmaları yapaylık yaratıyor."
+            }
+          ],
+          "family_naturalness": 3,
+          "candidate_naturalness_min": 1,
+          "confidence_min": 80
+        },
+        "morphology": {
+          "confidence": 92,
+          "abstain": false,
+          "authoritative": true,
+          "morphology_failures": [],
+          "unclear_candidate_ids": [],
+          "gold_target_status": "matches_target",
+          "target_matching_candidate_ids": [
+            "family_raw_00866_eed470557c_c07",
+            "family_raw_00866_eed470557c_c09",
+            "family_raw_00866_eed470557c_c10",
+            "family_raw_00866_eed470557c_c11"
+          ],
+          "allomorph_treated_as_wrong": false,
+          "notes": "Hedef POSS.2SG ('senin ateşin/öksürüğün'). c07 'ateşin düştükten sonra', c09 'ateşin ... da', c10 'ateşin düşmeden önce' ve c11 'öksürüğün geçtikten' 2. tekil iyelik zincirini taşır. c03 'ateşi' (POSS.3SG/akk.), c04 'ateşiniz' (POSS.2PL), c06 'ateşim' (POSS.1SG), c01 'ateşleri' (POSS.3PL), c02/c05/c08 iyelik taşımayan geçerli cümlelerdir; hiçbiri biçimbilimsel olarak bozuk değil."
+        }
+      },
+      "human_review_priority": true,
+      "human_review_priority_reasons": [
+        "semantic_1:advisory_quality_finding",
+        "semantic_1:advisory_relevance_mismatch",
+        "semantic_1:low_confidence_with_finding:80"
+      ],
+      "quality_score": 8.17519
+    }
+  },
+  "1043": {
+    "family_id": "family_raw_00883_9816717940",
+    "slot_id": "raw_00883_9816717940",
+    "target_split": "sealed_test",
+    "generalization_bucket": "lemma_holdout",
+    "generalization_tags": [
+      "lemma_holdout",
+      "domain_shift"
+    ],
+    "objective": "composition",
+    "macro_phenomenon": "suffix_chain_composition",
+    "target_feature": "CNTR",
+    "target_feature_label": "karşı-olgusal koşul",
+    "surface_forms": [
+      "-saydı",
+      "-seydi"
+    ],
+    "layer": "chain",
+    "domain": "health",
+    "register": "conversational",
+    "query_sentence_count": 2,
+    "passage_sentence_count": 2,
+    "critical_sentence_position": 1,
+    "family_mode": "controlled_diverse",
+    "query_expression": "morph_explicit",
+    "query_gold_lexical_band": "high",
+    "hard_profile": [
+      {
+        "slot": "hard_01",
+        "subtype": "controlled_morph_negative",
+        "focus": "aynı olay ve hedef karşıtlık, farklı doğal sözdizimi"
+      },
+      {
+        "slot": "hard_02",
+        "subtype": "same_lemma_wrong_inflection",
+        "focus": "aynı kritik lemma, yanlış çekim"
+      },
+      {
+        "slot": "hard_03",
+        "subtype": "related_feature_negative",
+        "focus": "hedefe komşu ikinci morfolojik özellik yanlış"
+      },
+      {
+        "slot": "hard_04",
+        "subtype": "same_morph_wrong_content",
+        "focus": "hedef morfoloji doğru, önerme içeriği yanlış"
+      },
+      {
+        "slot": "hard_05",
+        "subtype": "state_participant_time_trap",
+        "focus": "durum, katılımcı, kişi veya zaman yanlış"
+      },
+      {
+        "slot": "hard_06",
+        "subtype": "close_paraphrase_wrong_meaning",
+        "focus": "yakın paraphrase, temel önerme yanlış"
+      },
+      {
+        "slot": "hard_07",
+        "subtype": "partial_chain_negative",
+        "focus": "ek zincirinin yalnız bir parçası doğru"
+      },
+      {
+        "slot": "hard_08",
+        "subtype": "scope_attachment_trap",
+        "focus": "ek zincirinin kapsamı veya bağlanması yanlış"
+      }
+    ],
+    "strict_minimal_pair": false,
+    "generator_id": "generator_b",
+    "semantic_frame_id": "frame_00883",
+    "semantic_profile": {
+      "narrative_tag": "unutulan_gunes_kremi_omuz_yanigi",
+      "event_type": "karsi_olgusal_koruma_ihmali",
+      "participant_roles": [
+        "experiencer",
+        "theme",
+        "patient",
+        "location"
+      ],
+      "participant_bindings": [
+        {
+          "role": "experiencer",
+          "participant": "konuşan kişi (ben)"
+        },
+        {
+          "role": "theme",
+          "participant": "güneş kremi"
+        },
+        {
+          "role": "patient",
+          "participant": "omuzlarım"
+        },
+        {
+          "role": "location",
+          "participant": "plaj"
+        }
+      ],
+      "polarity": "conditional",
+      "temporal_frame": "past",
+      "scope_target": "predicate"
+    },
+    "template_id": "personal_recollection",
+    "critical_lemma": "sür",
+    "critical_word_query": "sürseydim",
+    "critical_word_positive": "sürseydim",
+    "feature_delta": "olmadı ama olsaydı ↔ gerçekten oldu",
+    "edit_script": {
+      "applies": false,
+      "positive_form": "",
+      "minimal_negative_form": "",
+      "operation": "",
+      "changed_feature": "",
+      "invariants": []
+    },
+    "query": "Geçen yaz plajda güneş kremi sürseydim omuzlarım öyle yanmazdı. Kremi o gün otelde unutmuştum.",
+    "context_sentences": [
+      "O yaz ailemle birlikte otelde bir hafta tatil yapmıştık."
+    ],
+    "candidates": [
+      {
+        "candidate_slot": "easy_01",
+        "critical_sentence": "Geçen yaz plajdayken kızımın kulağı ağrımıştı; otelin yakınındaki sağlık ocağına gitmiştik.",
+        "critical_word": "kulağı",
+        "role": "easy_negative",
+        "subtype": "easy_negative",
+        "morph_relation": "same_domain_off_intent",
+        "text": "Geçen yaz plajdayken kızımın kulağı ağrımıştı; otelin yakınındaki sağlık ocağına gitmiştik. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
+        "id": "family_raw_00883_9816717940_c01",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_06",
+        "critical_sentence": "Geçen yaz plajda güneş kremi sürseydim bile omuzlarım öyle yanardı; kremi o gün otelde unutmuştum.",
+        "critical_word": "sürseydim",
+        "role": "hard_negative",
+        "subtype": "close_paraphrase_wrong_meaning",
+        "morph_relation": "target_preserved",
+        "text": "Geçen yaz plajda güneş kremi sürseydim bile omuzlarım öyle yanardı; kremi o gün otelde unutmuştum. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
+        "id": "family_raw_00883_9816717940_c02",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_03",
+        "critical_sentence": "Geçen yaz plajda güneş kremi sürmüşüm, yine de omuzlarım öyle yandı.",
+        "critical_word": "sürmüşüm",
+        "role": "hard_negative",
+        "subtype": "related_feature_negative",
+        "morph_relation": "feature_changed",
+        "text": "Geçen yaz plajda güneş kremi sürmüşüm, yine de omuzlarım öyle yandı. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
+        "id": "family_raw_00883_9816717940_c03",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_08",
+        "critical_sentence": "Kremi o gün otelde unutmamıştım; plajda güneş kremi sürmeseydim omuzlarım öyle yanmazdı.",
+        "critical_word": "sürmeseydim",
+        "role": "hard_negative",
+        "subtype": "scope_attachment_trap",
+        "morph_relation": "scope_changed",
+        "text": "Kremi o gün otelde unutmamıştım; plajda güneş kremi sürmeseydim omuzlarım öyle yanmazdı. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
+        "id": "family_raw_00883_9816717940_c04",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_01",
+        "critical_sentence": "Geçen yaz plajda güneş kremi sürdüm ama omuzlarım yine de öyle yandı.",
+        "critical_word": "sürdüm",
+        "role": "hard_negative",
+        "subtype": "controlled_morph_negative",
+        "morph_relation": "feature_changed",
+        "text": "Geçen yaz plajda güneş kremi sürdüm ama omuzlarım yine de öyle yandı. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
+        "id": "family_raw_00883_9816717940_c05",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_05",
+        "critical_sentence": "Geçen yaz plajda kızım güneş kremi sürseydi omuzları öyle yanmazdı; kremi o gün otelde unutmuştum.",
+        "critical_word": "sürseydi",
+        "role": "hard_negative",
+        "subtype": "state_participant_time_trap",
+        "morph_relation": "target_preserved",
+        "text": "Geçen yaz plajda kızım güneş kremi sürseydi omuzları öyle yanmazdı; kremi o gün otelde unutmuştum. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
+        "id": "family_raw_00883_9816717940_c06",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_04",
+        "critical_sentence": "Geçen yaz plajda tişört giyseydim omuzlarım öyle yanmazdı; ama o gün tişörtüm yanımda değildi.",
+        "critical_word": "giyseydim",
+        "role": "hard_negative",
+        "subtype": "same_morph_wrong_content",
+        "morph_relation": "same_feature_wrong_content",
+        "text": "Geçen yaz plajda tişört giyseydim omuzlarım öyle yanmazdı; ama o gün tişörtüm yanımda değildi. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
+        "id": "family_raw_00883_9816717940_c07",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_02",
+        "critical_sentence": "Normalde plajda güneş kremi sürersem omuzlarım öyle yanmaz; geçen yaz kremi otelde unuttuğum için yandı.",
+        "critical_word": "sürersem",
+        "role": "hard_negative",
+        "subtype": "same_lemma_wrong_inflection",
+        "morph_relation": "wrong_inflection",
+        "text": "Normalde plajda güneş kremi sürersem omuzlarım öyle yanmaz; geçen yaz kremi otelde unuttuğum için yandı. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
+        "id": "family_raw_00883_9816717940_c08",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_07",
+        "critical_sentence": "Geçen yaz plajda omuzlarım yanarken güneş kremi sürsem geçer diye düşünmüştüm; oysa kremi otelde unutmuştum.",
+        "critical_word": "sürsem",
+        "role": "hard_negative",
+        "subtype": "partial_chain_negative",
+        "morph_relation": "chain_partial",
+        "text": "Geçen yaz plajda omuzlarım yanarken güneş kremi sürsem geçer diye düşünmüştüm; oysa kremi otelde unutmuştum. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
+        "id": "family_raw_00883_9816717940_c09",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "positive_01",
+        "critical_sentence": "Geçen yaz kremi o gün otelde unuttuğumdan plajda süremedim; sürseydim omuzlarım bu kadar yanmazdı.",
+        "critical_word": "sürseydim",
+        "role": "positive",
+        "subtype": "equivalence_positive",
+        "morph_relation": "target_preserved",
+        "text": "Geçen yaz kremi o gün otelde unuttuğumdan plajda süremedim; sürseydim omuzlarım bu kadar yanmazdı. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
+        "id": "family_raw_00883_9816717940_c10",
+        "relevance": 1
+      },
+      {
+        "candidate_slot": "easy_02",
+        "critical_sentence": "O tatilde otelin havuzunda kayıp dizimi incitmiştim; bir hafta boyunca sargıyla dolaştım.",
+        "critical_word": "dizimi",
+        "role": "easy_negative",
+        "subtype": "easy_negative",
+        "morph_relation": "same_domain_off_intent",
+        "text": "O tatilde otelin havuzunda kayıp dizimi incitmiştim; bir hafta boyunca sargıyla dolaştım. O yaz ailemle birlikte otelde bir hafta tatil yapmıştık.",
+        "id": "family_raw_00883_9816717940_c11",
+        "relevance": 0
+      }
+    ],
+    "gold_id": "family_raw_00883_9816717940_c10",
+    "qrels": {
+      "family_raw_00883_9816717940_c01": 0,
+      "family_raw_00883_9816717940_c02": 0,
+      "family_raw_00883_9816717940_c03": 0,
+      "family_raw_00883_9816717940_c04": 0,
+      "family_raw_00883_9816717940_c05": 0,
+      "family_raw_00883_9816717940_c06": 0,
+      "family_raw_00883_9816717940_c07": 0,
+      "family_raw_00883_9816717940_c08": 0,
+      "family_raw_00883_9816717940_c09": 0,
+      "family_raw_00883_9816717940_c10": 1,
+      "family_raw_00883_9816717940_c11": 0
+    },
+    "source_type": "llm_generated_cascade_judged",
+    "memory_tags": {
+      "morphology": {
+        "phenomenon": "CNTR",
+        "macro": "suffix_chain_composition",
+        "objective": "composition",
+        "layer": "chain",
+        "feature_components": [
+          "CNTR"
+        ],
+        "surface_forms": [
+          "-saydı",
+          "-seydi"
+        ],
+        "critical_lemma": "sür",
+        "contrast_delta": "olmadı ama olsaydı ↔ gerçekten oldu"
+      },
+      "semantics": {
+        "frame_id": "frame_00883",
+        "narrative_tag": "unutulan_gunes_kremi_omuz_yanigi",
+        "event_type": "karsi_olgusal_koruma_ihmali",
+        "participant_roles": [
+          "experiencer",
+          "theme",
+          "patient",
+          "location"
+        ],
+        "participant_bindings": [
+          {
+            "role": "experiencer",
+            "participant": "konuşan kişi (ben)"
+          },
+          {
+            "role": "theme",
+            "participant": "güneş kremi"
+          },
+          {
+            "role": "patient",
+            "participant": "omuzlarım"
+          },
+          {
+            "role": "location",
+            "participant": "plaj"
+          }
+        ],
+        "polarity": "conditional",
+        "temporal_frame": "past",
+        "scope_target": "predicate"
+      },
+      "generalization": {
+        "split": "sealed_test",
+        "bucket": "lemma_holdout",
+        "tags": [
+          "lemma_holdout",
+          "domain_shift"
+        ],
+        "domain": "health",
+        "register": "conversational",
+        "template_id": "personal_recollection",
+        "family_mode": "controlled_diverse"
+      },
+      "controls": {
+        "delta": "olmadı ama olsaydı ↔ gerçekten oldu",
+        "invariants": []
+      },
+      "provenance": {
+        "generator_id": "generator_b",
+        "source_type": "llm_generated_pending_cascade_judge"
+      }
+    },
+    "lexical_audit": {
+      "gold_word_overlap": 0.777778,
+      "hard_word_overlap_median": 0.777778,
+      "gold_hard_median_gap": 0,
+      "hards_at_or_above_gold": 5,
+      "hard_query_content_recalls": [
+        0.875,
+        0.75,
+        0.75,
+        0.75,
+        1,
+        0.625,
+        0.875,
+        0.75
+      ],
+      "tie_aware_gold_top_probability": {
+        "word_overlap": 0,
+        "character_3gram": 0,
+        "bm25": 0
+      },
+      "query_gold_token_edits": 9,
+      "query_gold_token_sequence_ratio": 0.521739,
+      "query_gold_word_jaccard": 0.4375,
+      "query_gold_lexical_band_ok": false,
+      "content_preserving_hards": 8
+    },
+    "provenance": {
+      "generator_id": "generator_b",
+      "refill_round": 1,
+      "rejected_replacements": [
+        {
+          "refill_round": 0,
+          "stage": "deterministic_validation",
+          "problems": [
+            "lexical overlap gold'u ele veriyor: gold kadar örtüşen hard=1 < 3"
+          ],
+          "generator_attempts": [
+            {
+              "execution_source_sha256": {
+                "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+                "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+                "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+                "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+                "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+                "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+                "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+                "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+                "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+                "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+                "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+                "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+              },
+              "provider": "claude_cli",
+              "model": "claude-opus-5-5",
+              "request_hash": "778d4005750e19215a5291615e2119253b7ef7029fae45b17cb9575a0b4ec435",
+              "cache_hit": false,
+              "usage": {
+                "total_cost_usd": 0.5231688,
+                "duration_ms": 164631,
+                "duration_api_ms": 164243,
+                "num_turns": 2,
+                "usage": {
+                  "input_tokens": 2,
+                  "cache_creation_input_tokens": 18860,
+                  "cache_read_input_tokens": 1704,
+                  "output_tokens": 18597,
+                  "output_tokens_details": {
+                    "thinking_tokens": 14240
+                  },
+                  "server_tool_use": {
+                    "web_search_requests": 0,
+                    "web_fetch_requests": 0
+                  },
+                  "service_tier": "standard",
+                  "cache_creation": {
+                    "ephemeral_1h_input_tokens": 18860,
+                    "ephemeral_5m_input_tokens": 0
+                  },
+                  "inference_geo": "global",
+                  "iterations": [
+                    {
+                      "input_tokens": 2,
+                      "output_tokens": 18597,
+                      "cache_read_input_tokens": 1704,
+                      "cache_creation_input_tokens": 18860,
+                      "cache_creation": {
+                        "ephemeral_5m_input_tokens": 0,
+                        "ephemeral_1h_input_tokens": 18860
+                      },
+                      "type": "message"
+                    }
+                  ],
+                  "speed": "standard",
+                  "fallback_credit": null
+                },
+                "wall_seconds": 166.788,
+                "model_usage": {
+                  "claude-opus-5-5": {
+                    "inputTokens": 2,
+                    "outputTokens": 18597,
+                    "cacheReadInputTokens": 1704,
+                    "cacheCreationInputTokens": 18860,
+                    "webSearchRequests": 0,
+                    "costUSD": 0.5231688,
+                    "contextWindow": 1000000,
+                    "maxOutputTokens": 128000,
+                    "thinkingTokens": 14240,
+                    "cacheCreationEphemeral5mInputTokens": 0,
+                    "cacheCreationEphemeral1hInputTokens": 18860,
+                    "canonicalModel": "claude-opus-5-5",
+                    "provider": "firstParty",
+                    "costBasis": "list"
+                  }
+                }
+              },
+              "actual_model": "claude-opus-5-5",
+              "route_provider": "claude_cli",
+              "shared_batch_request": true,
+              "batch_size": 3,
+              "batch_member_index": 1
+            },
+            {
+              "execution_source_sha256": {
+                "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+                "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+                "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+                "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+                "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+                "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+                "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+                "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+                "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+                "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+                "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+                "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+              },
+              "provider": "claude_cli",
+              "model": "claude-opus-5-5",
+              "request_hash": "69df7193510a4de7824bb4c43cab83b109731f255d8ffa073c5e1beb4f86e020",
+              "cache_hit": false,
+              "usage": {
+                "total_cost_usd": 0.3299998,
+                "duration_ms": 106916,
+                "duration_api_ms": 106531,
+                "num_turns": 2,
+                "usage": {
+                  "input_tokens": 2,
+                  "cache_creation_input_tokens": 10153,
+                  "cache_read_input_tokens": 1639,
+                  "output_tokens": 12422,
+                  "output_tokens_details": {
+                    "thinking_tokens": 10928
+                  },
+                  "server_tool_use": {
+                    "web_search_requests": 0,
+                    "web_fetch_requests": 0
+                  },
+                  "service_tier": "standard",
+                  "cache_creation": {
+                    "ephemeral_1h_input_tokens": 10153,
+                    "ephemeral_5m_input_tokens": 0
+                  },
+                  "inference_geo": "global",
+                  "iterations": [
+                    {
+                      "input_tokens": 2,
+                      "output_tokens": 12422,
+                      "cache_read_input_tokens": 1639,
+                      "cache_creation_input_tokens": 10153,
+                      "cache_creation": {
+                        "ephemeral_5m_input_tokens": 0,
+                        "ephemeral_1h_input_tokens": 10153
+                      },
+                      "type": "message"
+                    }
+                  ],
+                  "speed": "standard",
+                  "fallback_credit": null
+                },
+                "wall_seconds": 109.033,
+                "model_usage": {
+                  "claude-opus-5-5": {
+                    "inputTokens": 2,
+                    "outputTokens": 12422,
+                    "cacheReadInputTokens": 1639,
+                    "cacheCreationInputTokens": 10153,
+                    "webSearchRequests": 0,
+                    "costUSD": 0.3299998,
+                    "contextWindow": 1000000,
+                    "maxOutputTokens": 128000,
+                    "thinkingTokens": 10928,
+                    "cacheCreationEphemeral5mInputTokens": 0,
+                    "cacheCreationEphemeral1hInputTokens": 10153,
+                    "canonicalModel": "claude-opus-5-5",
+                    "provider": "firstParty",
+                    "costBasis": "list"
+                  }
+                }
+              },
+              "actual_model": "claude-opus-5-5",
+              "route_provider": "claude_cli"
+            }
+          ]
+        }
+      ],
+      "generator_attempts": [
+        {
+          "execution_source_sha256": {
+            "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+            "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+            "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+            "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+            "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+            "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+            "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+            "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+            "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+            "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+            "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+            "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+          },
+          "provider": "claude_cli",
+          "model": "claude-opus-5-5",
+          "request_hash": "649ed05b87bd2370b3912ef93108ce161075d4f04b07c71233fc12b79603f859",
+          "cache_hit": false,
+          "usage": {
+            "total_cost_usd": 0.2125998,
+            "duration_ms": 55734,
+            "duration_api_ms": 55363,
+            "num_turns": 2,
+            "usage": {
+              "input_tokens": 2,
+              "cache_creation_input_tokens": 10143,
+              "cache_read_input_tokens": 1639,
+              "output_tokens": 6556,
+              "output_tokens_details": {
+                "thinking_tokens": 5042
+              },
+              "server_tool_use": {
+                "web_search_requests": 0,
+                "web_fetch_requests": 0
+              },
+              "service_tier": "standard",
+              "cache_creation": {
+                "ephemeral_1h_input_tokens": 10143,
+                "ephemeral_5m_input_tokens": 0
+              },
+              "inference_geo": "global",
+              "iterations": [
+                {
+                  "input_tokens": 2,
+                  "output_tokens": 6556,
+                  "cache_read_input_tokens": 1639,
+                  "cache_creation_input_tokens": 10143,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 10143
+                  },
+                  "type": "message"
+                }
+              ],
+              "speed": "standard",
+              "fallback_credit": null
+            },
+            "wall_seconds": 57.63,
+            "model_usage": {
+              "claude-opus-5-5": {
+                "inputTokens": 2,
+                "outputTokens": 6556,
+                "cacheReadInputTokens": 1639,
+                "cacheCreationInputTokens": 10143,
+                "webSearchRequests": 0,
+                "costUSD": 0.2125998,
+                "contextWindow": 1000000,
+                "maxOutputTokens": 128000,
+                "thinkingTokens": 5042,
+                "cacheCreationEphemeral5mInputTokens": 0,
+                "cacheCreationEphemeral1hInputTokens": 10143,
+                "canonicalModel": "claude-opus-5-5",
+                "provider": "firstParty",
+                "costBasis": "list"
+              }
+            }
+          },
+          "actual_model": "claude-opus-5-5",
+          "route_provider": "claude_cli"
+        },
+        {
+          "execution_source_sha256": {
+            "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+            "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+            "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+            "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+            "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+            "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+            "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+            "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+            "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+            "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+            "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+            "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+          },
+          "provider": "claude_cli",
+          "model": "claude-opus-5-5",
+          "request_hash": "ca6cd0fa8308ec41e0516822ca52299745fc9f7fd8ecc00986ff49e211154973",
+          "cache_hit": false,
+          "usage": {
+            "total_cost_usd": 0.1598798,
+            "duration_ms": 32202,
+            "duration_api_ms": 31812,
+            "num_turns": 2,
+            "usage": {
+              "input_tokens": 2,
+              "cache_creation_input_tokens": 10163,
+              "cache_read_input_tokens": 1639,
+              "output_tokens": 3912,
+              "output_tokens_details": {
+                "thinking_tokens": 2398
+              },
+              "server_tool_use": {
+                "web_search_requests": 0,
+                "web_fetch_requests": 0
+              },
+              "service_tier": "standard",
+              "cache_creation": {
+                "ephemeral_1h_input_tokens": 10163,
+                "ephemeral_5m_input_tokens": 0
+              },
+              "inference_geo": "global",
+              "iterations": [
+                {
+                  "input_tokens": 2,
+                  "output_tokens": 3912,
+                  "cache_read_input_tokens": 1639,
+                  "cache_creation_input_tokens": 10163,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 10163
+                  },
+                  "type": "message"
+                }
+              ],
+              "speed": "standard",
+              "fallback_credit": null
+            },
+            "wall_seconds": 34.158,
+            "model_usage": {
+              "claude-opus-5-5": {
+                "inputTokens": 2,
+                "outputTokens": 3912,
+                "cacheReadInputTokens": 1639,
+                "cacheCreationInputTokens": 10163,
+                "webSearchRequests": 0,
+                "costUSD": 0.1598798,
+                "contextWindow": 1000000,
+                "maxOutputTokens": 128000,
+                "thinkingTokens": 2398,
+                "cacheCreationEphemeral5mInputTokens": 0,
+                "cacheCreationEphemeral1hInputTokens": 10163,
+                "canonicalModel": "claude-opus-5-5",
+                "provider": "firstParty",
+                "costBasis": "list"
+              }
+            }
+          },
+          "actual_model": "claude-opus-5-5",
+          "route_provider": "claude_cli"
+        }
+      ],
+      "judges": {
+        "semantic": [
+          {
+            "execution_source_sha256": {
+              "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+              "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+              "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+              "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+              "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+              "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+              "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+              "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+              "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+              "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+              "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+              "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+            },
+            "provider": "openrouter",
+            "model": "deepseek/deepseek-v4-flash-0731",
+            "request_hash": "483f4f4c242077a732a205b2a5cde5dde6354c7045ad2ddce2db6149b20d2097",
+            "cache_hit": false,
+            "usage": {
+              "prompt_tokens": 2086,
+              "completion_tokens": 464,
+              "total_tokens": 2550,
+              "cost": 0.00039876,
+              "is_byok": false,
+              "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+              },
+              "cost_details": {
+                "upstream_inference_cost": 0.00039876,
+                "upstream_inference_prompt_cost": 0.00029204,
+                "upstream_inference_completions_cost": 0.00010672
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0,
+                "image_tokens": 0,
+                "audio_tokens": 0
+              },
+              "transport_attempts": [
+                {
+                  "max_tokens": 2600,
+                  "finish_reason": "stop",
+                  "content_chars": 1117,
+                  "provider": "Wafer",
+                  "model": "deepseek/deepseek-v4-flash-0731",
+                  "usage": {
+                    "prompt_tokens": 2086,
+                    "completion_tokens": 464,
+                    "total_tokens": 2550,
+                    "cost": 0.00039876,
+                    "is_byok": false,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "audio_tokens": 0,
+                      "video_tokens": 0
+                    },
+                    "cost_details": {
+                      "upstream_inference_cost": 0.00039876,
+                      "upstream_inference_prompt_cost": 0.00029204,
+                      "upstream_inference_completions_cost": 0.00010672
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 0,
+                      "image_tokens": 0,
+                      "audio_tokens": 0
+                    }
+                  }
+                }
+              ],
+              "effective_max_tokens": 2600,
+              "transport_policy": "length-budget-retry-v1"
+            },
+            "actual_model": "deepseek/deepseek-v4-flash-0731",
+            "route_provider": "Wafer"
+          }
+        ],
+        "morphology": {
+          "execution_source_sha256": {
+            "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+            "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+            "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+            "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+            "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+            "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+            "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+            "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+            "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+            "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+            "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+            "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+          },
+          "provider": "openrouter",
+          "model": "z-ai/glm-5.3-flash",
+          "request_hash": "6d6ff3d70c0a7518b6f8da22d78afb48379a3acd641cc832d71940f2026af34a",
+          "cache_hit": false,
+          "usage": {
+            "prompt_tokens": 2388,
+            "completion_tokens": 732,
+            "total_tokens": 3120,
+            "cost": 0.0007242,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.0007242,
+              "upstream_inference_prompt_cost": 0.0003582,
+              "upstream_inference_completions_cost": 0.000366
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 306,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            },
+            "transport_attempts": [
+              {
+                "max_tokens": 2600,
+                "finish_reason": "stop",
+                "content_chars": 1063,
+                "provider": "Modal",
+                "model": "z-ai/glm-5.3-flash",
+                "usage": {
+                  "prompt_tokens": 2388,
+                  "completion_tokens": 732,
+                  "total_tokens": 3120,
+                  "cost": 0.0007242,
+                  "is_byok": false,
+                  "prompt_tokens_details": {
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 0,
+                    "audio_tokens": 0,
+                    "video_tokens": 0
+                  },
+                  "cost_details": {
+                    "upstream_inference_cost": 0.0007242,
+                    "upstream_inference_prompt_cost": 0.0003582,
+                    "upstream_inference_completions_cost": 0.000366
+                  },
+                  "completion_tokens_details": {
+                    "reasoning_tokens": 306,
+                    "image_tokens": 0,
+                    "audio_tokens": 0
+                  }
+                }
+              }
+            ],
+            "effective_max_tokens": 2600,
+            "transport_policy": "length-budget-retry-v1"
+          },
+          "actual_model": "z-ai/glm-5.3-flash",
+          "route_provider": "Modal"
+        }
+      },
+      "prompt_version": "test-prompts-3.9.6-glm53-possessive-calibration"
+    },
+    "qc": {
+      "deterministic": "pass",
+      "judging": {
+        "semantic": {
+          "order_stable": true,
+          "passes": [
+            {
+              "answers_query": [
+                "family_raw_00883_9816717940_c10"
+              ],
+              "confidence": 80,
+              "abstain": false,
+              "family_naturalness": 2,
+              "candidate_naturalness_min": 1,
+              "support_mismatches": [],
+              "unnatural_candidate_ids": [
+                "family_raw_00883_9816717940_c04",
+                "family_raw_00883_9816717940_c02",
+                "family_raw_00883_9816717940_c03",
+                "family_raw_00883_9816717940_c05"
+              ],
+              "internally_inconsistent_candidates": [
+                "family_raw_00883_9816717940_c04",
+                "family_raw_00883_9816717940_c02",
+                "family_raw_00883_9816717940_c03",
+                "family_raw_00883_9816717940_c05"
+              ],
+              "length_or_style_artifact": false,
+              "authoritative": false,
+              "relevance_authoritative": false,
+              "quality_authoritative": false,
+              "notes": "Sorgu, geçen yaz güneş kremi sürülmediği için omuzların yandığını ve kremin otelde unutulduğunu söyler. Yalnız c10 bu koşulları birebir karşılar. c04, c02, c03 ve c05 kendi içinde mantıksal çelişki içerir (ör. c04 'sürmeseydim yanardı; unutmamıştım' ifadesi sorguyla ve kendi içinde çelişir; c02 'sürseydim bile yanardı' sorguya aykırıdır; c03 'sürmüşüm, yine yandı' çelişkilidir; c05 'otelde sürdüm' sorguya aykırıdır). Bu adaylar ayrıca doğal olmayan bir zorlama içerir. Diğer adaylar ya farklı olay/rol içerir (c07, c09, c06, c01, c11) ya da zamanı değiştirir (c08)."
+            }
+          ],
+          "family_naturalness": 2,
+          "candidate_naturalness_min": 1,
+          "confidence_min": 80
+        },
+        "morphology": {
+          "confidence": 88,
+          "abstain": false,
+          "authoritative": true,
+          "morphology_failures": [],
+          "unclear_candidate_ids": [],
+          "gold_target_status": "matches_target",
+          "target_matching_candidate_ids": [
+            "family_raw_00883_9816717940_c02",
+            "family_raw_00883_9816717940_c04",
+            "family_raw_00883_9816717940_c06",
+            "family_raw_00883_9816717940_c07",
+            "family_raw_00883_9816717940_c10"
+          ],
+          "allomorph_treated_as_wrong": false,
+          "notes": "Hedef CNTR (karşı-olgusal koşul): -sA-yl/-sAydI koşul-kip zinciri + geçmiş zaman apodosi (yanmazdı/yanardı) yapısı. c04 (sürmeseydim...yanardı), c06 (sürseydi...yanmazdı), c07 (giyseydim...yanmazdı), c10 (sürseydim...yanmazdı) hedef zincirin net örnekleri. c02 'sürseydim bile ... yanardı' yapısıyla karşı-olgusal koşulu istisna/teslim (concessive) kapsamıyla taşıyor; morfolojik zincir (sAydI + -dI apodosi) geçerli, kapsam farkı işlevselliği boşmuyor. c03 (sürmüşüm, evidential), c08 (sürersem, gerçek koşul), c09 (sürsem, optatif + sanmıştım) komşu özellikler; c01, c05, c11 koşul kipi zinciri içermiyor. Hiçbir aday biçimbilimsel olarak bozuk değil."
+        }
+      },
+      "human_review_priority": true,
+      "human_review_priority_reasons": [
+        "semantic_1:advisory_quality_finding",
+        "semantic_1:low_confidence_with_finding:80"
+      ],
+      "quality_score": 7.14923
+    }
+  },
+  "1080": {
+    "family_id": "family_raw_00958_682cb84441",
+    "slot_id": "raw_00958_682cb84441",
+    "target_split": "sealed_test",
+    "generalization_bucket": "standard",
+    "generalization_tags": [
+      "standard"
+    ],
+    "objective": "morpheme_sensitivity",
+    "macro_phenomenon": "negation_voice_valency",
+    "target_feature": "PASS",
+    "target_feature_label": "edilgen",
+    "surface_forms": [
+      "-il",
+      "-ıl",
+      "-in",
+      "-ın",
+      "-n"
+    ],
+    "layer": "single",
+    "domain": "health",
+    "register": "conversational",
+    "query_sentence_count": 1,
+    "passage_sentence_count": 3,
+    "critical_sentence_position": 3,
+    "family_mode": "controlled_diverse",
+    "query_expression": "morph_explicit",
+    "query_gold_lexical_band": "medium",
+    "hard_profile": [
+      {
+        "slot": "hard_01",
+        "subtype": "controlled_morph_negative",
+        "focus": "aynı olay ve hedef karşıtlık, farklı doğal sözdizimi"
+      },
+      {
+        "slot": "hard_02",
+        "subtype": "same_lemma_wrong_inflection",
+        "focus": "aynı kritik lemma, yanlış çekim"
+      },
+      {
+        "slot": "hard_03",
+        "subtype": "related_feature_negative",
+        "focus": "hedefe komşu ikinci morfolojik özellik yanlış"
+      },
+      {
+        "slot": "hard_04",
+        "subtype": "same_morph_wrong_content",
+        "focus": "hedef morfoloji doğru, önerme içeriği yanlış"
+      },
+      {
+        "slot": "hard_05",
+        "subtype": "state_participant_time_trap",
+        "focus": "durum, katılımcı, kişi veya zaman yanlış"
+      },
+      {
+        "slot": "hard_06",
+        "subtype": "close_paraphrase_wrong_meaning",
+        "focus": "yakın paraphrase, temel önerme yanlış"
+      },
+      {
+        "slot": "hard_07",
+        "subtype": "argument_role_reversal",
+        "focus": "katılımcı veya sahiplik rolleri ters"
+      },
+      {
+        "slot": "hard_08",
+        "subtype": "morph_distractor",
+        "focus": "hedef biçim yanlış olay veya sözcüğe bağlı"
+      }
+    ],
+    "strict_minimal_pair": false,
+    "generator_id": "generator_b",
+    "semantic_frame_id": "frame_00958",
+    "semantic_profile": {
+      "narrative_tag": "stajyerin_grip_asisi_olmasi",
+      "event_type": "asilama",
+      "participant_roles": [
+        "agent",
+        "patient",
+        "theme",
+        "location"
+      ],
+      "participant_bindings": [
+        {
+          "role": "agent",
+          "participant": "sorumlu hemşire"
+        },
+        {
+          "role": "patient",
+          "participant": "ben (stajyer)"
+        },
+        {
+          "role": "theme",
+          "participant": "grip aşısı"
+        },
+        {
+          "role": "location",
+          "participant": "aile sağlığı merkezi"
+        }
+      ],
+      "polarity": "affirmative",
+      "temporal_frame": "past",
+      "scope_target": "predicate"
+    },
+    "template_id": "personal_recollection",
+    "critical_lemma": "aşıla",
+    "critical_word_query": "aşılanmıştım",
+    "critical_word_positive": "aşılandım",
+    "feature_delta": "öznenin yapması ↔ özneye yapılması",
+    "edit_script": {
+      "applies": false,
+      "positive_form": "",
+      "minimal_negative_form": "",
+      "operation": "",
+      "changed_feature": "",
+      "invariants": []
+    },
+    "query": "Aile sağlığı merkezindeki stajımın ilk gününde sorumlu hemşire tarafından gribe karşı aşılanmıştım.",
+    "context_sentences": [
+      "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım.",
+      "O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu."
+    ],
+    "candidates": [
+      {
+        "candidate_slot": "hard_05",
+        "critical_sentence": "Aile sağlığı merkezinde stajımın son gününde gribe karşı aşılandım, iğneyi de sorumlu hemşire yaptı.",
+        "critical_word": "aşılandım",
+        "role": "hard_negative",
+        "subtype": "state_participant_time_trap",
+        "morph_relation": "target_preserved",
+        "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın son gününde gribe karşı aşılandım, iğneyi de sorumlu hemşire yaptı.",
+        "id": "family_raw_00958_682cb84441_c01",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_07",
+        "critical_sentence": "Aile sağlığı merkezinde stajımın ilk gününde gribe karşı aşılanan sorumlu hemşireydi; iğneyi ben yapmıştım.",
+        "critical_word": "aşılanan",
+        "role": "hard_negative",
+        "subtype": "argument_role_reversal",
+        "morph_relation": "target_preserved",
+        "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın ilk gününde gribe karşı aşılanan sorumlu hemşireydi; iğneyi ben yapmıştım.",
+        "id": "family_raw_00958_682cb84441_c02",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_04",
+        "critical_sentence": "Aile sağlığı merkezinde stajımın ilk gününde tetanoza karşı aşılanmıştım, iğneyi sorumlu hemşire yapmıştı.",
+        "critical_word": "aşılanmıştım",
+        "role": "hard_negative",
+        "subtype": "same_morph_wrong_content",
+        "morph_relation": "same_feature_wrong_content",
+        "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın ilk gününde tetanoza karşı aşılanmıştım, iğneyi sorumlu hemşire yapmıştı.",
+        "id": "family_raw_00958_682cb84441_c03",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_02",
+        "critical_sentence": "Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire bana gribe karşı aşılamayı öğretmişti.",
+        "critical_word": "aşılamayı",
+        "role": "hard_negative",
+        "subtype": "same_lemma_wrong_inflection",
+        "morph_relation": "wrong_inflection",
+        "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire bana gribe karşı aşılamayı öğretmişti.",
+        "id": "family_raw_00958_682cb84441_c04",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_03",
+        "critical_sentence": "Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire gribe karşı bekleyen yaşlıları bana aşılatmıştı.",
+        "critical_word": "aşılatmıştı",
+        "role": "hard_negative",
+        "subtype": "related_feature_negative",
+        "morph_relation": "feature_changed",
+        "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire gribe karşı bekleyen yaşlıları bana aşılatmıştı.",
+        "id": "family_raw_00958_682cb84441_c05",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "positive_01",
+        "critical_sentence": "Aile sağlığı merkezinde stajımın ilk gününde gribe karşı aşılandım, iğneyi de sorumlu hemşire yaptı.",
+        "critical_word": "aşılandım",
+        "role": "positive",
+        "subtype": "equivalence_positive",
+        "morph_relation": "target_preserved",
+        "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın ilk gününde gribe karşı aşılandım, iğneyi de sorumlu hemşire yaptı.",
+        "id": "family_raw_00958_682cb84441_c06",
+        "relevance": 1
+      },
+      {
+        "candidate_slot": "easy_02",
+        "critical_sentence": "Sorumlu hemşire o hafta stajyerlerin çalışma saatlerini yeniden düzenleyip herkese çıktısını dağıtmıştı.",
+        "critical_word": "dağıtmıştı",
+        "role": "easy_negative",
+        "subtype": "easy_negative",
+        "morph_relation": "same_domain_off_intent",
+        "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Sorumlu hemşire o hafta stajyerlerin çalışma saatlerini yeniden düzenleyip herkese çıktısını dağıtmıştı.",
+        "id": "family_raw_00958_682cb84441_c07",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_06",
+        "critical_sentence": "Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire gribe karşı aşılanmamı ertelemişti.",
+        "critical_word": "aşılanmamı",
+        "role": "hard_negative",
+        "subtype": "close_paraphrase_wrong_meaning",
+        "morph_relation": "target_preserved",
+        "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşire gribe karşı aşılanmamı ertelemişti.",
+        "id": "family_raw_00958_682cb84441_c08",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "easy_01",
+        "critical_sentence": "Aile sağlığı merkezindeki stajım boyunca en çok tansiyon ölçmeyi ve kayıtları düzenli tutmayı sevmiştim.",
+        "critical_word": "ölçmeyi",
+        "role": "easy_negative",
+        "subtype": "easy_negative",
+        "morph_relation": "same_domain_off_intent",
+        "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezindeki stajım boyunca en çok tansiyon ölçmeyi ve kayıtları düzenli tutmayı sevmiştim.",
+        "id": "family_raw_00958_682cb84441_c09",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_08",
+        "critical_sentence": "Stajımın ilk gününde aile sağlığı merkezine gelen grip aşıları sorumlu hemşire tarafından buzdolabına yerleştirilmişti.",
+        "critical_word": "yerleştirilmişti",
+        "role": "hard_negative",
+        "subtype": "morph_distractor",
+        "morph_relation": "target_preserved",
+        "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Stajımın ilk gününde aile sağlığı merkezine gelen grip aşıları sorumlu hemşire tarafından buzdolabına yerleştirilmişti.",
+        "id": "family_raw_00958_682cb84441_c10",
+        "relevance": 0
+      },
+      {
+        "candidate_slot": "hard_01",
+        "critical_sentence": "Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşireyi gribe karşı ben aşılamıştım.",
+        "critical_word": "aşılamıştım",
+        "role": "hard_negative",
+        "subtype": "controlled_morph_negative",
+        "morph_relation": "feature_changed",
+        "text": "Hemşirelik okulunun üçüncü yılında zorunlu stajımı mahalledeki merkezde yapmıştım. O sonbahar grip mevsimi erken başlamış, merkezin önünde her sabah uzun kuyruklar oluşuyordu. Aile sağlığı merkezinde stajımın ilk gününde sorumlu hemşireyi gribe karşı ben aşılamıştım.",
+        "id": "family_raw_00958_682cb84441_c11",
+        "relevance": 0
+      }
+    ],
+    "gold_id": "family_raw_00958_682cb84441_c06",
+    "qrels": {
+      "family_raw_00958_682cb84441_c01": 0,
+      "family_raw_00958_682cb84441_c02": 0,
+      "family_raw_00958_682cb84441_c03": 0,
+      "family_raw_00958_682cb84441_c04": 0,
+      "family_raw_00958_682cb84441_c05": 0,
+      "family_raw_00958_682cb84441_c06": 1,
+      "family_raw_00958_682cb84441_c07": 0,
+      "family_raw_00958_682cb84441_c08": 0,
+      "family_raw_00958_682cb84441_c09": 0,
+      "family_raw_00958_682cb84441_c10": 0,
+      "family_raw_00958_682cb84441_c11": 0
+    },
+    "source_type": "llm_generated_cascade_judged",
+    "memory_tags": {
+      "morphology": {
+        "phenomenon": "PASS",
+        "macro": "negation_voice_valency",
+        "objective": "morpheme_sensitivity",
+        "layer": "single",
+        "feature_components": [
+          "PASS"
+        ],
+        "surface_forms": [
+          "-il",
+          "-ıl",
+          "-in",
+          "-ın",
+          "-n"
+        ],
+        "critical_lemma": "aşıla",
+        "contrast_delta": "öznenin yapması ↔ özneye yapılması"
+      },
+      "semantics": {
+        "frame_id": "frame_00958",
+        "narrative_tag": "stajyerin_grip_asisi_olmasi",
+        "event_type": "asilama",
+        "participant_roles": [
+          "agent",
+          "patient",
+          "theme",
+          "location"
+        ],
+        "participant_bindings": [
+          {
+            "role": "agent",
+            "participant": "sorumlu hemşire"
+          },
+          {
+            "role": "patient",
+            "participant": "ben (stajyer)"
+          },
+          {
+            "role": "theme",
+            "participant": "grip aşısı"
+          },
+          {
+            "role": "location",
+            "participant": "aile sağlığı merkezi"
+          }
+        ],
+        "polarity": "affirmative",
+        "temporal_frame": "past",
+        "scope_target": "predicate"
+      },
+      "generalization": {
+        "split": "sealed_test",
+        "bucket": "standard",
+        "tags": [
+          "standard"
+        ],
+        "domain": "health",
+        "register": "conversational",
+        "template_id": "personal_recollection",
+        "family_mode": "controlled_diverse"
+      },
+      "controls": {
+        "delta": "öznenin yapması ↔ özneye yapılması",
+        "invariants": []
+      },
+      "provenance": {
+        "generator_id": "generator_b",
+        "source_type": "llm_generated_pending_cascade_judge"
+      }
+    },
+    "lexical_audit": {
+      "gold_word_overlap": 0.75,
+      "hard_word_overlap_median": 0.708333,
+      "gold_hard_median_gap": 0.041667,
+      "hards_at_or_above_gold": 4,
+      "hard_query_content_recalls": [
+        0.909091,
+        0.909091,
+        0.818182,
+        0.909091,
+        0.909091,
+        0.909091,
+        0.818182,
+        0.909091
+      ],
+      "tie_aware_gold_top_probability": {
+        "word_overlap": 0.2,
+        "character_3gram": 0,
+        "bm25": 0
+      },
+      "query_gold_token_edits": 9,
+      "query_gold_token_sequence_ratio": 0.538462,
+      "query_gold_word_jaccard": 0.529412,
+      "query_gold_lexical_band_ok": true,
+      "content_preserving_hards": 8
+    },
+    "provenance": {
+      "generator_id": "generator_b",
+      "refill_round": 0,
+      "rejected_replacements": [],
+      "generator_attempts": [
+        {
+          "execution_source_sha256": {
+            "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+            "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+            "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+            "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+            "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+            "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+            "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+            "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+            "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+            "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+            "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+            "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+          },
+          "provider": "claude_cli",
+          "model": "claude-opus-5-5",
+          "request_hash": "83383ec709e55a97981b54531cccee8b3ac5807a1e9e057951a3ce36f3bf4a76",
+          "cache_hit": false,
+          "usage": {
+            "total_cost_usd": 0.4821288,
+            "duration_ms": 151426,
+            "duration_api_ms": 151087,
+            "num_turns": 2,
+            "usage": {
+              "input_tokens": 2,
+              "cache_creation_input_tokens": 18920,
+              "cache_read_input_tokens": 1704,
+              "output_tokens": 16521,
+              "output_tokens_details": {
+                "thinking_tokens": 12357
+              },
+              "server_tool_use": {
+                "web_search_requests": 0,
+                "web_fetch_requests": 0
+              },
+              "service_tier": "standard",
+              "cache_creation": {
+                "ephemeral_1h_input_tokens": 18920,
+                "ephemeral_5m_input_tokens": 0
+              },
+              "inference_geo": "global",
+              "iterations": [
+                {
+                  "input_tokens": 2,
+                  "output_tokens": 16521,
+                  "cache_read_input_tokens": 1704,
+                  "cache_creation_input_tokens": 18920,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 18920
+                  },
+                  "type": "message"
+                }
+              ],
+              "speed": "standard",
+              "fallback_credit": null
+            },
+            "wall_seconds": 153.448,
+            "model_usage": {
+              "claude-opus-5-5": {
+                "inputTokens": 2,
+                "outputTokens": 16521,
+                "cacheReadInputTokens": 1704,
+                "cacheCreationInputTokens": 18920,
+                "webSearchRequests": 0,
+                "costUSD": 0.4821288,
+                "contextWindow": 1000000,
+                "maxOutputTokens": 128000,
+                "thinkingTokens": 12357,
+                "cacheCreationEphemeral5mInputTokens": 0,
+                "cacheCreationEphemeral1hInputTokens": 18920,
+                "canonicalModel": "claude-opus-5-5",
+                "provider": "firstParty",
+                "costBasis": "list"
+              }
+            }
+          },
+          "actual_model": "claude-opus-5-5",
+          "route_provider": "claude_cli",
+          "shared_batch_request": true,
+          "batch_size": 3,
+          "batch_member_index": 2
+        },
+        {
+          "execution_source_sha256": {
+            "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+            "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+            "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+            "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+            "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+            "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+            "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+            "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+            "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+            "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+            "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+            "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+          },
+          "provider": "claude_cli",
+          "model": "claude-opus-5-5",
+          "request_hash": "85090bd3f27238215ee315c530e8c698562a87c66368654e9029042ef9ec7608",
+          "cache_hit": false,
+          "usage": {
+            "total_cost_usd": 0.1772638,
+            "duration_ms": 40030,
+            "duration_api_ms": 39643,
+            "num_turns": 2,
+            "usage": {
+              "input_tokens": 2,
+              "cache_creation_input_tokens": 10226,
+              "cache_read_input_tokens": 1639,
+              "output_tokens": 4756,
+              "output_tokens_details": {
+                "thinking_tokens": 3158
+              },
+              "server_tool_use": {
+                "web_search_requests": 0,
+                "web_fetch_requests": 0
+              },
+              "service_tier": "standard",
+              "cache_creation": {
+                "ephemeral_1h_input_tokens": 10226,
+                "ephemeral_5m_input_tokens": 0
+              },
+              "inference_geo": "global",
+              "iterations": [
+                {
+                  "input_tokens": 2,
+                  "output_tokens": 4756,
+                  "cache_read_input_tokens": 1639,
+                  "cache_creation_input_tokens": 10226,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 10226
+                  },
+                  "type": "message"
+                }
+              ],
+              "speed": "standard",
+              "fallback_credit": null
+            },
+            "wall_seconds": 41.862,
+            "model_usage": {
+              "claude-opus-5-5": {
+                "inputTokens": 2,
+                "outputTokens": 4756,
+                "cacheReadInputTokens": 1639,
+                "cacheCreationInputTokens": 10226,
+                "webSearchRequests": 0,
+                "costUSD": 0.1772638,
+                "contextWindow": 1000000,
+                "maxOutputTokens": 128000,
+                "thinkingTokens": 3158,
+                "cacheCreationEphemeral5mInputTokens": 0,
+                "cacheCreationEphemeral1hInputTokens": 10226,
+                "canonicalModel": "claude-opus-5-5",
+                "provider": "firstParty",
+                "costBasis": "list"
+              }
+            }
+          },
+          "actual_model": "claude-opus-5-5",
+          "route_provider": "claude_cli"
+        }
+      ],
+      "judges": {
+        "semantic": [
+          {
+            "execution_source_sha256": {
+              "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+              "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+              "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+              "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+              "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+              "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+              "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+              "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+              "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+              "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+              "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+              "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+            },
+            "provider": "openrouter",
+            "model": "deepseek/deepseek-v4-flash-0731",
+            "request_hash": "de52014751a37eef2cf5323f6cc9a5f0b6a79e97f832370b24a40903c01ca02f",
+            "cache_hit": false,
+            "usage": {
+              "prompt_tokens": 2544,
+              "completion_tokens": 269,
+              "total_tokens": 2813,
+              "cost": 0.00043148,
+              "is_byok": false,
+              "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+              },
+              "cost_details": {
+                "upstream_inference_cost": 0.00043148,
+                "upstream_inference_prompt_cost": 0.00035616,
+                "upstream_inference_completions_cost": 0.00007532
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0,
+                "image_tokens": 0,
+                "audio_tokens": 0
+              },
+              "transport_attempts": [
+                {
+                  "max_tokens": 2600,
+                  "finish_reason": "stop",
+                  "content_chars": 685,
+                  "provider": "Cohere",
+                  "model": "deepseek/deepseek-v4-flash-0731",
+                  "usage": {
+                    "prompt_tokens": 2544,
+                    "completion_tokens": 269,
+                    "total_tokens": 2813,
+                    "cost": 0.00043148,
+                    "is_byok": false,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "audio_tokens": 0,
+                      "video_tokens": 0
+                    },
+                    "cost_details": {
+                      "upstream_inference_cost": 0.00043148,
+                      "upstream_inference_prompt_cost": 0.00035616,
+                      "upstream_inference_completions_cost": 0.00007532
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 0,
+                      "image_tokens": 0,
+                      "audio_tokens": 0
+                    }
+                  }
+                }
+              ],
+              "effective_max_tokens": 2600,
+              "transport_policy": "length-budget-retry-v1"
+            },
+            "actual_model": "deepseek/deepseek-v4-flash-0731",
+            "route_provider": "Cohere"
+          }
+        ],
+        "morphology": {
+          "execution_source_sha256": {
+            "config.py": "c1c7a2d31c53f7a4a85fc9ca469b2ee1661b0765a5e232e7929bd780a8799554",
+            "pipeline.py": "85b12cfe5faf77e37f98aa42e5faa5eb702025c67c458dd6284e7b0dae963b62",
+            "planner.py": "6d5c79d8c707482c4c9158a4bc324e2e96b4cab0a516d1f20f6aaa9a134f47d0",
+            "prompts.py": "1c318515f85d3bac904bc47125cda6fe89b1c76b6c9269003bf9d9f210ec1381",
+            "schema.py": "ca4360de53151d4d54625b8f0935d458272724c25123ba24220f7bd32fe3fa39",
+            "taxonomy.py": "e1e8c849899fa68d2ce42bcf3fc2fd3fba16d36b30d881a6130c6c4bcce2f6e4",
+            "validators.py": "eb2fdc452adc771f752609ec04f4cd24eb50cc8adca558788fc53ac2dc17088e",
+            "dataset_memory.py": "78470bd06f089bc23ff51b71034be069738c74a0479fd9ba5521787abfedcc1f",
+            "providers.py": "c4f705857f17ed4ec43f51c967b0d2e75ccf2c9c39771d9e211507e6b35626f8",
+            "ranges.py": "80f458c8b023d244e8439bc21f1ea44b636516fba6d04a9d8ff8b8f92897ac10",
+            "review.py": "38a2640189b528d4f8e834605909afb5aea3aea7b1aa87278b62c6e46241a213",
+            "judge_report.py": "38fa0575118d97dc71f3edcfcfb71a0e1212115b58cc331c8df21858b2f2c3dc"
+          },
+          "provider": "openrouter",
+          "model": "z-ai/glm-5.3-flash",
+          "request_hash": "bcfe8db8ed3e279c3e0a704c66df1d22448382663d926bb6f9366acb196065f8",
+          "cache_hit": false,
+          "usage": {
+            "prompt_tokens": 2668,
+            "completion_tokens": 775,
+            "total_tokens": 3443,
+            "cost": 0.00035942,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.00035942,
+              "upstream_inference_prompt_cost": 0.00017342,
+              "upstream_inference_completions_cost": 0.000186
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 384,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            },
+            "transport_attempts": [
+              {
+                "max_tokens": 2600,
+                "finish_reason": "stop",
+                "content_chars": 1026,
+                "provider": "Wafer",
+                "model": "z-ai/glm-5.3-flash",
+                "usage": {
+                  "prompt_tokens": 2668,
+                  "completion_tokens": 775,
+                  "total_tokens": 3443,
+                  "cost": 0.00035942,
+                  "is_byok": false,
+                  "prompt_tokens_details": {
+                    "cached_tokens": 0,
+                    "cache_write_tokens": 0,
+                    "audio_tokens": 0,
+                    "video_tokens": 0
+                  },
+                  "cost_details": {
+                    "upstream_inference_cost": 0.00035942,
+                    "upstream_inference_prompt_cost": 0.00017342,
+                    "upstream_inference_completions_cost": 0.000186
+                  },
+                  "completion_tokens_details": {
+                    "reasoning_tokens": 384,
+                    "image_tokens": 0,
+                    "audio_tokens": 0
+                  }
+                }
+              }
+            ],
+            "effective_max_tokens": 2600,
+            "transport_policy": "length-budget-retry-v1"
+          },
+          "actual_model": "z-ai/glm-5.3-flash",
+          "route_provider": "Wafer"
+        }
+      },
+      "prompt_version": "test-prompts-3.9.6-glm53-possessive-calibration"
+    },
+    "qc": {
+      "deterministic": "pass",
+      "judging": {
+        "semantic": {
+          "order_stable": true,
+          "passes": [
+            {
+              "answers_query": [
+                "family_raw_00958_682cb84441_c06"
+              ],
+              "confidence": 78,
+              "abstain": false,
+              "family_naturalness": 3,
+              "candidate_naturalness_min": 1,
+              "support_mismatches": [],
+              "unnatural_candidate_ids": [
+                "family_raw_00958_682cb84441_c02",
+                "family_raw_00958_682cb84441_c05",
+                "family_raw_00958_682cb84441_c11"
+              ],
+              "internally_inconsistent_candidates": [],
+              "length_or_style_artifact": false,
+              "authoritative": false,
+              "relevance_authoritative": false,
+              "quality_authoritative": false,
+              "notes": "Sorgu, stajın ilk gününde sorumlu hemşirenin beni gribe karşı aşıladığını söylüyor. c06 bu olayı doğal Türkçeyle birebir karşılıyor. c02, c05 ve c11'de katılımcı rolleri ters çevrilmiş ve bu ifadeler doğal Türkçe değil. Diğer adaylar ya aşı türünü, zamanı, olayı ya da aşılamayı değiştiriyor; tam karşılamıyor."
+            }
+          ],
+          "family_naturalness": 3,
+          "candidate_naturalness_min": 1,
+          "confidence_min": 78
+        },
+        "morphology": {
+          "confidence": 82,
+          "abstain": false,
+          "authoritative": false,
+          "morphology_failures": [],
+          "unclear_candidate_ids": [],
+          "gold_target_status": "matches_target",
+          "target_matching_candidate_ids": [
+            "family_raw_00958_682cb84441_c01",
+            "family_raw_00958_682cb84441_c02",
+            "family_raw_00958_682cb84441_c03",
+            "family_raw_00958_682cb84441_c06",
+            "family_raw_00958_682cb84441_c08",
+            "family_raw_00958_682cb84441_c10"
+          ],
+          "allomorph_treated_as_wrong": false,
+          "notes": "Hedef zincir: aşıla-n-mış-tı (PASS + PERF/PAST + 1SG). c03 hedefle aynı zinciri birebir taşır; c01 ve c06 aynı PASS ekiyle 'aşılandım' (zaman yüzeyi farklı, geçerli allomorf/çekim varyasyonu); c02 'aşılanmıştı' PASS işlevini farklı özneyle (hemşire) taşır ama çatı işlevi eşleşir; c10 'yerleştirilmişti' PASS zinciriyle geçerli edilgen; c08 'aşılanmamı' -mA nominalizasyonu içinde PASS işlevini korur. c04 (aşılamayı, aktif), c05 (aşılatmıştı, nedensel), c07 ve c09 (çatı eki yok), c11 (aktif aşılamıştım) hedef PASS morfolojisini taşımaz; hepsi dilbilgisel geçerli olduğu için invalid listesine alınmadı."
+        }
+      },
+      "human_review_priority": true,
+      "human_review_priority_reasons": [
+        "semantic_1:advisory_quality_finding",
+        "semantic_1:low_confidence_with_finding:78"
+      ],
+      "quality_score": 8.02139
+    }
+  }
+}
